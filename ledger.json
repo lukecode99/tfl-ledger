@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T23:05:16.399Z",
- "sinceISO": "2026-10-31T23:05:05.239Z",
+ "generatedAt": "2026-11-30T23:20:16.346Z",
+ "sinceISO": "2026-10-31T23:20:04.652Z",
  "coverage": [
   {
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 45067
+   "polls": 45045
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,15 +24,15 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-11-30T23:05:04.764Z",
-   "polls": 14026
+   "to": "2026-11-30T23:20:04.393Z",
+   "polls": 14047
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-01T00:16:18.482Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -41,7 +41,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-01T01:15:26.032Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -50,16 +50,25 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-01T00:17:54.000Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "District Line: Severe delays due to train cancellations.  "
   },
   {
+   "line": "dlr",
+   "lineName": "DLR",
+   "from": "2026-10-31T23:20:18.973Z",
+   "to": "2026-10-31T23:20:23.896Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Docklands Light Railway: Minor delays while we fix a faulty train at London City Airport. GOOD SERVICE on the rest of the line. "
+  },
+  {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-01T00:17:54.000Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -68,7 +77,7 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-02T00:46:34.290Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -77,7 +86,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-01T00:20:00.567Z",
    "severity": 5,
    "description": "Part Closure",
@@ -86,7 +95,7 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-10-31T23:45:34.719Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -95,8 +104,8 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:10.548Z",
-   "to": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
+   "to": "2026-10-31T23:20:18.973Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
@@ -104,8 +113,8 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:10.548Z",
-   "to": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
+   "to": "2026-10-31T23:20:18.973Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
@@ -113,7 +122,7 @@
   {
    "line": "weaver",
    "lineName": "Weaver",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-10-31T23:30:57.673Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -122,416 +131,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-10-31T23:05:10.548Z",
+   "from": "2026-10-31T23:20:18.973Z",
    "to": "2026-11-01T01:25:11.219Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Saturday 31 October and Sunday 1 November, no service between New Cross Gate and West Croydon / Crystal Palace. In addition, no SOUTHERN service between London Bridge and Crystal Palace / East Croydon via Forest Hill, and THAMESLINK services via East Croydon do not call at London Bridge or Norwood Junction.  Rail replacement buses will run as follows: New Cross Gate - Brockley - Honor Oak Park - Forest Hill - Sydenham - Crystal Palace."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:10.968Z",
-   "to": "2026-10-31T23:05:10.968Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:10.968Z",
-   "to": "2026-10-31T23:05:10.968Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:11.333Z",
-   "to": "2026-10-31T23:05:11.333Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:11.333Z",
-   "to": "2026-10-31T23:05:11.333Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:12.055Z",
-   "to": "2026-10-31T23:05:12.055Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:12.055Z",
-   "to": "2026-10-31T23:05:12.055Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:32.497Z",
-   "to": "2026-10-31T23:05:32.497Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:32.497Z",
-   "to": "2026-10-31T23:05:32.497Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:32.857Z",
-   "to": "2026-10-31T23:05:32.857Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:32.857Z",
-   "to": "2026-10-31T23:05:32.857Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:37.167Z",
-   "to": "2026-10-31T23:05:37.167Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:05:37.167Z",
-   "to": "2026-10-31T23:05:37.167Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:00.513Z",
-   "to": "2026-10-31T23:10:00.513Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:00.513Z",
-   "to": "2026-10-31T23:10:00.513Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:02.602Z",
-   "to": "2026-10-31T23:10:02.602Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:02.602Z",
-   "to": "2026-10-31T23:10:02.602Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:07.015Z",
-   "to": "2026-10-31T23:10:07.015Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:07.015Z",
-   "to": "2026-10-31T23:10:07.015Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:57.816Z",
-   "to": "2026-10-31T23:10:57.816Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:57.816Z",
-   "to": "2026-10-31T23:10:57.816Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:58.166Z",
-   "to": "2026-10-31T23:10:58.166Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:58.166Z",
-   "to": "2026-10-31T23:10:58.166Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:59.206Z",
-   "to": "2026-10-31T23:10:59.206Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:59.206Z",
-   "to": "2026-10-31T23:10:59.206Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:59.560Z",
-   "to": "2026-10-31T23:10:59.560Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:10:59.560Z",
-   "to": "2026-10-31T23:10:59.560Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:12.261Z",
-   "to": "2026-10-31T23:15:12.261Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:12.261Z",
-   "to": "2026-10-31T23:15:12.261Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:12.628Z",
-   "to": "2026-10-31T23:15:12.628Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:12.628Z",
-   "to": "2026-10-31T23:15:12.628Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:14.309Z",
-   "to": "2026-10-31T23:15:14.309Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:14.309Z",
-   "to": "2026-10-31T23:15:14.309Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:14.757Z",
-   "to": "2026-10-31T23:15:14.757Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:15:14.757Z",
-   "to": "2026-10-31T23:15:14.757Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:16:02.175Z",
-   "to": "2026-10-31T23:16:02.175Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:16:02.175Z",
-   "to": "2026-10-31T23:16:02.175Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:16:02.649Z",
-   "to": "2026-10-31T23:16:02.649Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:16:02.649Z",
-   "to": "2026-10-31T23:16:02.649Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:16:06.919Z",
-   "to": "2026-10-31T23:16:06.919Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:16:06.919Z",
-   "to": "2026-10-31T23:16:06.919Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-10-31T23:20:00.763Z",
-   "to": "2026-10-31T23:20:23.896Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Docklands Light Railway: Minor delays while we fix a faulty train at London City Airport. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:20:00.763Z",
-   "to": "2026-10-31T23:20:00.763Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:20:00.763Z",
-   "to": "2026-10-31T23:20:00.763Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:20:18.973Z",
-   "to": "2026-10-31T23:20:18.973Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-10-31T23:20:18.973Z",
-   "to": "2026-10-31T23:20:18.973Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
   },
   {
    "line": "waterloo-city",
@@ -1042755,7 +1042359,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-11-30T18:50:05.193Z",
-   "to": "2026-11-30T23:05:04.764Z",
+   "to": "2026-11-30T23:20:04.393Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Jubilee Line: Severe delays due to an earlier signal failure at Southwark. London Buses, DLR, Southeastern, Elizabeth line, Mildmay line, C2C and Thameslink are accepting valid tickets. "
@@ -1045275,7 +1044879,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-11-30T20:30:05.623Z",
-   "to": "2026-11-30T23:05:04.764Z",
+   "to": "2026-11-30T23:20:04.393Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -1045293,7 +1044897,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-11-30T21:45:06.598Z",
-   "to": "2026-11-30T23:05:04.764Z",
+   "to": "2026-11-30T23:20:04.393Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Mildmay Line: Minor delays between Willesden Junction and Clapham Junction due to an earlier faulty train at Shepherd's Bush. GOOD SERVICE on the rest of the line. "
@@ -1045446,7 +1045050,7 @@
    "line": "windrush",
    "lineName": "Windrush",
    "from": "2026-11-30T22:20:05.536Z",
-   "to": "2026-11-30T23:05:04.764Z",
+   "to": "2026-11-30T23:20:04.393Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Monday 30 November, Tuesday 1, Wednesday 2 and Thursday 3 December, after 2215 each evening, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction), and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147; West Croydon to Highbury & Islington 2246"
@@ -1046571,10 +1046175,19 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-11-30T23:05:04.764Z",
-   "to": "2026-11-30T23:05:04.764Z",
+   "to": "2026-11-30T23:20:04.393Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-30T23:20:04.393Z",
+   "to": "2026-11-30T23:20:04.393Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Ealing Broadway and Turnham Green eastbound only due to train cancellations. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
