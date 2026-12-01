@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-01T21:05:52.315Z",
- "sinceISO": "2026-11-01T21:05:45.304Z",
+ "generatedAt": "2026-12-01T21:40:27.668Z",
+ "sinceISO": "2026-11-01T21:40:16.762Z",
  "coverage": [
   {
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 43216
+   "polls": 43170
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,24 +24,33 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-12-01T21:05:42.006Z",
-   "polls": 15877
+   "to": "2026-12-01T21:40:16.253Z",
+   "polls": 15922
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-01T21:06:15.707Z",
-   "to": "2026-11-01T21:10:45.235Z",
+   "from": "2026-11-01T21:41:08.269Z",
+   "to": "2026-11-01T21:41:08.269Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "Bakerloo Line: Severe delays due to a points failure at Elephant & Castle. If you are travelling beyond Queen's Park, take the first train and change there.\r\nTickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
+   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-11-01T21:41:08.269Z",
+   "to": "2026-11-01T21:41:08.269Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
   },
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:41:21.119Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -50,7 +59,7 @@
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-01T21:45:33.877Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -59,8 +68,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-01T21:06:15.707Z",
-   "to": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
+   "to": "2026-11-01T21:41:08.269Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
@@ -68,8 +77,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-01T21:06:15.707Z",
-   "to": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
+   "to": "2026-11-01T21:41:08.269Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
@@ -77,7 +86,7 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:45:00.808Z",
    "severity": 5,
    "description": "Part Closure",
@@ -86,7 +95,7 @@
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:46:34.290Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -95,7 +104,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-01T21:55:59.724Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -104,7 +113,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:46:34.290Z",
    "severity": 5,
    "description": "Part Closure",
@@ -113,7 +122,7 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:46:34.290Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -122,7 +131,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:46:34.290Z",
    "severity": 5,
    "description": "Part Closure",
@@ -131,7 +140,7 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:45:44.997Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -140,1523 +149,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-01T21:06:15.707Z",
+   "from": "2026-11-01T21:41:08.269Z",
    "to": "2026-11-02T00:46:34.290Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Saturday 31 October and Sunday 1 November, no service between New Cross Gate and West Croydon / Crystal Palace. In addition, no SOUTHERN service between London Bridge and Crystal Palace / East Croydon via Forest Hill, and THAMESLINK services via East Croydon do not call at London Bridge or Norwood Junction.  Rail replacement buses will run as follows: New Cross Gate - Brockley - Honor Oak Park - Forest Hill - Sydenham - Crystal Palace."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:06:26.269Z",
-   "to": "2026-11-01T21:06:26.269Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:06:26.269Z",
-   "to": "2026-11-01T21:06:26.269Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:00.626Z",
-   "to": "2026-11-01T21:10:00.626Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:00.626Z",
-   "to": "2026-11-01T21:10:00.626Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:13.947Z",
-   "to": "2026-11-01T21:10:13.947Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:13.947Z",
-   "to": "2026-11-01T21:10:13.947Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:29.386Z",
-   "to": "2026-11-01T21:10:29.386Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:29.386Z",
-   "to": "2026-11-01T21:10:29.386Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:40.143Z",
-   "to": "2026-11-01T21:10:40.143Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:40.143Z",
-   "to": "2026-11-01T21:10:40.143Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:40.558Z",
-   "to": "2026-11-01T21:10:40.558Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:40.558Z",
-   "to": "2026-11-01T21:10:40.558Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:40.965Z",
-   "to": "2026-11-01T21:10:40.965Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:40.965Z",
-   "to": "2026-11-01T21:10:40.965Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:45.235Z",
-   "to": "2026-11-01T21:10:45.235Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:10:45.235Z",
-   "to": "2026-11-01T21:10:45.235Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:00.895Z",
-   "to": "2026-11-01T21:15:00.895Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:00.895Z",
-   "to": "2026-11-01T21:15:00.895Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:00.895Z",
-   "to": "2026-11-01T21:15:00.895Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:00.895Z",
-   "to": "2026-11-01T21:15:00.895Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:16.753Z",
-   "to": "2026-11-01T21:15:16.753Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:16.753Z",
-   "to": "2026-11-01T21:15:16.753Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:16.753Z",
-   "to": "2026-11-01T21:15:16.753Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:16.753Z",
-   "to": "2026-11-01T21:15:16.753Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:17.132Z",
-   "to": "2026-11-01T21:15:17.132Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:17.132Z",
-   "to": "2026-11-01T21:15:17.132Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:17.132Z",
-   "to": "2026-11-01T21:15:17.132Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:17.132Z",
-   "to": "2026-11-01T21:15:17.132Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:17.527Z",
-   "to": "2026-11-01T21:15:17.527Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:17.527Z",
-   "to": "2026-11-01T21:15:17.527Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:17.527Z",
-   "to": "2026-11-01T21:15:17.527Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:17.527Z",
-   "to": "2026-11-01T21:15:17.527Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:23.159Z",
-   "to": "2026-11-01T21:15:23.159Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:23.159Z",
-   "to": "2026-11-01T21:15:23.159Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:23.159Z",
-   "to": "2026-11-01T21:15:23.159Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:23.159Z",
-   "to": "2026-11-01T21:15:23.159Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:44.544Z",
-   "to": "2026-11-01T21:15:44.544Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:44.544Z",
-   "to": "2026-11-01T21:15:44.544Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:44.544Z",
-   "to": "2026-11-01T21:15:44.544Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:44.544Z",
-   "to": "2026-11-01T21:15:44.544Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:55.310Z",
-   "to": "2026-11-01T21:15:55.310Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:15:55.310Z",
-   "to": "2026-11-01T21:15:55.310Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:55.310Z",
-   "to": "2026-11-01T21:15:55.310Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:15:55.310Z",
-   "to": "2026-11-01T21:15:55.310Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:20:00.743Z",
-   "to": "2026-11-01T21:20:00.743Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:20:00.743Z",
-   "to": "2026-11-01T21:20:00.743Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:20:00.743Z",
-   "to": "2026-11-01T21:20:00.743Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:20:00.743Z",
-   "to": "2026-11-01T21:20:00.743Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:20:11.775Z",
-   "to": "2026-11-01T21:20:11.775Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:20:11.775Z",
-   "to": "2026-11-01T21:20:11.775Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:20:11.775Z",
-   "to": "2026-11-01T21:20:11.775Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:20:11.775Z",
-   "to": "2026-11-01T21:20:11.775Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:01.347Z",
-   "to": "2026-11-01T21:21:01.347Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:01.347Z",
-   "to": "2026-11-01T21:21:01.347Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:01.347Z",
-   "to": "2026-11-01T21:21:01.347Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:01.347Z",
-   "to": "2026-11-01T21:21:01.347Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:02.360Z",
-   "to": "2026-11-01T21:21:02.360Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:02.360Z",
-   "to": "2026-11-01T21:21:02.360Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:02.360Z",
-   "to": "2026-11-01T21:21:02.360Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:02.360Z",
-   "to": "2026-11-01T21:21:02.360Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:02.840Z",
-   "to": "2026-11-01T21:21:02.840Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:02.840Z",
-   "to": "2026-11-01T21:21:02.840Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:02.840Z",
-   "to": "2026-11-01T21:21:02.840Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:02.840Z",
-   "to": "2026-11-01T21:21:02.840Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:04.292Z",
-   "to": "2026-11-01T21:21:04.292Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:04.292Z",
-   "to": "2026-11-01T21:21:04.292Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:04.292Z",
-   "to": "2026-11-01T21:21:04.292Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:04.292Z",
-   "to": "2026-11-01T21:21:04.292Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:09.873Z",
-   "to": "2026-11-01T21:21:09.873Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:21:09.873Z",
-   "to": "2026-11-01T21:21:09.873Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:09.873Z",
-   "to": "2026-11-01T21:21:09.873Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:21:09.873Z",
-   "to": "2026-11-01T21:21:09.873Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:00.522Z",
-   "to": "2026-11-01T21:25:00.522Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:00.522Z",
-   "to": "2026-11-01T21:25:00.522Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:00.522Z",
-   "to": "2026-11-01T21:25:00.522Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:00.522Z",
-   "to": "2026-11-01T21:25:00.522Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:02.050Z",
-   "to": "2026-11-01T21:25:02.050Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:02.050Z",
-   "to": "2026-11-01T21:25:02.050Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:02.050Z",
-   "to": "2026-11-01T21:25:02.050Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:02.050Z",
-   "to": "2026-11-01T21:25:02.050Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:03.347Z",
-   "to": "2026-11-01T21:25:03.347Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:03.347Z",
-   "to": "2026-11-01T21:25:03.347Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:03.347Z",
-   "to": "2026-11-01T21:25:03.347Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:03.347Z",
-   "to": "2026-11-01T21:25:03.347Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:03.740Z",
-   "to": "2026-11-01T21:25:03.740Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:03.740Z",
-   "to": "2026-11-01T21:25:03.740Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:03.740Z",
-   "to": "2026-11-01T21:25:03.740Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:03.740Z",
-   "to": "2026-11-01T21:25:03.740Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:08.442Z",
-   "to": "2026-11-01T21:25:08.442Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:25:08.442Z",
-   "to": "2026-11-01T21:25:08.442Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:08.442Z",
-   "to": "2026-11-01T21:25:08.442Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:25:08.442Z",
-   "to": "2026-11-01T21:25:08.442Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:26:19.043Z",
-   "to": "2026-11-01T21:26:19.043Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:26:19.043Z",
-   "to": "2026-11-01T21:26:19.043Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:26:19.043Z",
-   "to": "2026-11-01T21:26:19.043Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:26:19.043Z",
-   "to": "2026-11-01T21:26:19.043Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:26:30.175Z",
-   "to": "2026-11-01T21:26:30.175Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:26:30.175Z",
-   "to": "2026-11-01T21:26:30.175Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:26:30.175Z",
-   "to": "2026-11-01T21:26:30.175Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:26:30.175Z",
-   "to": "2026-11-01T21:26:30.175Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:00.582Z",
-   "to": "2026-11-01T21:30:00.582Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:00.582Z",
-   "to": "2026-11-01T21:30:00.582Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:00.582Z",
-   "to": "2026-11-01T21:30:00.582Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:00.582Z",
-   "to": "2026-11-01T21:30:00.582Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:11.412Z",
-   "to": "2026-11-01T21:30:11.412Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:11.412Z",
-   "to": "2026-11-01T21:30:11.412Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:11.412Z",
-   "to": "2026-11-01T21:30:11.412Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:11.412Z",
-   "to": "2026-11-01T21:30:11.412Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:32.607Z",
-   "to": "2026-11-01T21:30:32.607Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:32.607Z",
-   "to": "2026-11-01T21:30:32.607Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:32.607Z",
-   "to": "2026-11-01T21:30:32.607Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:32.607Z",
-   "to": "2026-11-01T21:30:32.607Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:33.033Z",
-   "to": "2026-11-01T21:30:33.033Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:33.033Z",
-   "to": "2026-11-01T21:30:33.033Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:33.033Z",
-   "to": "2026-11-01T21:30:33.033Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:33.033Z",
-   "to": "2026-11-01T21:30:33.033Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:33.687Z",
-   "to": "2026-11-01T21:30:33.687Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:33.687Z",
-   "to": "2026-11-01T21:30:33.687Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:33.687Z",
-   "to": "2026-11-01T21:30:33.687Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:33.687Z",
-   "to": "2026-11-01T21:30:33.687Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:34.226Z",
-   "to": "2026-11-01T21:30:34.226Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:34.226Z",
-   "to": "2026-11-01T21:30:34.226Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:34.226Z",
-   "to": "2026-11-01T21:30:34.226Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:34.226Z",
-   "to": "2026-11-01T21:30:34.226Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:38.783Z",
-   "to": "2026-11-01T21:30:38.783Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:30:38.783Z",
-   "to": "2026-11-01T21:30:38.783Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:38.783Z",
-   "to": "2026-11-01T21:30:38.783Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:30:38.783Z",
-   "to": "2026-11-01T21:30:38.783Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:00.543Z",
-   "to": "2026-11-01T21:35:00.543Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:00.543Z",
-   "to": "2026-11-01T21:35:00.543Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:00.543Z",
-   "to": "2026-11-01T21:35:00.543Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:00.543Z",
-   "to": "2026-11-01T21:35:00.543Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:00.933Z",
-   "to": "2026-11-01T21:35:00.933Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:00.933Z",
-   "to": "2026-11-01T21:35:00.933Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:00.933Z",
-   "to": "2026-11-01T21:35:00.933Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:00.933Z",
-   "to": "2026-11-01T21:35:00.933Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:02.178Z",
-   "to": "2026-11-01T21:35:02.178Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:02.178Z",
-   "to": "2026-11-01T21:35:02.178Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:02.178Z",
-   "to": "2026-11-01T21:35:02.178Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:02.178Z",
-   "to": "2026-11-01T21:35:02.178Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:02.616Z",
-   "to": "2026-11-01T21:35:02.616Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:02.616Z",
-   "to": "2026-11-01T21:35:02.616Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:02.616Z",
-   "to": "2026-11-01T21:35:02.616Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:02.616Z",
-   "to": "2026-11-01T21:35:02.616Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:07.206Z",
-   "to": "2026-11-01T21:35:07.206Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:07.206Z",
-   "to": "2026-11-01T21:35:07.206Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:07.206Z",
-   "to": "2026-11-01T21:35:07.206Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:07.206Z",
-   "to": "2026-11-01T21:35:07.206Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:51.565Z",
-   "to": "2026-11-01T21:35:51.565Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:35:51.565Z",
-   "to": "2026-11-01T21:35:51.565Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:51.565Z",
-   "to": "2026-11-01T21:35:51.565Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:35:51.565Z",
-   "to": "2026-11-01T21:35:51.565Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:36:02.072Z",
-   "to": "2026-11-01T21:36:02.072Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:36:02.072Z",
-   "to": "2026-11-01T21:36:02.072Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:36:02.072Z",
-   "to": "2026-11-01T21:36:02.072Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:36:02.072Z",
-   "to": "2026-11-01T21:36:02.072Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:40:00.703Z",
-   "to": "2026-11-01T21:40:00.703Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:40:00.703Z",
-   "to": "2026-11-01T21:40:00.703Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:40:00.703Z",
-   "to": "2026-11-01T21:40:00.703Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:40:00.703Z",
-   "to": "2026-11-01T21:40:00.703Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:40:13.484Z",
-   "to": "2026-11-01T21:40:13.484Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:40:13.484Z",
-   "to": "2026-11-01T21:40:13.484Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:40:13.484Z",
-   "to": "2026-11-01T21:40:13.484Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:40:13.484Z",
-   "to": "2026-11-01T21:40:13.484Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:41:08.269Z",
-   "to": "2026-11-01T21:41:08.269Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-01T21:41:08.269Z",
-   "to": "2026-11-01T21:41:08.269Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to a points failure at Elephant & Castle. Tickets being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:41:08.269Z",
-   "to": "2026-11-01T21:41:08.269Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-01T21:41:08.269Z",
-   "to": "2026-11-01T21:41:08.269Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court and MINOR DELAYS on the rest the line due to train cancellations. Tickets being accepted on London Buses. "
   },
   {
    "line": "bakerloo",
@@ -994200,7 +992697,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-01T17:00:04.848Z",
-   "to": "2026-12-01T21:05:42.006Z",
+   "to": "2026-12-01T21:40:16.253Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Jubilee Line: Minor delays due to train cancellations.  "
@@ -994578,7 +993075,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-01T17:55:05.684Z",
-   "to": "2026-12-01T21:05:42.006Z",
+   "to": "2026-12-01T21:40:16.253Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Bakerloo Line: Minor delays due to train cancellations. "
@@ -995910,7 +994407,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-01T18:36:23.098Z",
-   "to": "2026-12-01T21:05:42.006Z",
+   "to": "2026-12-01T21:40:16.253Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays due to a points failure at Kennington and an earlier obstruction on the track at Morden.\r\n "
@@ -999132,7 +997629,7 @@
    "line": "windrush",
    "lineName": "Windrush",
    "from": "2026-12-01T20:45:01.118Z",
-   "to": "2026-12-01T21:05:42.006Z",
+   "to": "2026-12-01T21:40:16.253Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Windrush Line: Severe delays between Surrey Quays and West Croydon / Crystal Palace while we fix a faulty train at Forest Hill. GOOD SERVICE on the rest of the line.  "
@@ -999231,7 +997728,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-01T20:46:15.835Z",
-   "to": "2026-12-01T21:05:42.006Z",
+   "to": "2026-12-01T21:40:16.253Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Metropolitan Line: No service between Rickmansworth and Amersham/Chesham while we fix a signal failure at Chorleywood and remove a tree from the track. Tickets will be accepted on Chiltern Railways services. GOOD SERVICE on the rest of the line. "
@@ -999672,7 +998169,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-01T21:05:06.076Z",
-   "to": "2026-12-01T21:05:42.006Z",
+   "to": "2026-12-01T21:40:16.253Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Minor delays between Hayes & Harlington and Reading while we fix a points failure at Twyford. GOOD SERVICE on the rest of the line.  "
@@ -999730,6 +998227,825 @@
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:06:06.835Z",
+   "to": "2026-12-01T21:06:06.835Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:06:06.835Z",
+   "to": "2026-12-01T21:06:06.835Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:07:02.197Z",
+   "to": "2026-12-01T21:07:02.197Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:07:02.197Z",
+   "to": "2026-12-01T21:07:02.197Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:10:18.172Z",
+   "to": "2026-12-01T21:10:18.172Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:10:18.172Z",
+   "to": "2026-12-01T21:10:18.172Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:06.731Z",
+   "to": "2026-12-01T21:11:06.731Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:06.731Z",
+   "to": "2026-12-01T21:11:06.731Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:07.207Z",
+   "to": "2026-12-01T21:11:07.207Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:07.207Z",
+   "to": "2026-12-01T21:11:07.207Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:12.220Z",
+   "to": "2026-12-01T21:11:12.220Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:12.220Z",
+   "to": "2026-12-01T21:11:12.220Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:12.623Z",
+   "to": "2026-12-01T21:11:12.623Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:12.623Z",
+   "to": "2026-12-01T21:11:12.623Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:13.086Z",
+   "to": "2026-12-01T21:11:13.086Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:13.086Z",
+   "to": "2026-12-01T21:11:13.086Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:17.502Z",
+   "to": "2026-12-01T21:11:17.502Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:11:17.502Z",
+   "to": "2026-12-01T21:11:17.502Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:00.711Z",
+   "to": "2026-12-01T21:15:00.711Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:00.711Z",
+   "to": "2026-12-01T21:15:00.711Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:01.256Z",
+   "to": "2026-12-01T21:15:01.256Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:01.256Z",
+   "to": "2026-12-01T21:15:01.256Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:06.137Z",
+   "to": "2026-12-01T21:15:06.137Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:06.137Z",
+   "to": "2026-12-01T21:15:06.137Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:06.534Z",
+   "to": "2026-12-01T21:15:06.534Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:06.534Z",
+   "to": "2026-12-01T21:15:06.534Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:06.905Z",
+   "to": "2026-12-01T21:15:06.905Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:06.905Z",
+   "to": "2026-12-01T21:15:06.905Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:11.048Z",
+   "to": "2026-12-01T21:15:11.048Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:11.048Z",
+   "to": "2026-12-01T21:15:11.048Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:46.248Z",
+   "to": "2026-12-01T21:15:46.248Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:15:46.248Z",
+   "to": "2026-12-01T21:15:46.248Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:20:16.421Z",
+   "to": "2026-12-01T21:20:16.421Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:20:16.421Z",
+   "to": "2026-12-01T21:20:16.421Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:20:57.476Z",
+   "to": "2026-12-01T21:20:57.476Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:20:57.476Z",
+   "to": "2026-12-01T21:20:57.476Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:20:57.975Z",
+   "to": "2026-12-01T21:20:57.975Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:20:57.975Z",
+   "to": "2026-12-01T21:20:57.975Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:02.999Z",
+   "to": "2026-12-01T21:21:02.999Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:02.999Z",
+   "to": "2026-12-01T21:21:02.999Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:05.821Z",
+   "to": "2026-12-01T21:21:05.821Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:05.821Z",
+   "to": "2026-12-01T21:21:05.821Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:06.236Z",
+   "to": "2026-12-01T21:21:06.236Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:06.236Z",
+   "to": "2026-12-01T21:21:06.236Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:10.939Z",
+   "to": "2026-12-01T21:21:10.939Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:21:10.939Z",
+   "to": "2026-12-01T21:21:10.939Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:00.681Z",
+   "to": "2026-12-01T21:25:00.681Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:00.681Z",
+   "to": "2026-12-01T21:25:00.681Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:01.072Z",
+   "to": "2026-12-01T21:25:01.072Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:01.072Z",
+   "to": "2026-12-01T21:25:01.072Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:05.354Z",
+   "to": "2026-12-01T21:25:05.354Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:05.354Z",
+   "to": "2026-12-01T21:25:05.354Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:05.884Z",
+   "to": "2026-12-01T21:25:05.884Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:05.884Z",
+   "to": "2026-12-01T21:25:05.884Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:06.242Z",
+   "to": "2026-12-01T21:25:06.242Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:06.242Z",
+   "to": "2026-12-01T21:25:06.242Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:10.298Z",
+   "to": "2026-12-01T21:25:10.298Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:10.298Z",
+   "to": "2026-12-01T21:25:10.298Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:34.120Z",
+   "to": "2026-12-01T21:25:34.120Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:25:34.120Z",
+   "to": "2026-12-01T21:25:34.120Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:17.422Z",
+   "to": "2026-12-01T21:30:17.422Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:17.422Z",
+   "to": "2026-12-01T21:30:17.422Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:45.866Z",
+   "to": "2026-12-01T21:30:45.866Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:45.866Z",
+   "to": "2026-12-01T21:30:45.866Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:46.773Z",
+   "to": "2026-12-01T21:30:46.773Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:46.773Z",
+   "to": "2026-12-01T21:30:46.773Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:51.244Z",
+   "to": "2026-12-01T21:30:51.244Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:51.244Z",
+   "to": "2026-12-01T21:30:51.244Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:51.604Z",
+   "to": "2026-12-01T21:30:51.604Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:51.604Z",
+   "to": "2026-12-01T21:30:51.604Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:51.964Z",
+   "to": "2026-12-01T21:30:51.964Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:51.964Z",
+   "to": "2026-12-01T21:30:51.964Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:56.185Z",
+   "to": "2026-12-01T21:30:56.185Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:30:56.185Z",
+   "to": "2026-12-01T21:30:56.185Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:01.326Z",
+   "to": "2026-12-01T21:35:01.326Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:01.326Z",
+   "to": "2026-12-01T21:35:01.326Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:01.803Z",
+   "to": "2026-12-01T21:35:01.803Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:01.803Z",
+   "to": "2026-12-01T21:35:01.803Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:06.074Z",
+   "to": "2026-12-01T21:35:06.074Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:06.074Z",
+   "to": "2026-12-01T21:35:06.074Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:07.395Z",
+   "to": "2026-12-01T21:35:07.395Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:07.395Z",
+   "to": "2026-12-01T21:35:07.395Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:07.808Z",
+   "to": "2026-12-01T21:35:07.808Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:07.808Z",
+   "to": "2026-12-01T21:35:07.808Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:12.061Z",
+   "to": "2026-12-01T21:35:12.061Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:35:12.061Z",
+   "to": "2026-12-01T21:35:12.061Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:36:31.393Z",
+   "to": "2026-12-01T21:36:31.393Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:36:31.393Z",
+   "to": "2026-12-01T21:36:31.393Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:40:16.253Z",
+   "to": "2026-12-01T21:40:16.253Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS between Acton Town and Rayners Lane / Heathrow Terminals and MINOR DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:40:16.253Z",
+   "to": "2026-12-01T21:40:16.253Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS between Acton Town and Rayners Lane / Heathrow Terminals and MINOR DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-01T21:40:16.253Z",
+   "to": "2026-12-01T21:40:16.253Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS between Acton Town and Rayners Lane / Heathrow Terminals and MINOR DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services. "
   }
  ]
 }
