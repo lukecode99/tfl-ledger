@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T06:15:13.728Z",
- "sinceISO": "2026-11-02T06:15:01.354Z",
+ "generatedAt": "2026-12-02T06:21:23.413Z",
+ "sinceISO": "2026-11-02T06:21:12.211Z",
  "coverage": [
   {
-   "from": "2026-11-02T06:15:01.604Z",
+   "from": "2026-11-02T06:25:00.710Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 42452
+   "polls": 42438
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,29 +24,11 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-12-02T06:15:01.026Z",
-   "polls": 16687
+   "to": "2026-12-02T06:21:11.784Z",
+   "polls": 16700
   }
  ],
  "spans": [
-  {
-   "line": "hammersmith-city",
-   "lineName": "Hammersmith & City",
-   "from": "2026-11-02T06:15:01.604Z",
-   "to": "2026-11-02T10:25:48.934Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-02T06:15:01.604Z",
-   "to": "2026-11-03T01:20:00.614Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
   {
    "line": "dlr",
    "lineName": "DLR",
@@ -55,6 +37,24 @@
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Docklands Light Railway: No service between Stratford and Bow Church while we deal with a customer incident at Pudding Mill Lane. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-11-02T06:25:00.710Z",
+   "to": "2026-11-02T10:25:48.934Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-02T06:25:00.710Z",
+   "to": "2026-11-03T01:20:00.614Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
   },
   {
    "line": "waterloo-city",
@@ -988566,7 +988566,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-02T04:25:04.977Z",
-   "to": "2026-12-02T06:15:01.026Z",
+   "to": "2026-12-02T06:21:11.784Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -988584,7 +988584,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-02T06:05:04.812Z",
-   "to": "2026-12-02T06:15:01.026Z",
+   "to": "2026-12-02T06:21:11.784Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. "
@@ -988593,10 +988593,19 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-02T06:15:01.026Z",
-   "to": "2026-12-02T06:15:01.026Z",
+   "to": "2026-12-02T06:20:03.012Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between Earl's Court and Barking eastbound only due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-02T06:21:11.784Z",
+   "to": "2026-12-02T06:21:11.784Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Tower Hill and Barking eastbound only due to train cancellations. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
