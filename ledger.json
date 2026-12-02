@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T09:40:39.110Z",
- "sinceISO": "2026-11-02T09:40:31.802Z",
+ "generatedAt": "2026-12-02T09:45:17.760Z",
+ "sinceISO": "2026-11-02T09:45:05.817Z",
  "coverage": [
   {
-   "from": "2026-11-02T09:40:42.276Z",
+   "from": "2026-11-02T09:45:17.477Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 42169
+   "polls": 42163
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,15 +24,15 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-12-02T09:40:30.739Z",
-   "polls": 17016
+   "to": "2026-12-02T09:45:05.368Z",
+   "polls": 17021
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-02T09:40:42.276Z",
+   "from": "2026-11-02T09:45:17.477Z",
    "to": "2026-11-02T11:00:37.018Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -41,7 +41,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-02T09:40:42.276Z",
+   "from": "2026-11-02T09:45:17.477Z",
    "to": "2026-11-02T09:56:14.429Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -50,7 +50,7 @@
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-02T09:40:42.276Z",
+   "from": "2026-11-02T09:45:17.477Z",
    "to": "2026-11-02T10:00:32.543Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -59,56 +59,11 @@
   {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-02T09:40:42.276Z",
+   "from": "2026-11-02T09:45:17.477Z",
    "to": "2026-11-02T10:25:48.934Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-02T09:40:42.276Z",
-   "to": "2026-11-02T09:41:25.633Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service while we deal with a trespasser on the track at Ruislip. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-02T09:40:42.276Z",
-   "to": "2026-11-02T09:45:00.486Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to a trespasser on the track at Ruislip. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-02T09:40:42.276Z",
-   "to": "2026-11-03T01:20:00.614Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-02T09:40:42.276Z",
-   "to": "2026-11-02T09:46:44.601Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-02T09:45:00.486Z",
-   "to": "2026-11-02T09:45:00.486Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Ruislip. GOOD SERVICE on the rest of the line. "
   },
   {
    "line": "metropolitan",
@@ -127,6 +82,24 @@
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to a trespasser on the track at Ruislip. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-02T09:45:17.477Z",
+   "to": "2026-11-03T01:20:00.614Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-11-02T09:45:17.477Z",
+   "to": "2026-11-02T09:46:44.601Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Victoria Line: Minor delays due to train cancellations. "
   },
   {
    "line": "piccadilly",
@@ -986991,7 +986964,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-02T04:25:04.977Z",
-   "to": "2026-12-02T09:40:30.739Z",
+   "to": "2026-12-02T09:45:05.368Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -987009,7 +986982,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-02T06:05:04.812Z",
-   "to": "2026-12-02T09:40:30.739Z",
+   "to": "2026-12-02T09:45:05.368Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. "
@@ -987054,7 +987027,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-02T08:06:44.963Z",
-   "to": "2026-12-02T09:40:30.739Z",
+   "to": "2026-12-02T09:45:05.368Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations.  "
@@ -987549,7 +987522,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-02T09:20:00.988Z",
-   "to": "2026-12-02T09:40:30.739Z",
+   "to": "2026-12-02T09:45:05.368Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. "
@@ -988183,6 +988156,213 @@
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:40:47.934Z",
+   "to": "2026-12-02T09:40:47.934Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:40:47.934Z",
+   "to": "2026-12-02T09:40:47.934Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:40:47.934Z",
+   "to": "2026-12-02T09:40:47.934Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:40:47.934Z",
+   "to": "2026-12-02T09:40:47.934Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:40:47.934Z",
+   "to": "2026-12-02T09:40:47.934Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:28.392Z",
+   "to": "2026-12-02T09:41:28.392Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:28.392Z",
+   "to": "2026-12-02T09:41:28.392Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:28.392Z",
+   "to": "2026-12-02T09:41:28.392Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:28.392Z",
+   "to": "2026-12-02T09:41:28.392Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:28.392Z",
+   "to": "2026-12-02T09:41:28.392Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.406Z",
+   "to": "2026-12-02T09:41:34.406Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.406Z",
+   "to": "2026-12-02T09:41:34.406Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.406Z",
+   "to": "2026-12-02T09:41:34.406Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.406Z",
+   "to": "2026-12-02T09:41:34.406Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.406Z",
+   "to": "2026-12-02T09:41:34.406Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.775Z",
+   "to": "2026-12-02T09:41:34.775Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.775Z",
+   "to": "2026-12-02T09:41:34.775Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.775Z",
+   "to": "2026-12-02T09:41:34.775Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.775Z",
+   "to": "2026-12-02T09:41:34.775Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:41:34.775Z",
+   "to": "2026-12-02T09:41:34.775Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:45:05.368Z",
+   "to": "2026-12-02T09:45:05.368Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. Tickets are being accepted on London Buses and Chiltern Railways via any reasonable route. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:45:05.368Z",
+   "to": "2026-12-02T09:45:05.368Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. Tickets are being accepted on London Buses and Chiltern Railways via any reasonable route. GOOD SERVICE on the rest of the line.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:45:05.368Z",
+   "to": "2026-12-02T09:45:05.368Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations and  MINOR DELAYS between White City and Leytonstone eastbound only. Tickets are being accepted on London Buses and Chiltern Railways via any reasonable route. GOOD SERVICE on the rest of the line.\r\n "
   }
  ]
 }
