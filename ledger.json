@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T16:25:12.216Z",
- "sinceISO": "2026-11-02T16:25:01.736Z",
+ "generatedAt": "2026-12-02T16:45:22.356Z",
+ "sinceISO": "2026-11-02T16:45:11.215Z",
  "coverage": [
   {
-   "from": "2026-11-02T16:25:03.440Z",
+   "from": "2026-11-02T16:45:58.164Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 41603
+   "polls": 41572
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,15 +24,24 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-12-02T16:25:01.435Z",
-   "polls": 17661
+   "to": "2026-12-02T16:45:10.868Z",
+   "polls": 17694
   }
  ],
  "spans": [
   {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-02T16:45:58.164Z",
+   "to": "2026-11-02T17:20:11.617Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-02T16:25:03.440Z",
+   "from": "2026-11-02T16:45:58.164Z",
    "to": "2026-11-02T17:21:29.636Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -41,20 +50,11 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-02T16:25:03.440Z",
+   "from": "2026-11-02T16:45:58.164Z",
    "to": "2026-11-03T01:20:00.614Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-02T16:30:01.079Z",
-   "to": "2026-11-02T17:20:11.617Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. "
   },
   {
    "line": "victoria",
@@ -985965,7 +985965,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-02T04:25:04.977Z",
-   "to": "2026-12-02T16:25:01.435Z",
+   "to": "2026-12-02T16:45:10.868Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -985983,7 +985983,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-02T06:05:04.812Z",
-   "to": "2026-12-02T16:25:01.435Z",
+   "to": "2026-12-02T16:45:10.868Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. "
@@ -991392,7 +991392,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-02T14:40:00.866Z",
-   "to": "2026-12-02T16:25:01.435Z",
+   "to": "2026-12-02T16:45:10.868Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Chiltern Railways, Greater Anglia and Great Western Railway services via any reasonable route. "
@@ -991410,7 +991410,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-02T16:25:01.435Z",
-   "to": "2026-12-02T16:25:01.435Z",
+   "to": "2026-12-02T16:45:10.868Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Chalfont & Latimer and Amersham due to train cancellations. The next southbound train will be at 17:10. GOOD SERVICE on the rest of the line. "
@@ -991419,10 +991419,19 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-02T16:25:01.435Z",
-   "to": "2026-12-02T16:25:01.435Z",
+   "to": "2026-12-02T16:45:04.924Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Mildmay Line: Severe delays between Gospel Oak and Richmond/Clapham Junction due to an earlier person ill on a train at Brondesbury Park. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-02T16:45:10.868Z",
+   "to": "2026-12-02T16:45:10.868Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Mildmay Line: No service while we fix a signal failure at Willesden Junction and due to an earlier person ill on a train at Brondesbury Park. London Underground are accepting tickets via any reasonable route. "
   }
  ]
 }
