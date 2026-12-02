@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T09:20:11.272Z",
- "sinceISO": "2026-11-02T09:20:01.639Z",
+ "generatedAt": "2026-12-02T09:36:14.988Z",
+ "sinceISO": "2026-11-02T09:36:04.116Z",
  "coverage": [
   {
-   "from": "2026-11-02T09:20:03.522Z",
+   "from": "2026-11-02T09:36:11.704Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 42198
+   "polls": 42172
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,24 +24,15 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-12-02T09:20:00.988Z",
-   "polls": 16981
+   "to": "2026-12-02T09:36:03.157Z",
+   "polls": 17008
   }
  ],
  "spans": [
   {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-02T09:26:41.843Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: Minor delays due to train cancellations. "
-  },
-  {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-02T09:20:03.522Z",
+   "from": "2026-11-02T09:36:11.704Z",
    "to": "2026-11-02T11:00:37.018Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -50,61 +41,7 @@
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-02T09:20:12.663Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Circle Line: Severe delays due to an earlier obstruction on the track at Gloucester Road.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-02T09:21:39.182Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays due to train cancellations and an earlier obstruction on the tracks at Gloucester Road. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line and South Western Railway.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-02T10:00:32.543Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Minor delays between Hayes & Harlington and Heathrow Terminal 4 while police respond to a incident. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "hammersmith-city",
-   "lineName": "Hammersmith & City",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-02T10:25:48.934Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-03T01:20:00.614Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-02T09:20:03.522Z",
-   "to": "2026-11-02T09:46:44.601Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-02T09:21:13.876Z",
+   "from": "2026-11-02T09:36:11.704Z",
    "to": "2026-11-02T09:40:00.866Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -113,11 +50,47 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-02T09:25:18.443Z",
+   "from": "2026-11-02T09:36:11.704Z",
    "to": "2026-11-02T09:56:14.429Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays eastbound only due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-02T09:36:11.704Z",
+   "to": "2026-11-02T10:00:32.543Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Minor delays between Hayes & Harlington and Heathrow Terminal 4 while police respond to a incident. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-11-02T09:36:11.704Z",
+   "to": "2026-11-02T10:25:48.934Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-02T09:36:11.704Z",
+   "to": "2026-11-03T01:20:00.614Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-11-02T09:36:11.704Z",
+   "to": "2026-11-02T09:46:44.601Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Victoria Line: Minor delays due to train cancellations. "
   },
   {
    "line": "metropolitan",
@@ -987027,7 +987000,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-02T04:25:04.977Z",
-   "to": "2026-12-02T09:20:00.988Z",
+   "to": "2026-12-02T09:36:03.157Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -987045,7 +987018,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-02T06:05:04.812Z",
-   "to": "2026-12-02T09:20:00.988Z",
+   "to": "2026-12-02T09:36:03.157Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. "
@@ -987090,7 +987063,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-02T08:06:44.963Z",
-   "to": "2026-12-02T09:20:00.988Z",
+   "to": "2026-12-02T09:36:03.157Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations.  "
@@ -987585,10 +987558,505 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-02T09:20:00.988Z",
-   "to": "2026-12-02T09:20:00.988Z",
+   "to": "2026-12-02T09:36:03.157Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:20:20.356Z",
+   "to": "2026-12-02T09:20:20.356Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:20:20.356Z",
+   "to": "2026-12-02T09:20:20.356Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:20:32.041Z",
+   "to": "2026-12-02T09:20:32.041Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:20:32.041Z",
+   "to": "2026-12-02T09:20:32.041Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:20:32.466Z",
+   "to": "2026-12-02T09:20:32.466Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:20:32.466Z",
+   "to": "2026-12-02T09:20:32.466Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:39.229Z",
+   "to": "2026-12-02T09:21:39.229Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:39.229Z",
+   "to": "2026-12-02T09:21:39.229Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:39.939Z",
+   "to": "2026-12-02T09:21:39.939Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:39.939Z",
+   "to": "2026-12-02T09:21:39.939Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:40.349Z",
+   "to": "2026-12-02T09:21:40.349Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:40.349Z",
+   "to": "2026-12-02T09:21:40.349Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:48.422Z",
+   "to": "2026-12-02T09:21:48.422Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:21:48.422Z",
+   "to": "2026-12-02T09:21:48.422Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:00.870Z",
+   "to": "2026-12-02T09:25:00.870Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:00.870Z",
+   "to": "2026-12-02T09:25:00.870Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:01.852Z",
+   "to": "2026-12-02T09:25:01.852Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:01.852Z",
+   "to": "2026-12-02T09:25:01.852Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:09.845Z",
+   "to": "2026-12-02T09:25:09.845Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:09.845Z",
+   "to": "2026-12-02T09:25:09.845Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:59.496Z",
+   "to": "2026-12-02T09:25:59.496Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:25:59.496Z",
+   "to": "2026-12-02T09:25:59.496Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:26:11.586Z",
+   "to": "2026-12-02T09:26:11.586Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:26:11.586Z",
+   "to": "2026-12-02T09:26:11.586Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:26:12.176Z",
+   "to": "2026-12-02T09:26:12.176Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:26:12.176Z",
+   "to": "2026-12-02T09:26:12.176Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:26:13.705Z",
+   "to": "2026-12-02T09:26:13.705Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:26:13.705Z",
+   "to": "2026-12-02T09:26:13.705Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:27:05.603Z",
+   "to": "2026-12-02T09:27:05.603Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:27:05.603Z",
+   "to": "2026-12-02T09:27:05.603Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:12.521Z",
+   "to": "2026-12-02T09:30:12.521Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:12.521Z",
+   "to": "2026-12-02T09:30:12.521Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:13.486Z",
+   "to": "2026-12-02T09:30:13.486Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:13.486Z",
+   "to": "2026-12-02T09:30:13.486Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:13.852Z",
+   "to": "2026-12-02T09:30:13.852Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:13.852Z",
+   "to": "2026-12-02T09:30:13.852Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:14.205Z",
+   "to": "2026-12-02T09:30:14.205Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:14.205Z",
+   "to": "2026-12-02T09:30:14.205Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:20.509Z",
+   "to": "2026-12-02T09:30:20.509Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:20.509Z",
+   "to": "2026-12-02T09:30:20.509Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:28.934Z",
+   "to": "2026-12-02T09:30:28.934Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:28.934Z",
+   "to": "2026-12-02T09:30:28.934Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:35.019Z",
+   "to": "2026-12-02T09:30:35.019Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:30:35.019Z",
+   "to": "2026-12-02T09:30:35.019Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:31:55.851Z",
+   "to": "2026-12-02T09:31:55.851Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:31:55.851Z",
+   "to": "2026-12-02T09:31:55.851Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:35:08.632Z",
+   "to": "2026-12-02T09:35:08.632Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:35:08.632Z",
+   "to": "2026-12-02T09:35:08.632Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:35:14.854Z",
+   "to": "2026-12-02T09:35:14.854Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:35:14.854Z",
+   "to": "2026-12-02T09:35:14.854Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:35:15.218Z",
+   "to": "2026-12-02T09:35:15.218Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:35:15.218Z",
+   "to": "2026-12-02T09:35:15.218Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line. \r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:36:03.157Z",
+   "to": "2026-12-02T09:36:03.157Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:36:03.157Z",
+   "to": "2026-12-02T09:36:03.157Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line eastbound only.\r\n "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-02T09:36:03.157Z",
+   "to": "2026-12-02T09:36:03.157Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line eastbound only.\r\n "
   }
  ]
 }
