@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-03T05:42:44.014Z",
- "sinceISO": "2026-11-03T05:42:33.800Z",
+ "generatedAt": "2026-12-03T05:50:17.752Z",
+ "sinceISO": "2026-11-03T05:50:07.772Z",
  "coverage": [
   {
-   "from": "2026-11-03T05:45:00.436Z",
+   "from": "2026-11-03T05:50:19.536Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 40484
+   "polls": 40476
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -24,15 +24,15 @@
   },
   {
    "from": "2026-11-23T23:58:05.418Z",
-   "to": "2026-12-03T05:42:33.509Z",
-   "polls": 18939
+   "to": "2026-12-03T05:50:07.471Z",
+   "polls": 18948
   }
  ],
  "spans": [
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-03T05:45:00.436Z",
+   "from": "2026-11-03T05:50:19.536Z",
    "to": "2026-11-03T06:35:08.813Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -41,7 +41,7 @@
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-03T05:45:00.436Z",
+   "from": "2026-11-03T05:50:19.536Z",
    "to": "2026-11-03T09:35:33.649Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -50,7 +50,7 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-03T05:45:00.436Z",
+   "from": "2026-11-03T05:50:19.536Z",
    "to": "2026-11-03T06:05:48.346Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -59,7 +59,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-03T05:45:00.436Z",
+   "from": "2026-11-03T05:50:19.536Z",
    "to": "2026-11-03T06:16:10.024Z",
    "severity": 5,
    "description": "Part Closure",
@@ -68,8 +68,17 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-03T05:45:00.436Z",
-   "to": "2026-11-03T05:45:40.759Z",
+   "from": "2026-11-03T05:50:19.536Z",
+   "to": "2026-11-03T05:50:19.536Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Tuesday 3, Wednesday 4, Thursday 5 and Friday 6 November, the 0548 train from Barking Riverside to Gospel Oak and the 0624 train from Gospel Oak to Barking Riverside will not run"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-03T05:50:19.536Z",
+   "to": "2026-11-03T05:50:19.536Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
@@ -77,47 +86,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-03T05:45:00.436Z",
+   "from": "2026-11-03T05:50:19.536Z",
    "to": "2026-11-03T06:00:14.048Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00.\r\n "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-03T05:50:00.612Z",
-   "to": "2026-11-03T05:50:00.612Z",
-   "severity": 7,
-   "description": "Reduced Service",
-   "reason": "SUFFRAGETTE LINE: Tuesday 3, Wednesday 4, Thursday 5 and Friday 6 November, the 0548 train from Barking Riverside to Gospel Oak and the 0624 train from Gospel Oak to Barking Riverside will not run"
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-03T05:50:00.612Z",
-   "to": "2026-11-03T05:50:00.612Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-03T05:50:19.536Z",
-   "to": "2026-11-03T05:50:19.536Z",
-   "severity": 7,
-   "description": "Reduced Service",
-   "reason": "SUFFRAGETTE LINE: Tuesday 3, Wednesday 4, Thursday 5 and Friday 6 November, the 0548 train from Barking Riverside to Gospel Oak and the 0624 train from Gospel Oak to Barking Riverside will not run"
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-03T05:50:19.536Z",
-   "to": "2026-11-03T05:50:19.536Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
   },
   {
    "line": "suffragette",
@@ -1010157,7 +1010130,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-03T00:30:11.062Z",
-   "to": "2026-12-03T05:42:33.509Z",
+   "to": "2026-12-03T05:50:07.471Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
@@ -1012083,7 +1012056,7 @@
    "line": "suffragette",
    "lineName": "Suffragette",
    "from": "2026-12-03T05:20:05.294Z",
-   "to": "2026-12-03T05:42:33.509Z",
+   "to": "2026-12-03T05:50:07.471Z",
    "severity": 2,
    "description": "Suspended",
    "reason": "Suffragette Line: No service on the entire line due to a late finish of engineering work. London Underground are accepting tickets via any reasonable route. "
@@ -1012110,10 +1012083,172 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-03T05:42:33.509Z",
-   "to": "2026-12-03T05:42:33.509Z",
+   "to": "2026-12-03T05:45:10.666Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:10.666Z",
+   "to": "2026-12-03T05:45:10.666Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:13.016Z",
+   "to": "2026-12-03T05:45:13.016Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:13.016Z",
+   "to": "2026-12-03T05:45:13.016Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:13.375Z",
+   "to": "2026-12-03T05:45:13.375Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:13.375Z",
+   "to": "2026-12-03T05:45:13.375Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:13.733Z",
+   "to": "2026-12-03T05:45:13.733Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:13.733Z",
+   "to": "2026-12-03T05:45:13.733Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:26.969Z",
+   "to": "2026-12-03T05:45:26.969Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:26.969Z",
+   "to": "2026-12-03T05:45:26.969Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:27.534Z",
+   "to": "2026-12-03T05:45:27.534Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:27.534Z",
+   "to": "2026-12-03T05:45:27.534Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:29.751Z",
+   "to": "2026-12-03T05:45:29.751Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:29.751Z",
+   "to": "2026-12-03T05:45:29.751Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:30.086Z",
+   "to": "2026-12-03T05:45:30.086Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:45:30.086Z",
+   "to": "2026-12-03T05:45:30.086Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:50:07.471Z",
+   "to": "2026-12-03T05:50:07.471Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-03T05:50:07.471Z",
+   "to": "2026-12-03T05:50:07.471Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-03T05:50:07.471Z",
+   "to": "2026-12-03T05:50:07.471Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Piccadilly Line: Severe delays between Cockfosters and Acton Town westbound only while we fix a points failure at Cockfosters. Tickets are being accepted on London Buses, Great Northern and Weaver line services. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
