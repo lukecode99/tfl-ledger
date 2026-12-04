@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-04T14:20:14.241Z",
- "sinceISO": "2026-11-04T14:20:01.723Z",
+ "generatedAt": "2026-12-04T14:40:10.511Z",
+ "sinceISO": "2026-11-04T14:40:01.659Z",
  "coverage": [
   {
-   "from": "2026-11-04T14:20:29.978Z",
+   "from": "2026-11-04T14:40:27.801Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 37747
+   "polls": 37719
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -29,24 +29,24 @@
   },
   {
    "from": "2026-12-03T08:54:29.878Z",
-   "to": "2026-12-04T14:20:01.301Z",
-   "polls": 2815
+   "to": "2026-12-04T14:40:01.361Z",
+   "polls": 2847
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-04T14:20:29.978Z",
-   "to": "2026-11-04T14:36:10.850Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Stonebridge Park. Tickets are being accepted on London Buses,  and London Northwestern Railway.  "
+   "from": "2026-11-04T14:40:27.801Z",
+   "to": "2026-11-04T16:50:26.215Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays due to an earlier signal failure at Stonebridge Park.  "
   },
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-04T14:20:29.978Z",
+   "from": "2026-11-04T14:40:27.801Z",
    "to": "2026-11-04T17:02:53.779Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -55,7 +55,7 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-04T14:20:29.978Z",
+   "from": "2026-11-04T14:40:27.801Z",
    "to": "2026-11-04T14:45:41.348Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -64,7 +64,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-04T14:20:29.978Z",
+   "from": "2026-11-04T14:40:27.801Z",
    "to": "2026-11-04T14:51:01.500Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -73,20 +73,11 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-04T14:20:29.978Z",
+   "from": "2026-11-04T14:40:27.801Z",
    "to": "2026-11-05T01:25:00.606Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-04T14:40:00.610Z",
-   "to": "2026-11-04T16:50:26.215Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: Minor delays due to an earlier signal failure at Stonebridge Park.  "
   },
   {
    "line": "district",
@@ -998597,10 +998588,28 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-04T14:20:01.301Z",
-   "to": "2026-12-04T14:20:01.301Z",
+   "to": "2026-12-04T14:40:01.361Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. No service between Northfields and Heathrow terminals while we deal with trespassers on the track. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-04T14:40:01.361Z",
+   "to": "2026-12-04T14:40:01.361Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway and MINOR DELAYS between North Acton and West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-04T14:40:01.361Z",
+   "to": "2026-12-04T14:40:01.361Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway and MINOR DELAYS between North Acton and West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
