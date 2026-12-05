@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T20:10:19.713Z",
- "sinceISO": "2026-11-05T20:10:07.289Z",
+ "generatedAt": "2026-12-05T20:10:38.387Z",
+ "sinceISO": "2026-11-05T20:10:30.354Z",
  "coverage": [
   {
-   "from": "2026-11-05T20:10:09.739Z",
+   "from": "2026-11-05T20:10:51.340Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 35252
+   "polls": 35250
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -44,24 +44,15 @@
   },
   {
    "from": "2026-12-04T22:54:09.757Z",
-   "to": "2026-12-05T20:10:06.997Z",
-   "polls": 2038
+   "to": "2026-12-05T20:10:30.053Z",
+   "polls": 2039
   }
  ],
  "spans": [
   {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-05T20:10:09.739Z",
-   "to": "2026-11-05T20:10:11.567Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: Minor delays while we fix a signal failure at Edgware Road. "
-  },
-  {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-05T20:10:09.739Z",
+   "from": "2026-11-05T20:10:51.340Z",
    "to": "2026-11-05T23:10:47.802Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -70,7 +61,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-05T20:10:09.739Z",
+   "from": "2026-11-05T20:10:51.340Z",
    "to": "2026-11-05T20:36:20.677Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -79,7 +70,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-05T20:10:09.739Z",
+   "from": "2026-11-05T20:10:51.340Z",
    "to": "2026-11-06T01:20:02.177Z",
    "severity": 5,
    "description": "Part Closure",
@@ -1026080,7 +1026071,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-05T15:31:32.685Z",
-   "to": "2026-12-05T20:10:06.997Z",
+   "to": "2026-12-05T20:10:30.053Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -1045341,6 +1045332,69 @@
    "lineName": "Windrush",
    "from": "2026-12-05T20:10:06.997Z",
    "to": "2026-12-05T20:10:06.997Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T20:10:30.053Z",
+   "to": "2026-12-05T20:10:30.053Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
