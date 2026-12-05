@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T08:55:08.813Z",
- "sinceISO": "2026-11-05T08:55:01.881Z",
+ "generatedAt": "2026-12-05T09:56:18.034Z",
+ "sinceISO": "2026-11-05T09:56:06.550Z",
  "coverage": [
   {
-   "from": "2026-11-05T08:55:03.478Z",
+   "from": "2026-11-05T10:00:02.648Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 36198
+   "polls": 36107
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -44,15 +44,24 @@
   },
   {
    "from": "2026-12-04T22:54:09.757Z",
-   "to": "2026-12-05T08:55:01.233Z",
-   "polls": 958
+   "to": "2026-12-05T09:56:06.134Z",
+   "polls": 1059
   }
  ],
  "spans": [
   {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-11-05T10:00:02.648Z",
+   "to": "2026-11-05T10:15:58.870Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Minor delays between Leytonstone and White city westbound only while we fix a signal failure at Oxford Circus. GOOD SERVICE on the rest of the line.  "
+  },
+  {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-05T08:55:03.478Z",
+   "from": "2026-11-05T10:00:02.648Z",
    "to": "2026-11-05T11:51:11.517Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -61,7 +70,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-05T08:55:03.478Z",
+   "from": "2026-11-05T10:00:02.648Z",
    "to": "2026-11-05T10:05:25.655Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -70,7 +79,7 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-05T08:55:03.478Z",
+   "from": "2026-11-05T10:00:02.648Z",
    "to": "2026-11-05T10:21:13.814Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -79,7 +88,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-05T08:55:03.478Z",
+   "from": "2026-11-05T10:00:02.648Z",
    "to": "2026-11-06T01:20:02.177Z",
    "severity": 5,
    "description": "Part Closure",
@@ -88,20 +97,11 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-05T08:55:03.478Z",
+   "from": "2026-11-05T10:00:02.648Z",
    "to": "2026-11-05T10:10:37.253Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations.  "
-  },
-  {
-   "line": "central",
-   "lineName": "Central",
-   "from": "2026-11-05T09:35:03.823Z",
-   "to": "2026-11-05T10:15:58.870Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Central Line: Minor delays between Leytonstone and White city westbound only while we fix a signal failure at Oxford Circus. GOOD SERVICE on the rest of the line.  "
   },
   {
    "line": "central",
@@ -1002932,7 +1002932,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-05T08:45:04.827Z",
-   "to": "2026-12-05T08:55:01.233Z",
+   "to": "2026-12-05T09:56:06.134Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Northern Line: Severe delays due to an earlier faulty train at Clapham South. Tickets will be accepted on London Buses, London Trams, Thameslink and South Western Railway services via any reasonable route. "
@@ -1003545,6 +1003545,3642 @@
    "lineName": "Windrush",
    "from": "2026-12-05T08:55:01.233Z",
    "to": "2026-12-05T08:55:01.233Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:18.900Z",
+   "to": "2026-12-05T08:55:18.900Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:18.900Z",
+   "to": "2026-12-05T08:55:18.900Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:18.900Z",
+   "to": "2026-12-05T08:55:18.900Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:18.900Z",
+   "to": "2026-12-05T08:55:18.900Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:19.263Z",
+   "to": "2026-12-05T08:55:19.263Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:19.263Z",
+   "to": "2026-12-05T08:55:19.263Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:19.263Z",
+   "to": "2026-12-05T08:55:19.263Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:19.263Z",
+   "to": "2026-12-05T08:55:19.263Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:19.648Z",
+   "to": "2026-12-05T08:55:19.648Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:19.648Z",
+   "to": "2026-12-05T08:55:19.648Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:19.648Z",
+   "to": "2026-12-05T08:55:19.648Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:19.648Z",
+   "to": "2026-12-05T08:55:19.648Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:25.330Z",
+   "to": "2026-12-05T08:55:25.330Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:55:25.330Z",
+   "to": "2026-12-05T08:55:25.330Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:25.330Z",
+   "to": "2026-12-05T08:55:25.330Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:55:25.330Z",
+   "to": "2026-12-05T08:55:25.330Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:56:09.507Z",
+   "to": "2026-12-05T08:56:09.507Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:56:09.507Z",
+   "to": "2026-12-05T08:56:09.507Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:56:09.507Z",
+   "to": "2026-12-05T08:56:09.507Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:56:09.507Z",
+   "to": "2026-12-05T08:56:09.507Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:56:13.620Z",
+   "to": "2026-12-05T08:56:13.620Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:56:13.620Z",
+   "to": "2026-12-05T08:56:13.620Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:56:13.620Z",
+   "to": "2026-12-05T08:56:13.620Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:56:13.620Z",
+   "to": "2026-12-05T08:56:13.620Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:57:09.534Z",
+   "to": "2026-12-05T08:57:09.534Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T08:57:09.534Z",
+   "to": "2026-12-05T08:57:09.534Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:57:09.534Z",
+   "to": "2026-12-05T08:57:09.534Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T08:57:09.534Z",
+   "to": "2026-12-05T08:57:09.534Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:05.129Z",
+   "to": "2026-12-05T09:00:05.129Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:05.129Z",
+   "to": "2026-12-05T09:00:05.129Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:05.129Z",
+   "to": "2026-12-05T09:00:05.129Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:05.129Z",
+   "to": "2026-12-05T09:00:05.129Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:09.114Z",
+   "to": "2026-12-05T09:00:09.114Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:09.114Z",
+   "to": "2026-12-05T09:00:09.114Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:09.114Z",
+   "to": "2026-12-05T09:00:09.114Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:09.114Z",
+   "to": "2026-12-05T09:00:09.114Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:15.052Z",
+   "to": "2026-12-05T09:00:15.052Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:15.052Z",
+   "to": "2026-12-05T09:00:15.052Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:15.052Z",
+   "to": "2026-12-05T09:00:15.052Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:15.052Z",
+   "to": "2026-12-05T09:00:15.052Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:28.551Z",
+   "to": "2026-12-05T09:00:28.551Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:28.551Z",
+   "to": "2026-12-05T09:00:28.551Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:28.551Z",
+   "to": "2026-12-05T09:00:28.551Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:28.551Z",
+   "to": "2026-12-05T09:00:28.551Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:28.968Z",
+   "to": "2026-12-05T09:00:28.968Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:28.968Z",
+   "to": "2026-12-05T09:00:28.968Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:28.968Z",
+   "to": "2026-12-05T09:00:28.968Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:28.968Z",
+   "to": "2026-12-05T09:00:28.968Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:29.871Z",
+   "to": "2026-12-05T09:00:29.871Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:29.871Z",
+   "to": "2026-12-05T09:00:29.871Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:29.871Z",
+   "to": "2026-12-05T09:00:29.871Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:29.871Z",
+   "to": "2026-12-05T09:00:29.871Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:36.289Z",
+   "to": "2026-12-05T09:00:36.289Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:00:36.289Z",
+   "to": "2026-12-05T09:00:36.289Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:36.289Z",
+   "to": "2026-12-05T09:00:36.289Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:00:36.289Z",
+   "to": "2026-12-05T09:00:36.289Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:02:22.342Z",
+   "to": "2026-12-05T09:02:22.342Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:02:22.342Z",
+   "to": "2026-12-05T09:02:22.342Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:02:22.342Z",
+   "to": "2026-12-05T09:02:22.342Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:02:22.342Z",
+   "to": "2026-12-05T09:02:22.342Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:01.087Z",
+   "to": "2026-12-05T09:05:01.087Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:01.087Z",
+   "to": "2026-12-05T09:05:01.087Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:01.087Z",
+   "to": "2026-12-05T09:05:01.087Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:01.087Z",
+   "to": "2026-12-05T09:05:01.087Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:01.441Z",
+   "to": "2026-12-05T09:05:01.441Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:01.441Z",
+   "to": "2026-12-05T09:05:01.441Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:01.441Z",
+   "to": "2026-12-05T09:05:01.441Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:01.441Z",
+   "to": "2026-12-05T09:05:01.441Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:02.533Z",
+   "to": "2026-12-05T09:05:02.533Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:02.533Z",
+   "to": "2026-12-05T09:05:02.533Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:02.533Z",
+   "to": "2026-12-05T09:05:02.533Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:02.533Z",
+   "to": "2026-12-05T09:05:02.533Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:08.484Z",
+   "to": "2026-12-05T09:05:08.484Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:08.484Z",
+   "to": "2026-12-05T09:05:08.484Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:08.484Z",
+   "to": "2026-12-05T09:05:08.484Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:08.484Z",
+   "to": "2026-12-05T09:05:08.484Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:12.415Z",
+   "to": "2026-12-05T09:05:12.415Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:12.415Z",
+   "to": "2026-12-05T09:05:12.415Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:12.415Z",
+   "to": "2026-12-05T09:05:12.415Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:12.415Z",
+   "to": "2026-12-05T09:05:12.415Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:58.352Z",
+   "to": "2026-12-05T09:05:58.352Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:05:58.352Z",
+   "to": "2026-12-05T09:05:58.352Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:58.352Z",
+   "to": "2026-12-05T09:05:58.352Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:05:58.352Z",
+   "to": "2026-12-05T09:05:58.352Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:06:02.292Z",
+   "to": "2026-12-05T09:06:02.292Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:06:02.292Z",
+   "to": "2026-12-05T09:06:02.292Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:06:02.292Z",
+   "to": "2026-12-05T09:06:02.292Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:06:02.292Z",
+   "to": "2026-12-05T09:06:02.292Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:06:08.783Z",
+   "to": "2026-12-05T09:06:08.783Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:06:08.783Z",
+   "to": "2026-12-05T09:06:08.783Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:06:08.783Z",
+   "to": "2026-12-05T09:06:08.783Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:06:08.783Z",
+   "to": "2026-12-05T09:06:08.783Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:10:00.736Z",
+   "to": "2026-12-05T09:10:00.736Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:10:00.736Z",
+   "to": "2026-12-05T09:10:00.736Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:10:00.736Z",
+   "to": "2026-12-05T09:10:00.736Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:10:00.736Z",
+   "to": "2026-12-05T09:10:00.736Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:10:04.717Z",
+   "to": "2026-12-05T09:10:04.717Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:10:04.717Z",
+   "to": "2026-12-05T09:10:04.717Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:10:04.717Z",
+   "to": "2026-12-05T09:10:04.717Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:10:04.717Z",
+   "to": "2026-12-05T09:10:04.717Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:10:12.130Z",
+   "to": "2026-12-05T09:10:12.130Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:10:12.130Z",
+   "to": "2026-12-05T09:10:12.130Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:10:12.130Z",
+   "to": "2026-12-05T09:10:12.130Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:10:12.130Z",
+   "to": "2026-12-05T09:10:12.130Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:23.631Z",
+   "to": "2026-12-05T09:11:23.631Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:23.631Z",
+   "to": "2026-12-05T09:11:23.631Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:23.631Z",
+   "to": "2026-12-05T09:11:23.631Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:23.631Z",
+   "to": "2026-12-05T09:11:23.631Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:24.572Z",
+   "to": "2026-12-05T09:11:24.572Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:24.572Z",
+   "to": "2026-12-05T09:11:24.572Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:24.572Z",
+   "to": "2026-12-05T09:11:24.572Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:24.572Z",
+   "to": "2026-12-05T09:11:24.572Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:30.548Z",
+   "to": "2026-12-05T09:11:30.548Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:30.548Z",
+   "to": "2026-12-05T09:11:30.548Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:30.548Z",
+   "to": "2026-12-05T09:11:30.548Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:30.548Z",
+   "to": "2026-12-05T09:11:30.548Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:34.400Z",
+   "to": "2026-12-05T09:11:34.400Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:11:34.400Z",
+   "to": "2026-12-05T09:11:34.400Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:34.400Z",
+   "to": "2026-12-05T09:11:34.400Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:11:34.400Z",
+   "to": "2026-12-05T09:11:34.400Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:12:54.088Z",
+   "to": "2026-12-05T09:12:54.088Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:12:54.088Z",
+   "to": "2026-12-05T09:12:54.088Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:12:54.088Z",
+   "to": "2026-12-05T09:12:54.088Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:12:54.088Z",
+   "to": "2026-12-05T09:12:54.088Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:01.472Z",
+   "to": "2026-12-05T09:15:01.472Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:01.472Z",
+   "to": "2026-12-05T09:15:01.472Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:01.472Z",
+   "to": "2026-12-05T09:15:01.472Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:01.472Z",
+   "to": "2026-12-05T09:15:01.472Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:07.396Z",
+   "to": "2026-12-05T09:15:07.396Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:07.396Z",
+   "to": "2026-12-05T09:15:07.396Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:07.396Z",
+   "to": "2026-12-05T09:15:07.396Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:07.396Z",
+   "to": "2026-12-05T09:15:07.396Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:11.545Z",
+   "to": "2026-12-05T09:15:11.545Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:11.545Z",
+   "to": "2026-12-05T09:15:11.545Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:11.545Z",
+   "to": "2026-12-05T09:15:11.545Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:11.545Z",
+   "to": "2026-12-05T09:15:11.545Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:13.774Z",
+   "to": "2026-12-05T09:15:13.774Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:13.774Z",
+   "to": "2026-12-05T09:15:13.774Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:13.774Z",
+   "to": "2026-12-05T09:15:13.774Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:13.774Z",
+   "to": "2026-12-05T09:15:13.774Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:48.022Z",
+   "to": "2026-12-05T09:15:48.022Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:48.022Z",
+   "to": "2026-12-05T09:15:48.022Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:48.022Z",
+   "to": "2026-12-05T09:15:48.022Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:48.022Z",
+   "to": "2026-12-05T09:15:48.022Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:54.251Z",
+   "to": "2026-12-05T09:15:54.251Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:54.251Z",
+   "to": "2026-12-05T09:15:54.251Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:54.251Z",
+   "to": "2026-12-05T09:15:54.251Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:54.251Z",
+   "to": "2026-12-05T09:15:54.251Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:58.215Z",
+   "to": "2026-12-05T09:15:58.215Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:15:58.215Z",
+   "to": "2026-12-05T09:15:58.215Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:58.215Z",
+   "to": "2026-12-05T09:15:58.215Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:15:58.215Z",
+   "to": "2026-12-05T09:15:58.215Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:16:50.344Z",
+   "to": "2026-12-05T09:16:50.344Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:16:50.344Z",
+   "to": "2026-12-05T09:16:50.344Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:16:50.344Z",
+   "to": "2026-12-05T09:16:50.344Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:16:50.344Z",
+   "to": "2026-12-05T09:16:50.344Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:03.131Z",
+   "to": "2026-12-05T09:20:03.131Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:03.131Z",
+   "to": "2026-12-05T09:20:03.131Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:03.131Z",
+   "to": "2026-12-05T09:20:03.131Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:03.131Z",
+   "to": "2026-12-05T09:20:03.131Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:09.221Z",
+   "to": "2026-12-05T09:20:09.221Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:09.221Z",
+   "to": "2026-12-05T09:20:09.221Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:09.221Z",
+   "to": "2026-12-05T09:20:09.221Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:09.221Z",
+   "to": "2026-12-05T09:20:09.221Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:13.182Z",
+   "to": "2026-12-05T09:20:13.182Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:13.182Z",
+   "to": "2026-12-05T09:20:13.182Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:13.182Z",
+   "to": "2026-12-05T09:20:13.182Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:13.182Z",
+   "to": "2026-12-05T09:20:13.182Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:13.604Z",
+   "to": "2026-12-05T09:20:13.604Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:20:13.604Z",
+   "to": "2026-12-05T09:20:13.604Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:13.604Z",
+   "to": "2026-12-05T09:20:13.604Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:20:13.604Z",
+   "to": "2026-12-05T09:20:13.604Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:21:17.703Z",
+   "to": "2026-12-05T09:21:17.703Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:21:17.703Z",
+   "to": "2026-12-05T09:21:17.703Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:21:17.703Z",
+   "to": "2026-12-05T09:21:17.703Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:21:17.703Z",
+   "to": "2026-12-05T09:21:17.703Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:21:21.943Z",
+   "to": "2026-12-05T09:21:21.943Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:21:21.943Z",
+   "to": "2026-12-05T09:21:21.943Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:21:21.943Z",
+   "to": "2026-12-05T09:21:21.943Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:21:21.943Z",
+   "to": "2026-12-05T09:21:21.943Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:21:24.230Z",
+   "to": "2026-12-05T09:21:24.230Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:21:24.230Z",
+   "to": "2026-12-05T09:21:24.230Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:21:24.230Z",
+   "to": "2026-12-05T09:21:24.230Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:21:24.230Z",
+   "to": "2026-12-05T09:21:24.230Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:22:42.215Z",
+   "to": "2026-12-05T09:22:42.215Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:22:42.215Z",
+   "to": "2026-12-05T09:22:42.215Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:22:42.215Z",
+   "to": "2026-12-05T09:22:42.215Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:22:42.215Z",
+   "to": "2026-12-05T09:22:42.215Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:04.252Z",
+   "to": "2026-12-05T09:25:04.252Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:04.252Z",
+   "to": "2026-12-05T09:25:04.252Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:04.252Z",
+   "to": "2026-12-05T09:25:04.252Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:04.252Z",
+   "to": "2026-12-05T09:25:04.252Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:08.022Z",
+   "to": "2026-12-05T09:25:08.022Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:08.022Z",
+   "to": "2026-12-05T09:25:08.022Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:08.022Z",
+   "to": "2026-12-05T09:25:08.022Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:08.022Z",
+   "to": "2026-12-05T09:25:08.022Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:10.060Z",
+   "to": "2026-12-05T09:25:10.060Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:10.060Z",
+   "to": "2026-12-05T09:25:10.060Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:10.060Z",
+   "to": "2026-12-05T09:25:10.060Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:10.060Z",
+   "to": "2026-12-05T09:25:10.060Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:12.296Z",
+   "to": "2026-12-05T09:25:12.296Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:12.296Z",
+   "to": "2026-12-05T09:25:12.296Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:12.296Z",
+   "to": "2026-12-05T09:25:12.296Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:12.296Z",
+   "to": "2026-12-05T09:25:12.296Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:32.306Z",
+   "to": "2026-12-05T09:25:32.306Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:32.306Z",
+   "to": "2026-12-05T09:25:32.306Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:32.306Z",
+   "to": "2026-12-05T09:25:32.306Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:32.306Z",
+   "to": "2026-12-05T09:25:32.306Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:38.445Z",
+   "to": "2026-12-05T09:25:38.445Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:38.445Z",
+   "to": "2026-12-05T09:25:38.445Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:38.445Z",
+   "to": "2026-12-05T09:25:38.445Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:38.445Z",
+   "to": "2026-12-05T09:25:38.445Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:42.309Z",
+   "to": "2026-12-05T09:25:42.309Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:42.309Z",
+   "to": "2026-12-05T09:25:42.309Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:42.309Z",
+   "to": "2026-12-05T09:25:42.309Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:42.309Z",
+   "to": "2026-12-05T09:25:42.309Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:42.670Z",
+   "to": "2026-12-05T09:25:42.670Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:25:42.670Z",
+   "to": "2026-12-05T09:25:42.670Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:42.670Z",
+   "to": "2026-12-05T09:25:42.670Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:25:42.670Z",
+   "to": "2026-12-05T09:25:42.670Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:30:06.745Z",
+   "to": "2026-12-05T09:30:06.745Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:30:06.745Z",
+   "to": "2026-12-05T09:30:06.745Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:30:06.745Z",
+   "to": "2026-12-05T09:30:06.745Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:30:06.745Z",
+   "to": "2026-12-05T09:30:06.745Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:30:10.492Z",
+   "to": "2026-12-05T09:30:10.492Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:30:10.492Z",
+   "to": "2026-12-05T09:30:10.492Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:30:10.492Z",
+   "to": "2026-12-05T09:30:10.492Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:30:10.492Z",
+   "to": "2026-12-05T09:30:10.492Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:30:11.071Z",
+   "to": "2026-12-05T09:30:11.071Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:30:11.071Z",
+   "to": "2026-12-05T09:30:11.071Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:30:11.071Z",
+   "to": "2026-12-05T09:30:11.071Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:30:11.071Z",
+   "to": "2026-12-05T09:30:11.071Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:01.770Z",
+   "to": "2026-12-05T09:31:01.770Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:01.770Z",
+   "to": "2026-12-05T09:31:01.770Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:01.770Z",
+   "to": "2026-12-05T09:31:01.770Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:01.770Z",
+   "to": "2026-12-05T09:31:01.770Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:05.827Z",
+   "to": "2026-12-05T09:31:05.827Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:05.827Z",
+   "to": "2026-12-05T09:31:05.827Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:05.827Z",
+   "to": "2026-12-05T09:31:05.827Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:05.827Z",
+   "to": "2026-12-05T09:31:05.827Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:08.858Z",
+   "to": "2026-12-05T09:31:08.858Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:08.858Z",
+   "to": "2026-12-05T09:31:08.858Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:08.858Z",
+   "to": "2026-12-05T09:31:08.858Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:08.858Z",
+   "to": "2026-12-05T09:31:08.858Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:10.958Z",
+   "to": "2026-12-05T09:31:10.958Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:10.958Z",
+   "to": "2026-12-05T09:31:10.958Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:10.958Z",
+   "to": "2026-12-05T09:31:10.958Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:10.958Z",
+   "to": "2026-12-05T09:31:10.958Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:11.398Z",
+   "to": "2026-12-05T09:31:11.398Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:31:11.398Z",
+   "to": "2026-12-05T09:31:11.398Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:11.398Z",
+   "to": "2026-12-05T09:31:11.398Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:31:11.398Z",
+   "to": "2026-12-05T09:31:11.398Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:00.764Z",
+   "to": "2026-12-05T09:35:00.764Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:00.764Z",
+   "to": "2026-12-05T09:35:00.764Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:00.764Z",
+   "to": "2026-12-05T09:35:00.764Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:00.764Z",
+   "to": "2026-12-05T09:35:00.764Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:06.542Z",
+   "to": "2026-12-05T09:35:06.542Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:06.542Z",
+   "to": "2026-12-05T09:35:06.542Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:06.542Z",
+   "to": "2026-12-05T09:35:06.542Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:06.542Z",
+   "to": "2026-12-05T09:35:06.542Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:08.747Z",
+   "to": "2026-12-05T09:35:08.747Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:08.747Z",
+   "to": "2026-12-05T09:35:08.747Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:08.747Z",
+   "to": "2026-12-05T09:35:08.747Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:08.747Z",
+   "to": "2026-12-05T09:35:08.747Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:10.897Z",
+   "to": "2026-12-05T09:35:10.897Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:10.897Z",
+   "to": "2026-12-05T09:35:10.897Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:10.897Z",
+   "to": "2026-12-05T09:35:10.897Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:10.897Z",
+   "to": "2026-12-05T09:35:10.897Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:11.322Z",
+   "to": "2026-12-05T09:35:11.322Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:11.322Z",
+   "to": "2026-12-05T09:35:11.322Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:11.322Z",
+   "to": "2026-12-05T09:35:11.322Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:11.322Z",
+   "to": "2026-12-05T09:35:11.322Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:27.738Z",
+   "to": "2026-12-05T09:35:27.738Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:27.738Z",
+   "to": "2026-12-05T09:35:27.738Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:27.738Z",
+   "to": "2026-12-05T09:35:27.738Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:27.738Z",
+   "to": "2026-12-05T09:35:27.738Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:31.619Z",
+   "to": "2026-12-05T09:35:31.619Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:31.619Z",
+   "to": "2026-12-05T09:35:31.619Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:31.619Z",
+   "to": "2026-12-05T09:35:31.619Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:31.619Z",
+   "to": "2026-12-05T09:35:31.619Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:32.003Z",
+   "to": "2026-12-05T09:35:32.003Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:35:32.003Z",
+   "to": "2026-12-05T09:35:32.003Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:32.003Z",
+   "to": "2026-12-05T09:35:32.003Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:35:32.003Z",
+   "to": "2026-12-05T09:35:32.003Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:02.659Z",
+   "to": "2026-12-05T09:40:02.659Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:02.659Z",
+   "to": "2026-12-05T09:40:02.659Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:02.659Z",
+   "to": "2026-12-05T09:40:02.659Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:02.659Z",
+   "to": "2026-12-05T09:40:02.659Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:06.799Z",
+   "to": "2026-12-05T09:40:06.799Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:06.799Z",
+   "to": "2026-12-05T09:40:06.799Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:06.799Z",
+   "to": "2026-12-05T09:40:06.799Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:06.799Z",
+   "to": "2026-12-05T09:40:06.799Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:07.140Z",
+   "to": "2026-12-05T09:40:07.140Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:07.140Z",
+   "to": "2026-12-05T09:40:07.140Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:07.140Z",
+   "to": "2026-12-05T09:40:07.140Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:07.140Z",
+   "to": "2026-12-05T09:40:07.140Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:53.833Z",
+   "to": "2026-12-05T09:40:53.833Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:53.833Z",
+   "to": "2026-12-05T09:40:53.833Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:53.833Z",
+   "to": "2026-12-05T09:40:53.833Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:53.833Z",
+   "to": "2026-12-05T09:40:53.833Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:56.518Z",
+   "to": "2026-12-05T09:40:56.518Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:56.518Z",
+   "to": "2026-12-05T09:40:56.518Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:56.518Z",
+   "to": "2026-12-05T09:40:56.518Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:56.518Z",
+   "to": "2026-12-05T09:40:56.518Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:58.920Z",
+   "to": "2026-12-05T09:40:58.920Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:58.920Z",
+   "to": "2026-12-05T09:40:58.920Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:58.920Z",
+   "to": "2026-12-05T09:40:58.920Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:58.920Z",
+   "to": "2026-12-05T09:40:58.920Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:59.293Z",
+   "to": "2026-12-05T09:40:59.293Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:40:59.293Z",
+   "to": "2026-12-05T09:40:59.293Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:59.293Z",
+   "to": "2026-12-05T09:40:59.293Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:40:59.293Z",
+   "to": "2026-12-05T09:40:59.293Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:42:22.753Z",
+   "to": "2026-12-05T09:42:22.753Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:42:22.753Z",
+   "to": "2026-12-05T09:42:22.753Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:42:22.753Z",
+   "to": "2026-12-05T09:42:22.753Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:42:22.753Z",
+   "to": "2026-12-05T09:42:22.753Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:02.746Z",
+   "to": "2026-12-05T09:45:02.746Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:02.746Z",
+   "to": "2026-12-05T09:45:02.746Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:02.746Z",
+   "to": "2026-12-05T09:45:02.746Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:02.746Z",
+   "to": "2026-12-05T09:45:02.746Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:04.833Z",
+   "to": "2026-12-05T09:45:04.833Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:04.833Z",
+   "to": "2026-12-05T09:45:04.833Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:04.833Z",
+   "to": "2026-12-05T09:45:04.833Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:04.833Z",
+   "to": "2026-12-05T09:45:04.833Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:06.972Z",
+   "to": "2026-12-05T09:45:06.972Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:06.972Z",
+   "to": "2026-12-05T09:45:06.972Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:06.972Z",
+   "to": "2026-12-05T09:45:06.972Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:06.972Z",
+   "to": "2026-12-05T09:45:06.972Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:07.342Z",
+   "to": "2026-12-05T09:45:07.342Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:07.342Z",
+   "to": "2026-12-05T09:45:07.342Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:07.342Z",
+   "to": "2026-12-05T09:45:07.342Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:07.342Z",
+   "to": "2026-12-05T09:45:07.342Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:11.255Z",
+   "to": "2026-12-05T09:45:11.255Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:45:11.255Z",
+   "to": "2026-12-05T09:45:11.255Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:11.255Z",
+   "to": "2026-12-05T09:45:11.255Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:45:11.255Z",
+   "to": "2026-12-05T09:45:11.255Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:46:14.655Z",
+   "to": "2026-12-05T09:46:14.655Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:46:14.655Z",
+   "to": "2026-12-05T09:46:14.655Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:46:14.655Z",
+   "to": "2026-12-05T09:46:14.655Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:46:14.655Z",
+   "to": "2026-12-05T09:46:14.655Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:46:20.296Z",
+   "to": "2026-12-05T09:46:20.296Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:46:20.296Z",
+   "to": "2026-12-05T09:46:20.296Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:46:20.296Z",
+   "to": "2026-12-05T09:46:20.296Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:46:20.296Z",
+   "to": "2026-12-05T09:46:20.296Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:46:20.661Z",
+   "to": "2026-12-05T09:46:20.661Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:46:20.661Z",
+   "to": "2026-12-05T09:46:20.661Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:46:20.661Z",
+   "to": "2026-12-05T09:46:20.661Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:46:20.661Z",
+   "to": "2026-12-05T09:46:20.661Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:04.767Z",
+   "to": "2026-12-05T09:50:04.767Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:04.767Z",
+   "to": "2026-12-05T09:50:04.767Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:04.767Z",
+   "to": "2026-12-05T09:50:04.767Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:04.767Z",
+   "to": "2026-12-05T09:50:04.767Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:05.138Z",
+   "to": "2026-12-05T09:50:05.138Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:05.138Z",
+   "to": "2026-12-05T09:50:05.138Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:05.138Z",
+   "to": "2026-12-05T09:50:05.138Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:05.138Z",
+   "to": "2026-12-05T09:50:05.138Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:36.314Z",
+   "to": "2026-12-05T09:50:36.314Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:36.314Z",
+   "to": "2026-12-05T09:50:36.314Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:36.314Z",
+   "to": "2026-12-05T09:50:36.314Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:36.314Z",
+   "to": "2026-12-05T09:50:36.314Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:39.379Z",
+   "to": "2026-12-05T09:50:39.379Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:39.379Z",
+   "to": "2026-12-05T09:50:39.379Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:39.379Z",
+   "to": "2026-12-05T09:50:39.379Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:39.379Z",
+   "to": "2026-12-05T09:50:39.379Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:41.676Z",
+   "to": "2026-12-05T09:50:41.676Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:41.676Z",
+   "to": "2026-12-05T09:50:41.676Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:41.676Z",
+   "to": "2026-12-05T09:50:41.676Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:41.676Z",
+   "to": "2026-12-05T09:50:41.676Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:42.031Z",
+   "to": "2026-12-05T09:50:42.031Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:42.031Z",
+   "to": "2026-12-05T09:50:42.031Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:42.031Z",
+   "to": "2026-12-05T09:50:42.031Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:42.031Z",
+   "to": "2026-12-05T09:50:42.031Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:46.563Z",
+   "to": "2026-12-05T09:50:46.563Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:46.563Z",
+   "to": "2026-12-05T09:50:46.563Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:46.563Z",
+   "to": "2026-12-05T09:50:46.563Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:46.563Z",
+   "to": "2026-12-05T09:50:46.563Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:46.986Z",
+   "to": "2026-12-05T09:50:46.986Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:50:46.986Z",
+   "to": "2026-12-05T09:50:46.986Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:46.986Z",
+   "to": "2026-12-05T09:50:46.986Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:50:46.986Z",
+   "to": "2026-12-05T09:50:46.986Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:03.285Z",
+   "to": "2026-12-05T09:55:03.285Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:03.285Z",
+   "to": "2026-12-05T09:55:03.285Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:03.285Z",
+   "to": "2026-12-05T09:55:03.285Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:03.285Z",
+   "to": "2026-12-05T09:55:03.285Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:05.383Z",
+   "to": "2026-12-05T09:55:05.383Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:05.383Z",
+   "to": "2026-12-05T09:55:05.383Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:05.383Z",
+   "to": "2026-12-05T09:55:05.383Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:05.383Z",
+   "to": "2026-12-05T09:55:05.383Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:05.711Z",
+   "to": "2026-12-05T09:55:05.711Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:05.711Z",
+   "to": "2026-12-05T09:55:05.711Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:05.711Z",
+   "to": "2026-12-05T09:55:05.711Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:05.711Z",
+   "to": "2026-12-05T09:55:05.711Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:09.535Z",
+   "to": "2026-12-05T09:55:09.535Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:09.535Z",
+   "to": "2026-12-05T09:55:09.535Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:09.535Z",
+   "to": "2026-12-05T09:55:09.535Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:09.535Z",
+   "to": "2026-12-05T09:55:09.535Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:10.022Z",
+   "to": "2026-12-05T09:55:10.022Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:55:10.022Z",
+   "to": "2026-12-05T09:55:10.022Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:10.022Z",
+   "to": "2026-12-05T09:55:10.022Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:55:10.022Z",
+   "to": "2026-12-05T09:55:10.022Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:56:06.134Z",
+   "to": "2026-12-05T09:56:06.134Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T09:56:06.134Z",
+   "to": "2026-12-05T09:56:06.134Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:56:06.134Z",
+   "to": "2026-12-05T09:56:06.134Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T09:56:06.134Z",
+   "to": "2026-12-05T09:56:06.134Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
