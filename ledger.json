@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T17:17:43.117Z",
- "sinceISO": "2026-11-05T17:17:35.941Z",
+ "generatedAt": "2026-12-05T17:26:38.202Z",
+ "sinceISO": "2026-11-05T17:26:31.150Z",
  "coverage": [
   {
-   "from": "2026-11-05T17:20:02.624Z",
+   "from": "2026-11-05T17:30:02.436Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 35491
+   "polls": 35477
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -44,15 +44,15 @@
   },
   {
    "from": "2026-12-04T22:54:09.757Z",
-   "to": "2026-12-05T17:17:34.802Z",
-   "polls": 1765
+   "to": "2026-12-05T17:26:28.007Z",
+   "polls": 1778
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-05T17:20:02.624Z",
+   "from": "2026-11-05T17:30:02.436Z",
    "to": "2026-11-05T18:31:19.762Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -61,7 +61,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-05T17:20:02.624Z",
+   "from": "2026-11-05T17:30:02.436Z",
    "to": "2026-11-05T20:36:20.677Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -70,7 +70,7 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-05T17:20:02.624Z",
+   "from": "2026-11-05T17:30:02.436Z",
    "to": "2026-11-05T19:36:04.148Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -79,7 +79,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-05T17:20:02.624Z",
+   "from": "2026-11-05T17:30:02.436Z",
    "to": "2026-11-06T01:20:02.177Z",
    "severity": 5,
    "description": "Part Closure",
@@ -1027043,7 +1027043,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-05T15:31:32.685Z",
-   "to": "2026-12-05T17:17:34.802Z",
+   "to": "2026-12-05T17:26:28.007Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -1033073,7 +1033073,7 @@
    "line": "circle",
    "lineName": "Circle",
    "from": "2026-12-05T17:06:37.259Z",
-   "to": "2026-12-05T17:17:34.802Z",
+   "to": "2026-12-05T17:26:28.007Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Circle Line: Minor delays due to an earlier faulty train at Edgware Road. "
@@ -1033244,7 +1033244,7 @@
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
    "from": "2026-12-05T17:10:00.696Z",
-   "to": "2026-12-05T17:17:34.802Z",
+   "to": "2026-12-05T17:26:28.007Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Hammersmith and City Line: Minor delays due to an earlier faulty train at Edgware Road. "
@@ -1034073,6 +1034073,717 @@
    "lineName": "Windrush",
    "from": "2026-12-05T17:17:34.802Z",
    "to": "2026-12-05T17:17:34.802Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:11.791Z",
+   "to": "2026-12-05T17:20:11.791Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:11.791Z",
+   "to": "2026-12-05T17:20:11.791Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:11.791Z",
+   "to": "2026-12-05T17:20:11.791Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:11.791Z",
+   "to": "2026-12-05T17:20:11.791Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:11.791Z",
+   "to": "2026-12-05T17:20:11.791Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:11.791Z",
+   "to": "2026-12-05T17:20:11.791Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:14.151Z",
+   "to": "2026-12-05T17:20:14.151Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:14.151Z",
+   "to": "2026-12-05T17:20:14.151Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:14.151Z",
+   "to": "2026-12-05T17:20:14.151Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:14.151Z",
+   "to": "2026-12-05T17:20:14.151Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:14.151Z",
+   "to": "2026-12-05T17:20:14.151Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:14.151Z",
+   "to": "2026-12-05T17:20:14.151Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:14.519Z",
+   "to": "2026-12-05T17:20:14.519Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:14.519Z",
+   "to": "2026-12-05T17:20:14.519Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:14.519Z",
+   "to": "2026-12-05T17:20:14.519Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:14.519Z",
+   "to": "2026-12-05T17:20:14.519Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:14.519Z",
+   "to": "2026-12-05T17:20:14.519Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:14.519Z",
+   "to": "2026-12-05T17:20:14.519Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:51.572Z",
+   "to": "2026-12-05T17:20:51.572Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:51.572Z",
+   "to": "2026-12-05T17:20:51.572Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:51.572Z",
+   "to": "2026-12-05T17:20:51.572Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:51.572Z",
+   "to": "2026-12-05T17:20:51.572Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:51.572Z",
+   "to": "2026-12-05T17:20:51.572Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:51.572Z",
+   "to": "2026-12-05T17:20:51.572Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:51.963Z",
+   "to": "2026-12-05T17:20:51.963Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:51.963Z",
+   "to": "2026-12-05T17:20:51.963Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:51.963Z",
+   "to": "2026-12-05T17:20:51.963Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:51.963Z",
+   "to": "2026-12-05T17:20:51.963Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:51.963Z",
+   "to": "2026-12-05T17:20:51.963Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:51.963Z",
+   "to": "2026-12-05T17:20:51.963Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:56.400Z",
+   "to": "2026-12-05T17:20:56.400Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:56.400Z",
+   "to": "2026-12-05T17:20:56.400Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:56.400Z",
+   "to": "2026-12-05T17:20:56.400Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:56.400Z",
+   "to": "2026-12-05T17:20:56.400Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:56.400Z",
+   "to": "2026-12-05T17:20:56.400Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:56.400Z",
+   "to": "2026-12-05T17:20:56.400Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:56.754Z",
+   "to": "2026-12-05T17:20:56.754Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:20:56.754Z",
+   "to": "2026-12-05T17:20:56.754Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:56.754Z",
+   "to": "2026-12-05T17:20:56.754Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:20:56.754Z",
+   "to": "2026-12-05T17:20:56.754Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:56.754Z",
+   "to": "2026-12-05T17:20:56.754Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:20:56.754Z",
+   "to": "2026-12-05T17:20:56.754Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:21:02.777Z",
+   "to": "2026-12-05T17:21:02.777Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:21:02.777Z",
+   "to": "2026-12-05T17:21:02.777Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:21:02.777Z",
+   "to": "2026-12-05T17:21:02.777Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:21:02.777Z",
+   "to": "2026-12-05T17:21:02.777Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:21:02.777Z",
+   "to": "2026-12-05T17:21:02.777Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:21:02.777Z",
+   "to": "2026-12-05T17:21:02.777Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:00.799Z",
+   "to": "2026-12-05T17:25:00.799Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:00.799Z",
+   "to": "2026-12-05T17:25:00.799Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:00.799Z",
+   "to": "2026-12-05T17:25:00.799Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:00.799Z",
+   "to": "2026-12-05T17:25:00.799Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:00.799Z",
+   "to": "2026-12-05T17:25:00.799Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:00.799Z",
+   "to": "2026-12-05T17:25:00.799Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:04.980Z",
+   "to": "2026-12-05T17:25:04.980Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:04.980Z",
+   "to": "2026-12-05T17:25:04.980Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:04.980Z",
+   "to": "2026-12-05T17:25:04.980Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:04.980Z",
+   "to": "2026-12-05T17:25:04.980Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:04.980Z",
+   "to": "2026-12-05T17:25:04.980Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:04.980Z",
+   "to": "2026-12-05T17:25:04.980Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:05.407Z",
+   "to": "2026-12-05T17:25:05.407Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:05.407Z",
+   "to": "2026-12-05T17:25:05.407Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:05.407Z",
+   "to": "2026-12-05T17:25:05.407Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:05.407Z",
+   "to": "2026-12-05T17:25:05.407Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:05.407Z",
+   "to": "2026-12-05T17:25:05.407Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:05.407Z",
+   "to": "2026-12-05T17:25:05.407Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:11.215Z",
+   "to": "2026-12-05T17:25:11.215Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:25:11.215Z",
+   "to": "2026-12-05T17:25:11.215Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:11.215Z",
+   "to": "2026-12-05T17:25:11.215Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:25:11.215Z",
+   "to": "2026-12-05T17:25:11.215Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:11.215Z",
+   "to": "2026-12-05T17:25:11.215Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:25:11.215Z",
+   "to": "2026-12-05T17:25:11.215Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway/ Richmond due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS  between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-05T17:26:28.007Z",
+   "to": "2026-12-05T17:26:28.007Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon."
