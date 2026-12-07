@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-07T10:35:10.360Z",
- "sinceISO": "2026-11-07T10:35:03.581Z",
+ "generatedAt": "2026-12-07T10:37:07.851Z",
+ "sinceISO": "2026-11-07T10:36:59.344Z",
  "coverage": [
   {
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 32026
+   "polls": 32021
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,25 +49,34 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:35:03.310Z",
-   "polls": 191
+   "to": "2026-12-07T10:36:58.910Z",
+   "polls": 198
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-07T10:50:37.557Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to infrastructure damage at Harlesden. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, London Overground and North Western Railway.\r\n\r\n\r\n "
   },
   {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-11-07T10:37:09.602Z",
+   "to": "2026-11-07T13:21:00.449Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: Severe delays due to an earlier faulty train at Tower Hill. Tickets are being accepted on London Buses. "
+  },
+  {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-07T10:35:04.148Z",
-   "to": "2026-11-07T10:35:17.913Z",
+   "from": "2026-11-07T10:37:09.602Z",
+   "to": "2026-11-07T11:21:19.743Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "District Line: Severe delays between Earl's Court and Upminster due to an earlier faulty train at Tower Hill. Tickets are being accepted on London Buses and C2C. GOOD SERVICE on the rest of the line. "
@@ -75,7 +84,7 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-07T21:01:22.569Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -84,7 +93,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-07T10:50:37.557Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -93,7 +102,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-08T01:30:02.356Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-07T13:50:02.758Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,47 +120,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-07T10:35:04.148Z",
+   "from": "2026-11-07T10:37:09.602Z",
    "to": "2026-11-08T01:16:06.831Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-07T10:35:18.273Z",
-   "to": "2026-11-07T10:35:18.273Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Circle Line: Severe delays due to an faulty train at Tower Hill. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T10:35:18.273Z",
-   "to": "2026-11-07T10:35:18.273Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Upminster while we fix a faulty train at Tower Hill. Tickets are being accepted on London Buses and C2C. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T10:35:31.888Z",
-   "to": "2026-11-07T11:21:19.743Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Upminster due to an earlier faulty train at Tower Hill. Tickets are being accepted on London Buses and C2C. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-07T10:36:49.446Z",
-   "to": "2026-11-07T13:21:00.449Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Circle Line: Severe delays due to an earlier faulty train at Tower Hill. Tickets are being accepted on London Buses. "
   },
   {
    "line": "bakerloo",
@@ -1165207,7 +1165180,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:35:03.310Z",
+   "to": "2026-12-07T10:36:58.910Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1165270,7 +1165243,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-07T09:05:31.924Z",
-   "to": "2026-12-07T10:35:03.310Z",
+   "to": "2026-12-07T10:36:58.910Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations. "
@@ -1165793,6 +1165766,141 @@
    "lineName": "Mildmay",
    "from": "2026-12-07T10:35:03.310Z",
    "to": "2026-12-07T10:35:03.310Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:17.713Z",
+   "to": "2026-12-07T10:35:17.713Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:17.713Z",
+   "to": "2026-12-07T10:35:17.713Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:19.960Z",
+   "to": "2026-12-07T10:35:19.960Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:19.960Z",
+   "to": "2026-12-07T10:35:19.960Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:22.026Z",
+   "to": "2026-12-07T10:35:22.026Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:22.026Z",
+   "to": "2026-12-07T10:35:22.026Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:24.364Z",
+   "to": "2026-12-07T10:35:24.364Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:24.364Z",
+   "to": "2026-12-07T10:35:24.364Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:57.323Z",
+   "to": "2026-12-07T10:35:57.323Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:35:57.323Z",
+   "to": "2026-12-07T10:35:57.323Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:36:05.363Z",
+   "to": "2026-12-07T10:36:05.363Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:36:05.363Z",
+   "to": "2026-12-07T10:36:05.363Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-07T10:36:58.910Z",
+   "to": "2026-12-07T10:36:58.910Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Minor delays between Whitechapel and Shenfield while we fix a signal failure at Chadwell Heath. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:36:58.910Z",
+   "to": "2026-12-07T10:36:58.910Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:36:58.910Z",
+   "to": "2026-12-07T10:36:58.910Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
