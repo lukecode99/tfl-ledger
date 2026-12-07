@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-07T23:15:16.092Z",
- "sinceISO": "2026-11-07T23:15:05.230Z",
+ "generatedAt": "2026-12-07T23:20:12.360Z",
+ "sinceISO": "2026-11-07T23:20:01.301Z",
  "coverage": [
   {
-   "from": "2026-11-07T23:15:05.991Z",
+   "from": "2026-11-07T23:20:02.272Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 30960
+   "polls": 30955
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T23:15:04.880Z",
-   "polls": 1407
+   "to": "2026-12-07T23:20:00.735Z",
+   "polls": 1415
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-07T23:15:05.991Z",
+   "from": "2026-11-07T23:20:02.272Z",
    "to": "2026-11-08T01:16:06.831Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,7 +66,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-07T23:15:05.991Z",
+   "from": "2026-11-07T23:20:02.272Z",
    "to": "2026-11-08T01:16:06.831Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,47 +75,11 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-07T23:15:05.991Z",
+   "from": "2026-11-07T23:20:02.272Z",
    "to": "2026-11-08T01:20:26.888Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between Ealing Broadway and Upminster and between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-07T23:15:05.991Z",
-   "to": "2026-11-08T01:30:02.356Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "MILDMAY LINE: Saturday 7 and Sunday 8 November, no service between Willesden Junction and Clapham Junction. There will also be no SOUTHERN services between Watford Junction and Clapham Junction at these times. Please use local London Buses connections."
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-07T23:15:05.991Z",
-   "to": "2026-11-08T01:25:04.320Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-07T23:15:05.991Z",
-   "to": "2026-11-07T23:25:46.815Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-07T23:15:05.991Z",
-   "to": "2026-11-08T01:16:06.831Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
   },
   {
    "line": "metropolitan",
@@ -125,6 +89,42 @@
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. The next departure from Amersham will be at 00:19. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-11-07T23:20:02.272Z",
+   "to": "2026-11-08T01:30:02.356Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "MILDMAY LINE: Saturday 7 and Sunday 8 November, no service between Willesden Junction and Clapham Junction. There will also be no SOUTHERN services between Watford Junction and Clapham Junction at these times. Please use local London Buses connections."
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-07T23:20:02.272Z",
+   "to": "2026-11-08T01:25:04.320Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-11-07T23:20:02.272Z",
+   "to": "2026-11-07T23:25:46.815Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Victoria Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-11-07T23:20:02.272Z",
+   "to": "2026-11-08T01:16:06.831Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
   },
   {
    "line": "windrush",
@@ -1158223,7 +1158223,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-07T20:30:03.100Z",
-   "to": "2026-12-07T23:15:04.880Z",
+   "to": "2026-12-07T23:20:00.735Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "MILDMAY LINE: Monday 7 December, the 2036 train from Stratford to Clapham Junction will terminate at Camden Road. The 2148 train from Richmond to Stratford will terminate at Willesden Junction. The 2300 train from Stratford to Richmond will not run"
@@ -1159141,7 +1159141,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-07T23:15:04.880Z",
-   "to": "2026-12-07T23:15:04.880Z",
+   "to": "2026-12-07T23:15:26.627Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
@@ -1159159,10 +1159159,307 @@
    "line": "weaver",
    "lineName": "Weaver",
    "from": "2026-12-07T23:15:04.880Z",
-   "to": "2026-12-07T23:15:04.880Z",
+   "to": "2026-12-07T23:20:00.735Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Weaver Line: No service between Hackney Downs and Chingford while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:15:26.627Z",
+   "to": "2026-12-07T23:15:26.627Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:15:26.627Z",
+   "to": "2026-12-07T23:15:27.055Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:15:26.627Z",
+   "to": "2026-12-07T23:15:26.627Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:15:26.627Z",
+   "to": "2026-12-07T23:15:26.627Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:15:27.055Z",
+   "to": "2026-12-07T23:15:27.055Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:15:27.055Z",
+   "to": "2026-12-07T23:16:00.526Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:15:27.055Z",
+   "to": "2026-12-07T23:15:27.055Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:15:27.055Z",
+   "to": "2026-12-07T23:15:27.055Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:00.526Z",
+   "to": "2026-12-07T23:16:00.526Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:00.526Z",
+   "to": "2026-12-07T23:16:03.036Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:00.526Z",
+   "to": "2026-12-07T23:16:00.526Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:00.526Z",
+   "to": "2026-12-07T23:16:00.526Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:03.036Z",
+   "to": "2026-12-07T23:16:03.036Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:03.036Z",
+   "to": "2026-12-07T23:16:09.216Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:03.036Z",
+   "to": "2026-12-07T23:16:03.036Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:03.036Z",
+   "to": "2026-12-07T23:16:03.036Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:09.216Z",
+   "to": "2026-12-07T23:16:09.216Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:09.216Z",
+   "to": "2026-12-07T23:16:11.879Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:09.216Z",
+   "to": "2026-12-07T23:16:09.216Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:09.216Z",
+   "to": "2026-12-07T23:16:09.216Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:11.879Z",
+   "to": "2026-12-07T23:16:11.879Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:16:11.879Z",
+   "to": "2026-12-07T23:17:04.820Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:11.879Z",
+   "to": "2026-12-07T23:16:11.879Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:16:11.879Z",
+   "to": "2026-12-07T23:16:11.879Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:17:04.820Z",
+   "to": "2026-12-07T23:17:04.820Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:17:04.820Z",
+   "to": "2026-12-07T23:20:00.735Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:17:04.820Z",
+   "to": "2026-12-07T23:17:04.820Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:17:04.820Z",
+   "to": "2026-12-07T23:17:04.820Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:20:00.735Z",
+   "to": "2026-12-07T23:20:00.735Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-07T23:20:00.735Z",
+   "to": "2026-12-07T23:20:00.735Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-07T23:20:00.735Z",
+   "to": "2026-12-07T23:20:00.735Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:20:00.735Z",
+   "to": "2026-12-07T23:20:00.735Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-07T23:20:00.735Z",
+   "to": "2026-12-07T23:20:00.735Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
   }
  ]
 }
