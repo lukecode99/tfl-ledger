@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-07T10:15:10.402Z",
- "sinceISO": "2026-11-07T10:15:03.110Z",
+ "generatedAt": "2026-12-07T10:25:13.756Z",
+ "sinceISO": "2026-11-07T10:25:06.899Z",
  "coverage": [
   {
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 32054
+   "polls": 32039
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:15:02.848Z",
-   "polls": 159
+   "to": "2026-12-07T10:25:06.574Z",
+   "polls": 175
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-07T10:50:37.557Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,16 +66,25 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-07T10:15:03.768Z",
-   "to": "2026-11-07T10:20:58.503Z",
+   "from": "2026-11-07T10:25:21.030Z",
+   "to": "2026-11-07T10:25:21.030Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Tower Hill and Upminster while we fix a faulty train at Tower Hill. MINOR DELAYS between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-07T10:25:21.030Z",
+   "to": "2026-11-07T10:25:21.030Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
+   "reason": "District Line: Severe delays between Tower Hill and Upminster while we fix a faulty train at Tower Hill. MINOR DELAYS between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
   },
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-07T21:01:22.569Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -84,7 +93,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-07T10:50:37.557Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -93,7 +102,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-08T01:30:02.356Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-07T13:50:02.758Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,47 +120,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-07T10:15:03.768Z",
+   "from": "2026-11-07T10:25:21.030Z",
    "to": "2026-11-08T01:16:06.831Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T10:25:03.849Z",
-   "to": "2026-11-07T10:25:03.849Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Upminster while we fix a faulty train at Tower Hill. MINOR DELAYS between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T10:25:03.849Z",
-   "to": "2026-11-07T10:25:03.849Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Upminster while we fix a faulty train at Tower Hill. MINOR DELAYS between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T10:25:21.030Z",
-   "to": "2026-11-07T10:25:21.030Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Upminster while we fix a faulty train at Tower Hill. MINOR DELAYS between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T10:25:21.030Z",
-   "to": "2026-11-07T10:25:21.030Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Upminster while we fix a faulty train at Tower Hill. MINOR DELAYS between Earl's Court and Tower Hill due to train cancellations. GOOD SERVICE on the rest of the line. "
   },
   {
    "line": "district",
@@ -1165477,7 +1165450,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:15:02.848Z",
+   "to": "2026-12-07T10:25:06.574Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1165486,7 +1165459,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:15:02.848Z",
+   "to": "2026-12-07T10:25:06.574Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Jubilee Line: Minor delays due to train cancellations. "
@@ -1165540,7 +1165513,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-07T09:05:31.924Z",
-   "to": "2026-12-07T10:15:02.848Z",
+   "to": "2026-12-07T10:25:06.574Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations. "
@@ -1165549,7 +1165522,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-07T09:40:05.190Z",
-   "to": "2026-12-07T10:15:02.848Z",
+   "to": "2026-12-07T10:25:06.574Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line. "
@@ -1165756,10 +1165729,28 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-07T10:15:02.848Z",
-   "to": "2026-12-07T10:15:02.848Z",
+   "to": "2026-12-07T10:20:45.662Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Mildmay Line: Severe delays due to a power supply failure. London Underground are accepting tickets via any reasonable route. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:25:06.574Z",
+   "to": "2026-12-07T10:25:06.574Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:25:06.574Z",
+   "to": "2026-12-07T10:25:06.574Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
   }
  ]
 }
