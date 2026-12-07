@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-07T10:37:07.851Z",
- "sinceISO": "2026-11-07T10:36:59.344Z",
+ "generatedAt": "2026-12-07T10:55:08.357Z",
+ "sinceISO": "2026-11-07T10:55:01.509Z",
  "coverage": [
   {
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 32021
+   "polls": 31998
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,24 +49,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:36:58.910Z",
-   "polls": 198
+   "to": "2026-12-07T10:55:01.237Z",
+   "polls": 223
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-07T10:37:09.602Z",
-   "to": "2026-11-07T10:50:37.557Z",
+   "from": "2026-11-07T10:55:04.005Z",
+   "to": "2026-11-07T10:55:04.005Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to infrastructure damage at Harlesden. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses, London Overground and North Western Railway.\r\n\r\n\r\n "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-11-07T10:55:04.005Z",
+   "to": "2026-11-07T10:55:04.005Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to infrastructure damage at Harlesden. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, London Overground and North Western Railway.\r\n\r\n\r\n "
+   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to infrastructure damage at Harlesden. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses, London Overground and North Western Railway.\r\n\r\n\r\n "
   },
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-07T13:21:00.449Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -75,7 +84,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-07T11:21:19.743Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -84,7 +93,7 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-07T21:01:22.569Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -93,16 +102,25 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-07T10:37:09.602Z",
-   "to": "2026-11-07T10:50:37.557Z",
+   "from": "2026-11-07T10:55:04.005Z",
+   "to": "2026-11-07T10:55:04.005Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and, MINOR DELAYS between Moor Park and Amersham due to train cancellations. After the 10:18 departure from Amersham, the next southbound train will be at 11:18. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-07T10:55:04.005Z",
+   "to": "2026-11-07T10:55:04.005Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses. "
+   "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and, MINOR DELAYS between Moor Park and Amersham due to train cancellations. After the 10:18 departure from Amersham, the next southbound train will be at 11:18. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses. "
   },
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-08T01:30:02.356Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,7 +129,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-07T13:50:02.758Z",
    "severity": 5,
    "description": "Part Closure",
@@ -120,47 +138,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-07T10:37:09.602Z",
+   "from": "2026-11-07T10:55:04.005Z",
    "to": "2026-11-08T01:16:06.831Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T10:55:04.005Z",
-   "to": "2026-11-07T10:55:04.005Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to infrastructure damage at Harlesden. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses, London Overground and North Western Railway.\r\n\r\n\r\n "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T10:55:04.005Z",
-   "to": "2026-11-07T10:55:04.005Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to infrastructure damage at Harlesden. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses, London Overground and North Western Railway.\r\n\r\n\r\n "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-07T10:55:04.005Z",
-   "to": "2026-11-07T10:55:04.005Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and, MINOR DELAYS between Moor Park and Amersham due to train cancellations. After the 10:18 departure from Amersham, the next southbound train will be at 11:18. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-07T10:55:04.005Z",
-   "to": "2026-11-07T10:55:04.005Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and, MINOR DELAYS between Moor Park and Amersham due to train cancellations. After the 10:18 departure from Amersham, the next southbound train will be at 11:18. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses. "
   },
   {
    "line": "bakerloo",
@@ -1165180,7 +1165162,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T10:36:58.910Z",
+   "to": "2026-12-07T10:55:01.237Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1165243,7 +1165225,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-07T09:05:31.924Z",
-   "to": "2026-12-07T10:36:58.910Z",
+   "to": "2026-12-07T10:55:01.237Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations. "
@@ -1165882,7 +1165864,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-07T10:36:58.910Z",
-   "to": "2026-12-07T10:36:58.910Z",
+   "to": "2026-12-07T10:55:01.237Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Minor delays between Whitechapel and Shenfield while we fix a signal failure at Chadwell Heath. GOOD SERVICE on the rest of the line.  "
@@ -1165901,6 +1165883,465 @@
    "lineName": "Mildmay",
    "from": "2026-12-07T10:36:58.910Z",
    "to": "2026-12-07T10:36:58.910Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:40:03.257Z",
+   "to": "2026-12-07T10:40:03.257Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:40:03.257Z",
+   "to": "2026-12-07T10:40:03.257Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:40:12.005Z",
+   "to": "2026-12-07T10:40:12.005Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:40:12.005Z",
+   "to": "2026-12-07T10:40:12.005Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:40:16.354Z",
+   "to": "2026-12-07T10:40:16.354Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:40:16.354Z",
+   "to": "2026-12-07T10:40:16.354Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:20.301Z",
+   "to": "2026-12-07T10:41:20.301Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:20.301Z",
+   "to": "2026-12-07T10:41:20.301Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:20.886Z",
+   "to": "2026-12-07T10:41:20.886Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:20.886Z",
+   "to": "2026-12-07T10:41:20.886Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:23.389Z",
+   "to": "2026-12-07T10:41:23.389Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:23.389Z",
+   "to": "2026-12-07T10:41:23.389Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:26.455Z",
+   "to": "2026-12-07T10:41:26.455Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:26.455Z",
+   "to": "2026-12-07T10:41:26.455Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:28.799Z",
+   "to": "2026-12-07T10:41:28.799Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:41:28.799Z",
+   "to": "2026-12-07T10:41:28.799Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:00.691Z",
+   "to": "2026-12-07T10:45:00.691Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:00.691Z",
+   "to": "2026-12-07T10:45:00.691Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:04.445Z",
+   "to": "2026-12-07T10:45:04.445Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:04.445Z",
+   "to": "2026-12-07T10:45:04.445Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:06.772Z",
+   "to": "2026-12-07T10:45:06.772Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:06.772Z",
+   "to": "2026-12-07T10:45:06.772Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:09.190Z",
+   "to": "2026-12-07T10:45:09.190Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:09.190Z",
+   "to": "2026-12-07T10:45:09.190Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:41.508Z",
+   "to": "2026-12-07T10:45:41.508Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:41.508Z",
+   "to": "2026-12-07T10:45:41.508Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:50.527Z",
+   "to": "2026-12-07T10:45:50.527Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:50.527Z",
+   "to": "2026-12-07T10:45:50.527Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:55.247Z",
+   "to": "2026-12-07T10:45:55.247Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:55.247Z",
+   "to": "2026-12-07T10:45:55.247Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:55.657Z",
+   "to": "2026-12-07T10:45:55.657Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:45:55.657Z",
+   "to": "2026-12-07T10:45:55.657Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:50:09.941Z",
+   "to": "2026-12-07T10:50:09.941Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:50:09.941Z",
+   "to": "2026-12-07T10:50:09.941Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:50:14.997Z",
+   "to": "2026-12-07T10:50:14.997Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:50:14.997Z",
+   "to": "2026-12-07T10:50:14.997Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:50:15.358Z",
+   "to": "2026-12-07T10:50:15.358Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:50:15.358Z",
+   "to": "2026-12-07T10:50:15.358Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:10.318Z",
+   "to": "2026-12-07T10:51:10.318Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:10.318Z",
+   "to": "2026-12-07T10:51:10.318Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:12.807Z",
+   "to": "2026-12-07T10:51:12.807Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:12.807Z",
+   "to": "2026-12-07T10:51:12.807Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:16.767Z",
+   "to": "2026-12-07T10:51:16.767Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:16.767Z",
+   "to": "2026-12-07T10:51:16.767Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:23.376Z",
+   "to": "2026-12-07T10:51:23.376Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:51:23.376Z",
+   "to": "2026-12-07T10:51:23.376Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:52:47.315Z",
+   "to": "2026-12-07T10:52:47.315Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:52:47.315Z",
+   "to": "2026-12-07T10:52:47.315Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-07T10:55:01.237Z",
+   "to": "2026-12-07T10:55:01.237Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays while we fix a faulty train at Queen's Park. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:55:01.237Z",
+   "to": "2026-12-07T10:55:01.237Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-07T10:55:01.237Z",
+   "to": "2026-12-07T10:55:01.237Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction  due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line. "
