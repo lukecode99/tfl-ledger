@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-07T17:50:16.945Z",
- "sinceISO": "2026-11-07T17:50:09.509Z",
+ "generatedAt": "2026-12-07T18:30:51.149Z",
+ "sinceISO": "2026-11-07T18:30:44.464Z",
  "coverage": [
   {
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 31416
+   "polls": 31358
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,24 +49,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-07T17:50:09.247Z",
-   "polls": 887
+   "to": "2026-12-07T18:30:44.001Z",
+   "polls": 955
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-07T17:50:09.694Z",
-   "to": "2026-11-07T18:01:11.406Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: Minor delays due to infrastructure damage at Harlesden.  "
+   "from": "2026-11-07T18:30:52.807Z",
+   "to": "2026-11-07T18:30:52.807Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-11-07T18:30:52.807Z",
+   "to": "2026-11-07T18:30:52.807Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
   },
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-07T20:10:33.472Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,16 +84,25 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-07T17:50:09.694Z",
-   "to": "2026-11-07T17:50:33.893Z",
+   "from": "2026-11-07T18:30:52.807Z",
+   "to": "2026-11-08T01:20:26.888Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line. "
+   "reason": "District Line: Minor delays between Ealing Broadway and Upminster and between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-11-07T18:30:52.807Z",
+   "to": "2026-11-07T19:06:00.953Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
   },
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-07T21:01:22.569Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -93,7 +111,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-08T01:30:02.356Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,7 +120,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-08T01:25:04.320Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,7 +129,7 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-07T23:25:46.815Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -120,722 +138,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-07T17:50:09.694Z",
+   "from": "2026-11-07T18:30:52.807Z",
    "to": "2026-11-08T01:16:06.831Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-07T17:55:04.089Z",
-   "to": "2026-11-08T01:20:26.888Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Ealing Broadway and Upminster and between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:04.286Z",
-   "to": "2026-11-07T18:05:04.286Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:04.286Z",
-   "to": "2026-11-07T18:05:04.286Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:22.069Z",
-   "to": "2026-11-07T18:05:22.069Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:22.069Z",
-   "to": "2026-11-07T18:05:22.069Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:22.441Z",
-   "to": "2026-11-07T18:05:22.441Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:22.441Z",
-   "to": "2026-11-07T18:05:22.441Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:22.834Z",
-   "to": "2026-11-07T18:05:22.834Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:05:22.834Z",
-   "to": "2026-11-07T18:06:27.793Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:06:27.793Z",
-   "to": "2026-11-07T18:06:27.793Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:06:34.757Z",
-   "to": "2026-11-07T18:06:34.757Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:06:34.757Z",
-   "to": "2026-11-07T18:06:34.757Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:06:40.504Z",
-   "to": "2026-11-07T18:06:40.504Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:06:40.504Z",
-   "to": "2026-11-07T18:06:40.504Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:02.239Z",
-   "to": "2026-11-07T18:10:02.239Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:02.239Z",
-   "to": "2026-11-07T18:10:02.239Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:09.291Z",
-   "to": "2026-11-07T18:10:09.291Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:09.291Z",
-   "to": "2026-11-07T18:10:09.291Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:11.360Z",
-   "to": "2026-11-07T18:10:11.360Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:11.360Z",
-   "to": "2026-11-07T18:10:11.360Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:44.468Z",
-   "to": "2026-11-07T18:10:44.468Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:44.468Z",
-   "to": "2026-11-07T18:10:44.468Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:44.828Z",
-   "to": "2026-11-07T18:10:44.828Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:44.828Z",
-   "to": "2026-11-07T18:10:44.828Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:45.202Z",
-   "to": "2026-11-07T18:10:45.202Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:45.202Z",
-   "to": "2026-11-07T18:10:45.202Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:45.595Z",
-   "to": "2026-11-07T18:10:45.595Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:10:45.595Z",
-   "to": "2026-11-07T18:10:45.595Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:03.862Z",
-   "to": "2026-11-07T18:15:03.862Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:03.862Z",
-   "to": "2026-11-07T18:15:03.862Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:04.883Z",
-   "to": "2026-11-07T18:15:04.883Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:04.883Z",
-   "to": "2026-11-07T18:15:04.883Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:05.218Z",
-   "to": "2026-11-07T18:15:05.218Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:05.218Z",
-   "to": "2026-11-07T18:15:05.218Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:05.562Z",
-   "to": "2026-11-07T18:15:05.562Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:05.562Z",
-   "to": "2026-11-07T18:15:05.562Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:59.708Z",
-   "to": "2026-11-07T18:15:59.708Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:15:59.708Z",
-   "to": "2026-11-07T18:15:59.708Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:16:06.729Z",
-   "to": "2026-11-07T18:16:06.729Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:16:06.729Z",
-   "to": "2026-11-07T18:16:06.729Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:16:09.149Z",
-   "to": "2026-11-07T18:16:09.149Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:16:09.149Z",
-   "to": "2026-11-07T18:16:09.149Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:20:02.587Z",
-   "to": "2026-11-07T18:20:02.587Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:20:02.587Z",
-   "to": "2026-11-07T18:20:02.587Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:20:09.651Z",
-   "to": "2026-11-07T18:20:09.651Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:20:09.651Z",
-   "to": "2026-11-07T18:20:09.651Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:20:11.764Z",
-   "to": "2026-11-07T18:20:11.764Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:20:11.764Z",
-   "to": "2026-11-07T18:20:11.764Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:18.969Z",
-   "to": "2026-11-07T18:21:18.969Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:18.969Z",
-   "to": "2026-11-07T18:21:18.969Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "hammersmith-city",
-   "lineName": "Hammersmith & City",
-   "from": "2026-11-07T18:21:18.969Z",
-   "to": "2026-11-07T19:06:00.953Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:32.891Z",
-   "to": "2026-11-07T18:21:32.891Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:32.891Z",
-   "to": "2026-11-07T18:21:32.891Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:33.249Z",
-   "to": "2026-11-07T18:21:33.249Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:33.249Z",
-   "to": "2026-11-07T18:21:33.249Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:33.619Z",
-   "to": "2026-11-07T18:21:33.619Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:21:33.619Z",
-   "to": "2026-11-07T18:21:33.619Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. MINOR DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:03.938Z",
-   "to": "2026-11-07T18:25:03.938Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:03.938Z",
-   "to": "2026-11-07T18:25:03.938Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:17.186Z",
-   "to": "2026-11-07T18:25:17.186Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:17.186Z",
-   "to": "2026-11-07T18:25:17.186Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:17.523Z",
-   "to": "2026-11-07T18:25:17.523Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:17.523Z",
-   "to": "2026-11-07T18:25:17.523Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:17.922Z",
-   "to": "2026-11-07T18:25:17.922Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:17.922Z",
-   "to": "2026-11-07T18:25:17.922Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:32.847Z",
-   "to": "2026-11-07T18:25:32.847Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:32.847Z",
-   "to": "2026-11-07T18:25:32.847Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:39.962Z",
-   "to": "2026-11-07T18:25:39.962Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:39.962Z",
-   "to": "2026-11-07T18:25:39.962Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:41.951Z",
-   "to": "2026-11-07T18:25:41.951Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:25:41.951Z",
-   "to": "2026-11-07T18:25:41.951Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. Tickets will be accepted on London Buses and Thameslink. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:02.609Z",
-   "to": "2026-11-07T18:30:02.609Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:02.609Z",
-   "to": "2026-11-07T18:30:02.609Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:22.494Z",
-   "to": "2026-11-07T18:30:22.494Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:22.494Z",
-   "to": "2026-11-07T18:30:22.494Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:24.568Z",
-   "to": "2026-11-07T18:30:24.568Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:24.568Z",
-   "to": "2026-11-07T18:30:24.568Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:52.807Z",
-   "to": "2026-11-07T18:30:52.807Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-07T18:30:52.807Z",
-   "to": "2026-11-07T18:30:52.807Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we fix a points failure at Elephant & Castle. SEVERE DELAYS on the rest of the line due to infrastructure damage at Harlesden. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
   },
   {
    "line": "bakerloo",
@@ -1160185,7 +1159492,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-07T17:06:27.265Z",
-   "to": "2026-12-07T17:50:09.247Z",
+   "to": "2026-12-07T18:30:41.589Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Jubilee Line: Minor delays due to train cancellations.  "
@@ -1160203,10 +1159510,28 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-07T17:50:09.247Z",
-   "to": "2026-12-07T17:50:09.247Z",
+   "to": "2026-12-07T18:30:44.001Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Liberty Line, Elizabeth Line, Chiltern Railways, Great Western Railway and Greater Anglia.  "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-07T18:30:44.001Z",
+   "to": "2026-12-07T18:30:44.001Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: Severe delays Southbound / Eastbound only while we remove an obstruction on the track. MINOR DELAYS on the rest of the line due to train cancellations.  "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-07T18:30:44.001Z",
+   "to": "2026-12-07T18:30:44.001Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Jubilee Line: Severe delays Southbound / Eastbound only while we remove an obstruction on the track. MINOR DELAYS on the rest of the line due to train cancellations.  "
   }
  ]
 }
