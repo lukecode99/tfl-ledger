@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T17:15:20.286Z",
- "sinceISO": "2026-11-08T17:15:13.250Z",
+ "generatedAt": "2026-12-08T17:25:16.589Z",
+ "sinceISO": "2026-11-08T17:25:09.756Z",
  "coverage": [
   {
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 29449
+   "polls": 29432
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-08T17:15:12.806Z",
-   "polls": 3103
+   "to": "2026-12-08T17:25:09.490Z",
+   "polls": 3119
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-09T00:46:25.121Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,43 +66,34 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-08T19:20:52.704Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
   },
   {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-08T17:15:15.022Z",
-   "to": "2026-11-08T17:25:02.171Z",
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-08T17:26:12.041Z",
+   "to": "2026-11-08T17:26:12.041Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "Circle Line: Severe delays due to an earlier customer incident at High Street Kensington. Tickets are being accepted on London Buses, Elizabeth line and Thameslink.  "
+   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
   },
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-08T17:15:15.022Z",
-   "to": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
+   "to": "2026-11-08T17:26:12.041Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:15.022Z",
-   "to": "2026-11-08T17:15:15.022Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
+   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
   },
   {
    "line": "jubilee",
    "lineName": "Jubilee",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-08T20:51:14.614Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -111,7 +102,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-09T00:51:30.742Z",
    "severity": 5,
    "description": "Part Closure",
@@ -120,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-09T00:50:40.490Z",
    "severity": 5,
    "description": "Part Closure",
@@ -129,7 +120,7 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-09T00:46:18.267Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -138,317 +129,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-08T17:15:15.022Z",
+   "from": "2026-11-08T17:26:12.041Z",
    "to": "2026-11-09T00:51:30.742Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Sunday 8 November, no service between Surrey Quays and Clapham Junction / Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays, Queens Road Peckham, Peckham Rye, Denmark Hill, Clapham High Street and Wandsworth Road. The 0025 last Sunday morning train from Surrey Quays to Clapham Junction will not run. Please use the previous 0008 train."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:15.415Z",
-   "to": "2026-11-08T17:15:15.415Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:15.415Z",
-   "to": "2026-11-08T17:15:15.415Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:16.159Z",
-   "to": "2026-11-08T17:15:16.159Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:16.159Z",
-   "to": "2026-11-08T17:15:16.159Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:36.224Z",
-   "to": "2026-11-08T17:15:36.224Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:36.224Z",
-   "to": "2026-11-08T17:15:36.224Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:38.678Z",
-   "to": "2026-11-08T17:15:38.678Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:38.678Z",
-   "to": "2026-11-08T17:15:38.678Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:45.464Z",
-   "to": "2026-11-08T17:15:45.464Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:15:45.464Z",
-   "to": "2026-11-08T17:15:45.464Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:03.828Z",
-   "to": "2026-11-08T17:20:03.828Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:03.828Z",
-   "to": "2026-11-08T17:20:03.828Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:19.715Z",
-   "to": "2026-11-08T17:20:19.715Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:19.715Z",
-   "to": "2026-11-08T17:20:19.715Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:26.366Z",
-   "to": "2026-11-08T17:20:26.366Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:26.366Z",
-   "to": "2026-11-08T17:20:26.366Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:51.557Z",
-   "to": "2026-11-08T17:20:51.557Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:51.557Z",
-   "to": "2026-11-08T17:20:51.557Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:51.984Z",
-   "to": "2026-11-08T17:20:51.984Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:51.984Z",
-   "to": "2026-11-08T17:20:51.984Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:52.450Z",
-   "to": "2026-11-08T17:20:52.450Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:52.450Z",
-   "to": "2026-11-08T17:20:52.450Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:52.904Z",
-   "to": "2026-11-08T17:20:52.904Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:20:52.904Z",
-   "to": "2026-11-08T17:20:52.904Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:00.817Z",
-   "to": "2026-11-08T17:25:00.817Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:00.817Z",
-   "to": "2026-11-08T17:25:00.817Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:01.192Z",
-   "to": "2026-11-08T17:25:01.192Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:01.192Z",
-   "to": "2026-11-08T17:25:01.192Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:01.798Z",
-   "to": "2026-11-08T17:25:01.798Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:01.798Z",
-   "to": "2026-11-08T17:25:01.798Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:02.171Z",
-   "to": "2026-11-08T17:25:02.171Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:25:02.171Z",
-   "to": "2026-11-08T17:25:02.171Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:26:12.041Z",
-   "to": "2026-11-08T17:26:12.041Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T17:26:12.041Z",
-   "to": "2026-11-08T17:26:12.041Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier customer incident at High Street Kensington. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line.   "
   },
   {
    "line": "district",
@@ -1160446,7 +1160131,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-08T13:00:42.581Z",
-   "to": "2026-12-08T17:15:12.806Z",
+   "to": "2026-12-08T17:20:55.378Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1161553,7 +1161238,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-08T14:30:00.926Z",
-   "to": "2026-12-08T17:15:12.806Z",
+   "to": "2026-12-08T17:25:09.490Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Bakerloo Line: Minor delays due to an earlier faulty train at Wembley Central.  "
@@ -1161625,7 +1161310,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-08T17:06:27.326Z",
-   "to": "2026-12-08T17:15:12.806Z",
+   "to": "2026-12-08T17:25:09.490Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Jubilee Line: Severe delays due to train cancellations.  "
@@ -1161643,10 +1161328,19 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-08T17:15:12.806Z",
-   "to": "2026-12-08T17:15:12.806Z",
+   "to": "2026-12-08T17:25:09.490Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-08T17:25:09.490Z",
+   "to": "2026-12-08T17:25:09.490Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays due to train cancellations.  "
   }
  ]
 }
