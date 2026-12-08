@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T00:40:14.309Z",
- "sinceISO": "2026-11-08T00:40:02.179Z",
+ "generatedAt": "2026-12-08T01:20:15.036Z",
+ "sinceISO": "2026-11-08T01:20:01.755Z",
  "coverage": [
   {
-   "from": "2026-11-08T00:40:02.359Z",
+   "from": "2026-11-08T01:20:02.258Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 30843
+   "polls": 30787
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,74 +49,11 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-08T00:40:01.040Z",
-   "polls": 1543
+   "to": "2026-12-08T01:20:01.467Z",
+   "polls": 1607
   }
  ],
  "spans": [
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-08T01:16:06.831Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Bakerloo Line: Severe delays due to a points failure at Elephant & Castle. Tickets will be accepted on London Buses, Thameslink and London Northwestern Railway.  "
-  },
-  {
-   "line": "central",
-   "lineName": "Central",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-08T01:16:06.831Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Central Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-08T01:20:26.888Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Ealing Broadway and Upminster and between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-08T01:30:02.356Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "MILDMAY LINE: Saturday 7 and Sunday 8 November, no service between Willesden Junction and Clapham Junction. There will also be no SOUTHERN services between Watford Junction and Clapham Junction at these times. Please use local London Buses connections."
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-08T01:25:04.320Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-08T01:16:06.831Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "windrush",
-   "lineName": "Windrush",
-   "from": "2026-11-08T00:40:02.359Z",
-   "to": "2026-11-09T00:51:30.742Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "WINDRUSH LINE: Sunday 8 November, no service between Surrey Quays and Clapham Junction / Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays, Queens Road Peckham, Peckham Rye, Denmark Hill, Clapham High Street and Wandsworth Road. The 0025 last Sunday morning train from Surrey Quays to Clapham Junction will not run. Please use the previous 0008 train."
-  },
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
@@ -125,6 +62,42 @@
    "severity": 20,
    "description": "Service Closed",
    "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work.\r\n "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-08T01:20:02.258Z",
+   "to": "2026-11-08T01:20:26.888Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Ealing Broadway and Upminster and between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-11-08T01:20:02.258Z",
+   "to": "2026-11-08T01:30:02.356Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "MILDMAY LINE: Saturday 7 and Sunday 8 November, no service between Willesden Junction and Clapham Junction. There will also be no SOUTHERN services between Watford Junction and Clapham Junction at these times. Please use local London Buses connections."
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-08T01:20:02.258Z",
+   "to": "2026-11-08T01:25:04.320Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-11-08T01:20:02.258Z",
+   "to": "2026-11-09T00:51:30.742Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 8 November, no service between Surrey Quays and Clapham Junction / Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays, Queens Road Peckham, Peckham Rye, Denmark Hill, Clapham High Street and Wandsworth Road. The 0025 last Sunday morning train from Surrey Quays to Clapham Junction will not run. Please use the previous 0008 train."
   },
   {
    "line": "circle",
@@ -1159420,7 +1159393,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-07T23:20:00.735Z",
-   "to": "2026-12-08T00:40:01.040Z",
+   "to": "2026-12-08T01:16:25.030Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line. "
@@ -1160023,7 +1159996,7 @@
    "line": "windrush",
    "lineName": "Windrush",
    "from": "2026-12-07T23:30:00.805Z",
-   "to": "2026-12-08T00:40:01.040Z",
+   "to": "2026-12-08T01:20:01.467Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Monday 7, Tuesday 8, Wednesday 9 and Thursday 10 November, after 2330 each evening, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Crystal Palace, Gipsy Hill, West Norwood, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359, calling at all stations to London Bridge via New Cross Gate. Alternatively, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run"
@@ -1161436,7 +1161409,7 @@
    "line": "suffragette",
    "lineName": "Suffragette",
    "from": "2026-12-08T00:02:11.810Z",
-   "to": "2026-12-08T00:40:01.040Z",
+   "to": "2026-12-08T01:16:25.030Z",
    "severity": 2,
    "description": "Suspended",
    "reason": "Suffragette Line: No service due to a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. "
@@ -1162318,7 +1162291,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-08T00:35:06.622Z",
-   "to": "2026-12-08T00:40:01.040Z",
+   "to": "2026-12-08T01:16:25.030Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses. "
@@ -1162327,10 +1162300,172 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-08T00:35:06.622Z",
-   "to": "2026-12-08T00:40:01.040Z",
+   "to": "2026-12-08T01:20:01.467Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Bakerloo Line: Service will resume later this morning. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Central Line: Service will resume later this morning. "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Circle Line: Service will resume later this morning. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "District Line: Service will resume later this morning. "
+  },
+  {
+   "line": "dlr",
+   "lineName": "DLR",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Docklands Light Railway: Service will resume later this morning. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Service will resume later this morning. "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Hammersmith and City Line: Service will resume later this morning. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Jubilee Line: Service will resume later this morning. "
+  },
+  {
+   "line": "liberty",
+   "lineName": "Liberty",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Liberty Line: Service will resume later this morning. "
+  },
+  {
+   "line": "lioness",
+   "lineName": "Lioness",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Lioness Line: Service will resume later this morning. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Metropolitan Line: Service will resume later this morning. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Mildmay Line: Service will resume later this morning. "
+  },
+  {
+   "line": "northern",
+   "lineName": "Northern",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Northern Line: Service will resume later this morning. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Piccadilly Line: Service will resume later this morning. "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Suffragette Line: Service will resume later this morning. "
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Victoria Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-08T01:20:01.467Z",
+   "to": "2026-12-08T01:20:01.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Windrush Line: Service will resume later this morning. "
   }
  ]
 }
