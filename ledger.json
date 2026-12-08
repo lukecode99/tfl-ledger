@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T13:32:31.097Z",
- "sinceISO": "2026-11-08T13:32:19.359Z",
+ "generatedAt": "2026-12-08T13:51:34.374Z",
+ "sinceISO": "2026-11-08T13:51:22.530Z",
  "coverage": [
   {
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 29758
+   "polls": 29730
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-08T13:32:19.099Z",
-   "polls": 2750
+   "to": "2026-12-08T13:51:21.749Z",
+   "polls": 2780
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-09T00:46:25.121Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,16 +66,25 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-08T19:20:52.704Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
   },
   {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-08T13:55:00.565Z",
+   "to": "2026-11-08T16:05:44.701Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-09T00:51:30.742Z",
    "severity": 5,
    "description": "Part Closure",
@@ -84,7 +93,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-09T00:50:40.490Z",
    "severity": 5,
    "description": "Part Closure",
@@ -93,7 +102,7 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-09T00:46:18.267Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -102,20 +111,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-08T13:35:00.505Z",
+   "from": "2026-11-08T13:55:00.565Z",
    "to": "2026-11-09T00:51:30.742Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Sunday 8 November, no service between Surrey Quays and Clapham Junction / Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays, Queens Road Peckham, Peckham Rye, Denmark Hill, Clapham High Street and Wandsworth Road. The 0025 last Sunday morning train from Surrey Quays to Clapham Junction will not run. Please use the previous 0008 train."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-08T13:40:04.313Z",
-   "to": "2026-11-08T16:05:44.701Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line.  "
   },
   {
    "line": "lioness",
@@ -1155730,7 +1155730,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-08T10:51:38.803Z",
-   "to": "2026-12-08T13:32:19.099Z",
+   "to": "2026-12-08T13:51:21.749Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Jubilee Line: Minor delays due to train cancellations.  "
@@ -1158475,7 +1158475,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-08T11:45:01.456Z",
-   "to": "2026-12-08T13:32:19.099Z",
+   "to": "2026-12-08T13:50:13.061Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
@@ -1161202,7 +1161202,7 @@
    "line": "lioness",
    "lineName": "Lioness",
    "from": "2026-12-08T12:50:01.215Z",
-   "to": "2026-12-08T13:32:19.099Z",
+   "to": "2026-12-08T13:51:21.749Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Lioness Line: Minor delays due to an earlier faulty train at Wembley Central.  "
@@ -1161445,7 +1161445,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-08T13:00:42.581Z",
-   "to": "2026-12-08T13:32:19.099Z",
+   "to": "2026-12-08T13:51:21.749Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1161467,6 +1161467,33 @@
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals eastbound only due to an earlier points failure at Hatton Cross. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:51:21.749Z",
+   "to": "2026-12-08T13:51:21.749Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:51:21.749Z",
+   "to": "2026-12-08T13:51:21.749Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-08T13:51:21.749Z",
+   "to": "2026-12-08T13:51:21.749Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Circle Line: Minor delays due to train cancellations. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
