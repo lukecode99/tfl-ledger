@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T13:55:21.115Z",
- "sinceISO": "2026-11-08T13:55:09.271Z",
+ "generatedAt": "2026-12-08T14:20:12.104Z",
+ "sinceISO": "2026-11-08T14:20:03.963Z",
  "coverage": [
   {
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 29726
+   "polls": 29694
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-08T13:55:08.806Z",
-   "polls": 2783
+   "to": "2026-12-08T14:20:03.636Z",
+   "polls": 2823
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-09T00:46:25.121Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,7 +66,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-08T19:20:52.704Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,16 +75,34 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-08T16:05:44.701Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line.  "
   },
   {
+   "line": "lioness",
+   "lineName": "Lioness",
+   "from": "2026-11-08T14:20:19.242Z",
+   "to": "2026-11-08T14:20:19.242Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
+  },
+  {
+   "line": "lioness",
+   "lineName": "Lioness",
+   "from": "2026-11-08T14:20:19.242Z",
+   "to": "2026-11-08T14:20:19.242Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
+  },
+  {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-09T00:51:30.742Z",
    "severity": 5,
    "description": "Part Closure",
@@ -93,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-09T00:50:40.490Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,7 +120,7 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-09T00:46:18.267Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -111,173 +129,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-08T13:56:15.867Z",
+   "from": "2026-11-08T14:20:19.242Z",
    "to": "2026-11-09T00:51:30.742Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Sunday 8 November, no service between Surrey Quays and Clapham Junction / Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays, Queens Road Peckham, Peckham Rye, Denmark Hill, Clapham High Street and Wandsworth Road. The 0025 last Sunday morning train from Surrey Quays to Clapham Junction will not run. Please use the previous 0008 train."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:05:00.627Z",
-   "to": "2026-11-08T14:10:04.169Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:10:04.169Z",
-   "to": "2026-11-08T14:10:04.169Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:10:22.151Z",
-   "to": "2026-11-08T14:10:22.151Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:10:22.151Z",
-   "to": "2026-11-08T14:10:22.151Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:10:29.564Z",
-   "to": "2026-11-08T14:10:29.564Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:10:29.564Z",
-   "to": "2026-11-08T14:10:29.564Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:01.058Z",
-   "to": "2026-11-08T14:11:01.058Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:01.058Z",
-   "to": "2026-11-08T14:11:01.058Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:02.663Z",
-   "to": "2026-11-08T14:11:02.663Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:02.663Z",
-   "to": "2026-11-08T14:11:02.663Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:03.299Z",
-   "to": "2026-11-08T14:11:03.299Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:03.299Z",
-   "to": "2026-11-08T14:11:03.299Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:05.098Z",
-   "to": "2026-11-08T14:11:05.098Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:11:05.098Z",
-   "to": "2026-11-08T14:11:05.098Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:15:00.602Z",
-   "to": "2026-11-08T14:20:03.843Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:20:03.843Z",
-   "to": "2026-11-08T14:20:03.843Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:20:19.242Z",
-   "to": "2026-11-08T14:20:19.242Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Lioness Line: Severe delays due to earlier infrastructure damage at Harlesden. Tickets are being accepted on London Underground.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-08T14:20:19.242Z",
-   "to": "2026-11-08T14:20:19.242Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "LIONESS LINE: Sunday 8 November, until approx. 1500, no service between Willesden Junction and Watford Junction."
   },
   {
    "line": "lioness",
@@ -1155730,7 +1155586,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-08T10:51:38.803Z",
-   "to": "2026-12-08T13:55:08.806Z",
+   "to": "2026-12-08T14:20:03.636Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Jubilee Line: Minor delays due to train cancellations.  "
@@ -1161445,7 +1161301,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-08T13:00:42.581Z",
-   "to": "2026-12-08T13:55:08.806Z",
+   "to": "2026-12-08T14:20:03.636Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1161553,10 +1161409,730 @@
    "line": "circle",
    "lineName": "Circle",
    "from": "2026-12-08T13:55:08.806Z",
-   "to": "2026-12-08T13:55:08.806Z",
+   "to": "2026-12-08T14:20:03.636Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Circle Line: Minor delays anticlockwise due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:55:28.630Z",
+   "to": "2026-12-08T13:55:28.630Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:55:28.630Z",
+   "to": "2026-12-08T13:55:28.630Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:55:33.153Z",
+   "to": "2026-12-08T13:55:33.153Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:55:33.153Z",
+   "to": "2026-12-08T13:55:33.153Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:43.608Z",
+   "to": "2026-12-08T13:56:43.608Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:43.608Z",
+   "to": "2026-12-08T13:56:43.608Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:51.873Z",
+   "to": "2026-12-08T13:56:51.873Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:51.873Z",
+   "to": "2026-12-08T13:56:51.873Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:52.310Z",
+   "to": "2026-12-08T13:56:52.310Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:52.310Z",
+   "to": "2026-12-08T13:56:52.310Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:52.698Z",
+   "to": "2026-12-08T13:56:52.698Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:56:52.698Z",
+   "to": "2026-12-08T13:56:52.698Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:57:48.853Z",
+   "to": "2026-12-08T13:57:48.853Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T13:57:48.853Z",
+   "to": "2026-12-08T13:57:48.853Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:01.225Z",
+   "to": "2026-12-08T14:00:01.225Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:01.225Z",
+   "to": "2026-12-08T14:00:01.225Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:10.435Z",
+   "to": "2026-12-08T14:00:10.435Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:10.435Z",
+   "to": "2026-12-08T14:00:10.435Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:10.829Z",
+   "to": "2026-12-08T14:00:10.829Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:10.829Z",
+   "to": "2026-12-08T14:00:10.829Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:11.241Z",
+   "to": "2026-12-08T14:00:11.241Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:11.241Z",
+   "to": "2026-12-08T14:00:11.241Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:13.710Z",
+   "to": "2026-12-08T14:00:13.710Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:00:13.710Z",
+   "to": "2026-12-08T14:00:13.710Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:01:13.295Z",
+   "to": "2026-12-08T14:01:13.295Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:01:13.295Z",
+   "to": "2026-12-08T14:01:13.295Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:01:13.977Z",
+   "to": "2026-12-08T14:01:13.977Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:01:13.977Z",
+   "to": "2026-12-08T14:01:13.977Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:01:18.222Z",
+   "to": "2026-12-08T14:01:18.222Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:01:18.222Z",
+   "to": "2026-12-08T14:01:18.222Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:04.976Z",
+   "to": "2026-12-08T14:05:04.976Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:04.976Z",
+   "to": "2026-12-08T14:05:04.976Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:05.614Z",
+   "to": "2026-12-08T14:05:05.614Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:05.614Z",
+   "to": "2026-12-08T14:05:05.614Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:09.988Z",
+   "to": "2026-12-08T14:05:09.988Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:09.988Z",
+   "to": "2026-12-08T14:05:09.988Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:37.914Z",
+   "to": "2026-12-08T14:05:37.914Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:37.914Z",
+   "to": "2026-12-08T14:05:37.914Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:38.309Z",
+   "to": "2026-12-08T14:05:38.309Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:38.309Z",
+   "to": "2026-12-08T14:05:38.309Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:38.818Z",
+   "to": "2026-12-08T14:05:38.818Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:38.818Z",
+   "to": "2026-12-08T14:05:38.818Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:41.031Z",
+   "to": "2026-12-08T14:05:41.031Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:05:41.031Z",
+   "to": "2026-12-08T14:05:41.031Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:06:36.552Z",
+   "to": "2026-12-08T14:06:36.552Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:06:36.552Z",
+   "to": "2026-12-08T14:06:36.552Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:06.750Z",
+   "to": "2026-12-08T14:10:06.750Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:06.750Z",
+   "to": "2026-12-08T14:10:06.750Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:08.145Z",
+   "to": "2026-12-08T14:10:08.145Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:08.145Z",
+   "to": "2026-12-08T14:10:08.145Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:08.567Z",
+   "to": "2026-12-08T14:10:08.567Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:08.567Z",
+   "to": "2026-12-08T14:10:08.567Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:12.141Z",
+   "to": "2026-12-08T14:10:12.141Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:12.141Z",
+   "to": "2026-12-08T14:10:12.141Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:14.643Z",
+   "to": "2026-12-08T14:10:14.643Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:10:14.643Z",
+   "to": "2026-12-08T14:10:14.643Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:11:02.519Z",
+   "to": "2026-12-08T14:11:02.519Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:11:02.519Z",
+   "to": "2026-12-08T14:11:02.519Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:11:03.093Z",
+   "to": "2026-12-08T14:11:03.093Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:11:03.093Z",
+   "to": "2026-12-08T14:11:03.093Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:11:07.683Z",
+   "to": "2026-12-08T14:11:07.683Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:11:07.683Z",
+   "to": "2026-12-08T14:11:07.683Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:01.097Z",
+   "to": "2026-12-08T14:15:01.097Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:01.097Z",
+   "to": "2026-12-08T14:15:01.097Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:01.913Z",
+   "to": "2026-12-08T14:15:01.913Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:01.913Z",
+   "to": "2026-12-08T14:15:01.913Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:06.385Z",
+   "to": "2026-12-08T14:15:06.385Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:06.385Z",
+   "to": "2026-12-08T14:15:06.385Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:26.886Z",
+   "to": "2026-12-08T14:15:26.886Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:26.886Z",
+   "to": "2026-12-08T14:15:26.886Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:27.350Z",
+   "to": "2026-12-08T14:15:27.350Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:27.350Z",
+   "to": "2026-12-08T14:15:27.350Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:27.949Z",
+   "to": "2026-12-08T14:15:27.949Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:27.949Z",
+   "to": "2026-12-08T14:15:27.949Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:30.282Z",
+   "to": "2026-12-08T14:15:30.282Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:30.282Z",
+   "to": "2026-12-08T14:15:30.282Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:32.858Z",
+   "to": "2026-12-08T14:15:32.858Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:15:32.858Z",
+   "to": "2026-12-08T14:15:32.858Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:20:03.636Z",
+   "to": "2026-12-08T14:20:03.636Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-08T14:20:03.636Z",
+   "to": "2026-12-08T14:20:03.636Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: Severe delays between Harrow & Wealdstone and Queen's Park due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route. MINOR DELAYS on the rest of the line. "
   }
  ]
 }
