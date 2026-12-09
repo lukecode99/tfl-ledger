@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T11:01:28.682Z",
- "sinceISO": "2026-11-09T11:01:19.098Z",
+ "generatedAt": "2026-12-09T11:35:12.887Z",
+ "sinceISO": "2026-11-09T11:35:01.109Z",
  "coverage": [
   {
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 27953
+   "polls": 27910
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T11:01:18.588Z",
-   "polls": 4813
+   "to": "2026-12-09T11:35:00.816Z",
+   "polls": 4863
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-09T11:36:03.090Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,34 +66,16 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-09T11:56:33.887Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
   },
   {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:00.653Z",
-   "to": "2026-11-09T11:05:00.653Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:00.653Z",
-   "to": "2026-11-09T11:05:00.653Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-09T13:11:31.062Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -102,16 +84,25 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-09T11:05:00.653Z",
-   "to": "2026-11-09T11:30:32.918Z",
+   "from": "2026-11-09T11:35:20.228Z",
+   "to": "2026-11-09T11:35:20.228Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "Metropolitan Line: Severe delays due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink.  "
+   "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink. MINOR DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-09T11:35:20.228Z",
+   "to": "2026-11-09T11:35:20.228Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink. MINOR DELAYS on the rest of the line.  "
   },
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-09T14:11:18.821Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -120,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
@@ -129,785 +120,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-09T11:05:00.653Z",
+   "from": "2026-11-09T11:35:20.228Z",
    "to": "2026-11-09T12:31:09.185Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Waterloo and City Line: Minor delays due to train cancellations "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:17.625Z",
-   "to": "2026-11-09T11:05:17.625Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:17.625Z",
-   "to": "2026-11-09T11:05:17.625Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:18.009Z",
-   "to": "2026-11-09T11:05:18.009Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:18.009Z",
-   "to": "2026-11-09T11:05:18.009Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:18.500Z",
-   "to": "2026-11-09T11:05:18.500Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:05:18.500Z",
-   "to": "2026-11-09T11:05:18.500Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:06:08.009Z",
-   "to": "2026-11-09T11:06:08.009Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:06:08.009Z",
-   "to": "2026-11-09T11:06:08.009Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:06:10.053Z",
-   "to": "2026-11-09T11:06:10.053Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:06:10.053Z",
-   "to": "2026-11-09T11:06:10.053Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:06:16.884Z",
-   "to": "2026-11-09T11:06:16.884Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:06:16.884Z",
-   "to": "2026-11-09T11:06:16.884Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:10:04.350Z",
-   "to": "2026-11-09T11:10:04.350Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:10:04.350Z",
-   "to": "2026-11-09T11:10:04.350Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:10:07.009Z",
-   "to": "2026-11-09T11:10:07.009Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:10:07.009Z",
-   "to": "2026-11-09T11:10:07.009Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:10:13.813Z",
-   "to": "2026-11-09T11:10:13.813Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:10:13.813Z",
-   "to": "2026-11-09T11:10:13.813Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:23.843Z",
-   "to": "2026-11-09T11:11:23.843Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:23.843Z",
-   "to": "2026-11-09T11:11:23.843Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:24.268Z",
-   "to": "2026-11-09T11:11:24.268Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:24.268Z",
-   "to": "2026-11-09T11:11:24.268Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:24.643Z",
-   "to": "2026-11-09T11:11:24.643Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:24.643Z",
-   "to": "2026-11-09T11:11:24.643Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:25.148Z",
-   "to": "2026-11-09T11:11:25.148Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:11:25.148Z",
-   "to": "2026-11-09T11:11:25.148Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:00.684Z",
-   "to": "2026-11-09T11:15:00.684Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:00.684Z",
-   "to": "2026-11-09T11:15:00.684Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:01.189Z",
-   "to": "2026-11-09T11:15:01.189Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:01.189Z",
-   "to": "2026-11-09T11:15:01.189Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:01.617Z",
-   "to": "2026-11-09T11:15:01.617Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:01.617Z",
-   "to": "2026-11-09T11:15:01.617Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:02.632Z",
-   "to": "2026-11-09T11:15:02.632Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:02.632Z",
-   "to": "2026-11-09T11:15:02.632Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:41.524Z",
-   "to": "2026-11-09T11:15:41.524Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:41.524Z",
-   "to": "2026-11-09T11:15:41.524Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:44.929Z",
-   "to": "2026-11-09T11:15:44.929Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:44.929Z",
-   "to": "2026-11-09T11:15:44.929Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:51.649Z",
-   "to": "2026-11-09T11:15:51.649Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:15:51.649Z",
-   "to": "2026-11-09T11:15:51.649Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Earl's Court and Edgware Road while we fix a points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:04.174Z",
-   "to": "2026-11-09T11:20:04.174Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:04.174Z",
-   "to": "2026-11-09T11:20:04.174Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:23.836Z",
-   "to": "2026-11-09T11:20:23.836Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:23.836Z",
-   "to": "2026-11-09T11:20:23.836Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:30.491Z",
-   "to": "2026-11-09T11:20:30.491Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:30.491Z",
-   "to": "2026-11-09T11:20:30.491Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:57.590Z",
-   "to": "2026-11-09T11:20:57.590Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:57.590Z",
-   "to": "2026-11-09T11:20:57.590Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:57.965Z",
-   "to": "2026-11-09T11:20:57.965Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:57.965Z",
-   "to": "2026-11-09T11:20:57.965Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:58.396Z",
-   "to": "2026-11-09T11:20:58.396Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:58.396Z",
-   "to": "2026-11-09T11:20:58.396Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:59.415Z",
-   "to": "2026-11-09T11:20:59.415Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:20:59.415Z",
-   "to": "2026-11-09T11:20:59.415Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:00.828Z",
-   "to": "2026-11-09T11:25:00.828Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:00.828Z",
-   "to": "2026-11-09T11:25:00.828Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:01.875Z",
-   "to": "2026-11-09T11:25:01.875Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:01.875Z",
-   "to": "2026-11-09T11:25:01.875Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:02.246Z",
-   "to": "2026-11-09T11:25:02.246Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:02.246Z",
-   "to": "2026-11-09T11:25:02.246Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:02.759Z",
-   "to": "2026-11-09T11:25:02.759Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:25:02.759Z",
-   "to": "2026-11-09T11:25:02.759Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:26:19.387Z",
-   "to": "2026-11-09T11:26:19.387Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:26:19.387Z",
-   "to": "2026-11-09T11:26:19.387Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:26:21.782Z",
-   "to": "2026-11-09T11:26:21.782Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:26:21.782Z",
-   "to": "2026-11-09T11:26:21.782Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:26:28.976Z",
-   "to": "2026-11-09T11:26:28.976Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:26:28.976Z",
-   "to": "2026-11-09T11:26:28.976Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:04.325Z",
-   "to": "2026-11-09T11:30:04.325Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:04.325Z",
-   "to": "2026-11-09T11:30:04.325Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:06.508Z",
-   "to": "2026-11-09T11:30:06.508Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:06.508Z",
-   "to": "2026-11-09T11:30:06.508Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:17.524Z",
-   "to": "2026-11-09T11:30:17.524Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:17.524Z",
-   "to": "2026-11-09T11:30:17.524Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:31.584Z",
-   "to": "2026-11-09T11:30:31.584Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:31.584Z",
-   "to": "2026-11-09T11:30:31.584Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:32.012Z",
-   "to": "2026-11-09T11:30:32.012Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:32.012Z",
-   "to": "2026-11-09T11:30:32.012Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:32.403Z",
-   "to": "2026-11-09T11:30:32.403Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:32.403Z",
-   "to": "2026-11-09T11:30:32.403Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:32.918Z",
-   "to": "2026-11-09T11:30:32.918Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T11:30:32.918Z",
-   "to": "2026-11-09T11:30:32.918Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Edgware Road due to an earlier points failure in the High Street Kensington area. MINOR DELAYS on the rest of the line  due to train cancellations. Tickets will be accepted on London Buses via any reasonable route. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T11:35:00.855Z",
-   "to": "2026-11-09T11:35:00.855Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink. MINOR DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T11:35:00.855Z",
-   "to": "2026-11-09T11:35:00.855Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink. MINOR DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T11:35:20.228Z",
-   "to": "2026-11-09T11:35:20.228Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink. MINOR DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T11:35:20.228Z",
-   "to": "2026-11-09T11:35:20.228Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge due to an earlier customer incident. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Thameslink. MINOR DELAYS on the rest of the line.  "
   },
   {
    "line": "metropolitan",
@@ -1153363,7 +1152580,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-09T04:30:01.381Z",
-   "to": "2026-12-09T11:01:18.588Z",
+   "to": "2026-12-09T11:35:00.816Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -1153516,10 +1152733,19 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-09T10:40:01.316Z",
-   "to": "2026-12-09T11:01:18.588Z",
+   "to": "2026-12-09T11:31:00.765Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays while we fix a signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T11:35:00.816Z",
+   "to": "2026-12-09T11:35:00.816Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays due to an earlier signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route. "
   }
  ]
 }
