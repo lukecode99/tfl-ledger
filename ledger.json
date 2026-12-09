@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T05:31:02.218Z",
- "sinceISO": "2026-11-09T05:30:49.131Z",
+ "generatedAt": "2026-12-09T05:55:19.002Z",
+ "sinceISO": "2026-11-09T05:55:07.065Z",
  "coverage": [
   {
-   "from": "2026-11-09T05:31:10.709Z",
+   "from": "2026-11-09T05:55:15.722Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 28419
+   "polls": 28386
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,33 +49,69 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T05:30:48.890Z",
-   "polls": 4281
+   "to": "2026-12-09T05:55:06.530Z",
+   "polls": 4319
   }
  ],
  "spans": [
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-09T05:31:10.709Z",
-   "to": "2026-11-09T05:40:47.629Z",
+   "from": "2026-11-09T05:55:15.722Z",
+   "to": "2026-11-09T05:55:15.722Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-09T05:55:15.722Z",
+   "to": "2026-11-09T05:55:15.722Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
+   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-11-09T05:55:15.722Z",
+   "to": "2026-11-09T06:16:03.670Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: Minor delays westbound and northbound only due to a defective train at Canary Wharf. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-09T05:55:15.722Z",
+   "to": "2026-11-09T06:11:17.645Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. "
   },
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-09T05:31:10.709Z",
+   "from": "2026-11-09T05:55:15.722Z",
    "to": "2026-11-09T07:20:50.608Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Mildmay Line: No service between Willesden Junction and Clapham Junction while we fix a signal failure in the Shepherd's Bush area. GOOD SERVICE on the rest of the line.  "
   },
   {
+   "line": "northern",
+   "lineName": "Northern",
+   "from": "2026-11-09T05:55:15.722Z",
+   "to": "2026-11-09T06:10:47.742Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Northern Line: No service between East Finchley/Golders Green and Kennington southbound only due to a late finish of engineering work at Camden Town. GOOD SERVICE on the rest of the line. "
+  },
+  {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T05:31:10.709Z",
+   "from": "2026-11-09T05:55:15.722Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
@@ -84,335 +120,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-09T05:31:10.709Z",
+   "from": "2026-11-09T05:55:15.722Z",
    "to": "2026-11-09T06:00:58.575Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T05:35:00.819Z",
-   "to": "2026-11-09T06:11:17.645Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:00.974Z",
-   "to": "2026-11-09T05:45:00.974Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:00.974Z",
-   "to": "2026-11-09T05:45:00.974Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T05:45:00.974Z",
-   "to": "2026-11-09T06:10:47.742Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between East Finchley/Golders Green and Kennington southbound only due to a late finish of engineering work at Camden Town. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:15.329Z",
-   "to": "2026-11-09T05:45:15.329Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:15.329Z",
-   "to": "2026-11-09T05:45:15.329Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:16.350Z",
-   "to": "2026-11-09T05:45:16.350Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:16.350Z",
-   "to": "2026-11-09T05:45:16.350Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:16.944Z",
-   "to": "2026-11-09T05:45:16.944Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:45:16.944Z",
-   "to": "2026-11-09T05:45:16.944Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:46:07.236Z",
-   "to": "2026-11-09T05:46:07.236Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:46:07.236Z",
-   "to": "2026-11-09T05:46:07.236Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:46:09.209Z",
-   "to": "2026-11-09T05:46:09.209Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:46:09.209Z",
-   "to": "2026-11-09T05:46:09.209Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:46:15.852Z",
-   "to": "2026-11-09T05:46:15.852Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:46:15.852Z",
-   "to": "2026-11-09T05:46:15.852Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:03.939Z",
-   "to": "2026-11-09T05:50:03.939Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:03.939Z",
-   "to": "2026-11-09T05:50:03.939Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:05.943Z",
-   "to": "2026-11-09T05:50:05.943Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:05.943Z",
-   "to": "2026-11-09T05:50:05.943Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:12.632Z",
-   "to": "2026-11-09T05:50:12.632Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:12.632Z",
-   "to": "2026-11-09T05:50:12.632Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:18.647Z",
-   "to": "2026-11-09T05:50:18.647Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:18.647Z",
-   "to": "2026-11-09T05:50:18.647Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:18.998Z",
-   "to": "2026-11-09T05:50:18.998Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:18.998Z",
-   "to": "2026-11-09T05:50:18.998Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:19.361Z",
-   "to": "2026-11-09T05:50:19.361Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:19.361Z",
-   "to": "2026-11-09T05:50:19.361Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-09T05:50:19.361Z",
-   "to": "2026-11-09T05:50:19.361Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Minor delays westbound and northbound due to a defective train at Canary Wharf. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:33.967Z",
-   "to": "2026-11-09T05:50:33.967Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:50:33.967Z",
-   "to": "2026-11-09T05:50:33.967Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:55:00.742Z",
-   "to": "2026-11-09T05:55:00.742Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:55:00.742Z",
-   "to": "2026-11-09T05:55:00.742Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-09T05:55:00.742Z",
-   "to": "2026-11-09T06:16:03.670Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Minor delays westbound and northbound only due to a defective train at Canary Wharf. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:55:15.722Z",
-   "to": "2026-11-09T05:55:15.722Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:55:15.722Z",
-   "to": "2026-11-09T05:55:15.722Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. MINOR SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
   },
   {
    "line": "district",
@@ -1155073,7 +1154785,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-09T00:31:04.479Z",
-   "to": "2026-12-09T05:30:48.890Z",
+   "to": "2026-12-09T05:55:06.530Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
@@ -1158466,10 +1158178,19 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-09T04:30:01.381Z",
-   "to": "2026-12-09T05:30:48.890Z",
+   "to": "2026-12-09T05:55:06.530Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-09T05:55:06.530Z",
+   "to": "2026-12-09T05:55:06.530Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "MILDMAY LINE: Tuesday 8 and Wednesday 9 December, the 0558 first train from Richmond to Stratford will not run. Customers from Richmond should use the next train at 0608. The 0705 train from Stratford to Richmond will start from Dalston Kingsland at 0718"
   }
  ]
 }
