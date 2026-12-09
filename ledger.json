@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T04:30:12.099Z",
- "sinceISO": "2026-11-09T04:30:01.688Z",
+ "generatedAt": "2026-12-09T05:31:02.218Z",
+ "sinceISO": "2026-11-09T05:30:49.131Z",
  "coverage": [
   {
-   "from": "2026-11-09T04:30:04.343Z",
+   "from": "2026-11-09T05:31:10.709Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 28506
+   "polls": 28419
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T04:30:01.381Z",
-   "polls": 4183
+   "to": "2026-12-09T05:30:48.890Z",
+   "polls": 4281
   }
  ],
  "spans": [
   {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-09T05:31:10.709Z",
+   "to": "2026-11-09T05:40:47.629Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-11-09T05:31:10.709Z",
+   "to": "2026-11-09T07:20:50.608Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Mildmay Line: No service between Willesden Junction and Clapham Junction while we fix a signal failure in the Shepherd's Bush area. GOOD SERVICE on the rest of the line.  "
+  },
+  {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T04:30:04.343Z",
+   "from": "2026-11-09T05:31:10.709Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
@@ -66,38 +84,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-09T04:30:04.343Z",
+   "from": "2026-11-09T05:31:10.709Z",
    "to": "2026-11-09T06:00:58.575Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-09T05:20:03.832Z",
-   "to": "2026-11-09T07:20:50.608Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Clapham Junction while we fix a signal failure in the Shepherd's Bush area. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:20:34.377Z",
-   "to": "2026-11-09T05:20:34.377Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-09T05:25:00.644Z",
-   "to": "2026-11-09T05:40:47.629Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and Elizabeth line. "
   },
   {
    "line": "metropolitan",
@@ -1155082,7 +1155073,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-09T00:31:04.479Z",
-   "to": "2026-12-09T04:30:01.381Z",
+   "to": "2026-12-09T05:30:48.890Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
@@ -1158475,7 +1158466,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-09T04:30:01.381Z",
-   "to": "2026-12-09T04:30:01.381Z",
+   "to": "2026-12-09T05:30:48.890Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
