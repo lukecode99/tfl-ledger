@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T16:50:11.313Z",
- "sinceISO": "2026-11-09T16:50:01.449Z",
+ "generatedAt": "2026-12-09T16:55:15.017Z",
+ "sinceISO": "2026-11-09T16:55:03.337Z",
  "coverage": [
   {
-   "from": "2026-11-09T16:50:02.389Z",
+   "from": "2026-11-09T16:55:13.482Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 27470
+   "polls": 27461
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T16:50:01.047Z",
-   "polls": 5367
+   "to": "2026-12-09T16:55:03.027Z",
+   "polls": 5375
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-09T16:50:02.389Z",
+   "from": "2026-11-09T16:55:13.482Z",
    "to": "2026-11-09T16:55:58.943Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,7 +66,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-09T16:50:02.389Z",
+   "from": "2026-11-09T16:55:13.482Z",
    "to": "2026-11-09T18:11:10.340Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,7 +75,7 @@
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-09T16:50:02.389Z",
+   "from": "2026-11-09T16:55:13.482Z",
    "to": "2026-11-09T17:40:37.304Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -84,7 +84,7 @@
   {
    "line": "jubilee",
    "lineName": "Jubilee",
-   "from": "2026-11-09T16:50:02.389Z",
+   "from": "2026-11-09T16:55:13.482Z",
    "to": "2026-11-09T16:55:58.943Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -93,7 +93,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T16:50:02.389Z",
+   "from": "2026-11-09T16:55:13.482Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
@@ -1152913,7 +1152913,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-09T15:50:03.120Z",
-   "to": "2026-12-09T16:50:01.047Z",
+   "to": "2026-12-09T16:55:03.027Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -1152922,7 +1152922,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-09T16:46:29.940Z",
-   "to": "2026-12-09T16:50:01.047Z",
+   "to": "2026-12-09T16:55:03.027Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between Earl's Court and Richmond due to an earlier faulty train at Hammersmith. GOOD SERVICE on the rest of the line. "
@@ -1152931,10 +1152931,19 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-09T16:50:01.047Z",
-   "to": "2026-12-09T16:50:01.047Z",
+   "to": "2026-12-09T16:52:15.112Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Harrow-on the-Hill and Uxbridge while we remove an obstruction from the track at Ruislip. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-09T16:55:03.027Z",
+   "to": "2026-12-09T16:55:03.027Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Harrow-on the-Hill and Uxbridge due to an earlier obstruction on the track at Ruislip. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
