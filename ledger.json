@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T08:05:21.584Z",
- "sinceISO": "2026-11-09T08:05:08.834Z",
+ "generatedAt": "2026-12-09T08:55:14.158Z",
+ "sinceISO": "2026-11-09T08:55:01.224Z",
  "coverage": [
   {
-   "from": "2026-11-09T08:05:52.309Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 28201
+   "polls": 28134
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T08:05:08.580Z",
-   "polls": 4527
+   "to": "2026-12-09T08:55:00.928Z",
+   "polls": 4607
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-09T08:05:52.309Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-09T09:06:03.090Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,7 +66,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-09T08:05:52.309Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-09T10:25:51.313Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,16 +75,34 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-09T08:05:52.309Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-09T11:00:45.701Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays due to train cancellations. "
   },
   {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-09T08:55:15.618Z",
+   "to": "2026-11-09T08:55:15.618Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley Park/Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-09T08:55:15.618Z",
+   "to": "2026-11-09T08:55:15.618Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley Park/Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
+  },
+  {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-09T08:05:52.309Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-09T09:26:09.392Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -93,16 +111,25 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-09T08:05:52.309Z",
-   "to": "2026-11-09T08:20:51.023Z",
+   "from": "2026-11-09T08:55:15.618Z",
+   "to": "2026-11-09T08:55:15.618Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
+  },
+  {
+   "line": "northern",
+   "lineName": "Northern",
+   "from": "2026-11-09T08:55:15.618Z",
+   "to": "2026-11-09T08:55:15.618Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "Northern Line: Minor delays following a late finish of engineering work at Camden Town.  "
+   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
   },
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T08:05:52.309Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,866 +138,11 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-09T08:15:00.734Z",
+   "from": "2026-11-09T08:55:15.618Z",
    "to": "2026-11-09T09:56:05.918Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:00.801Z",
-   "to": "2026-11-09T08:25:00.801Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:00.801Z",
-   "to": "2026-11-09T08:25:00.801Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:28.316Z",
-   "to": "2026-11-09T08:25:28.316Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:28.316Z",
-   "to": "2026-11-09T08:25:28.316Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:28.803Z",
-   "to": "2026-11-09T08:25:28.803Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:28.803Z",
-   "to": "2026-11-09T08:25:28.803Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:29.158Z",
-   "to": "2026-11-09T08:25:29.158Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:25:29.158Z",
-   "to": "2026-11-09T08:25:29.158Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:26:19.494Z",
-   "to": "2026-11-09T08:26:19.494Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:26:19.494Z",
-   "to": "2026-11-09T08:26:19.494Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:26:21.504Z",
-   "to": "2026-11-09T08:26:21.504Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:26:21.504Z",
-   "to": "2026-11-09T08:26:21.504Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:26:28.449Z",
-   "to": "2026-11-09T08:26:28.449Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:26:28.449Z",
-   "to": "2026-11-09T08:26:28.449Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:04.553Z",
-   "to": "2026-11-09T08:30:04.553Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:04.553Z",
-   "to": "2026-11-09T08:30:04.553Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:07.200Z",
-   "to": "2026-11-09T08:30:07.200Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:07.200Z",
-   "to": "2026-11-09T08:30:07.200Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:14.223Z",
-   "to": "2026-11-09T08:30:14.223Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:14.223Z",
-   "to": "2026-11-09T08:30:14.223Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:37.606Z",
-   "to": "2026-11-09T08:30:37.606Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:37.606Z",
-   "to": "2026-11-09T08:30:37.606Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:38.019Z",
-   "to": "2026-11-09T08:30:38.019Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:38.019Z",
-   "to": "2026-11-09T08:30:38.019Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:38.391Z",
-   "to": "2026-11-09T08:30:38.391Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:38.391Z",
-   "to": "2026-11-09T08:30:38.391Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:38.741Z",
-   "to": "2026-11-09T08:30:38.741Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:30:38.741Z",
-   "to": "2026-11-09T08:30:38.741Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:00.417Z",
-   "to": "2026-11-09T08:35:00.417Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:00.417Z",
-   "to": "2026-11-09T08:35:00.417Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:00.903Z",
-   "to": "2026-11-09T08:35:00.903Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:00.903Z",
-   "to": "2026-11-09T08:35:00.903Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:01.301Z",
-   "to": "2026-11-09T08:35:01.301Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:01.301Z",
-   "to": "2026-11-09T08:35:01.301Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:03.401Z",
-   "to": "2026-11-09T08:35:03.401Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:35:03.401Z",
-   "to": "2026-11-09T08:35:03.401Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:36:08.886Z",
-   "to": "2026-11-09T08:36:08.886Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:36:08.886Z",
-   "to": "2026-11-09T08:36:08.886Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:36:11.314Z",
-   "to": "2026-11-09T08:36:11.314Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:36:11.314Z",
-   "to": "2026-11-09T08:36:11.314Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:36:17.973Z",
-   "to": "2026-11-09T08:36:17.973Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:36:17.973Z",
-   "to": "2026-11-09T08:36:17.973Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:40:04.251Z",
-   "to": "2026-11-09T08:41:25.945Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: Part Suspended while emergency services deal with a casualty on the track. Good service on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:40:04.251Z",
-   "to": "2026-11-09T08:40:04.251Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:40:04.251Z",
-   "to": "2026-11-09T08:40:04.251Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:40:23.650Z",
-   "to": "2026-11-09T08:40:23.650Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:40:23.650Z",
-   "to": "2026-11-09T08:40:23.650Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:40:31.435Z",
-   "to": "2026-11-09T08:40:31.435Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:40:31.435Z",
-   "to": "2026-11-09T08:40:31.435Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:24.167Z",
-   "to": "2026-11-09T08:41:24.167Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:24.167Z",
-   "to": "2026-11-09T08:41:24.167Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:25.144Z",
-   "to": "2026-11-09T08:41:25.144Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:25.144Z",
-   "to": "2026-11-09T08:41:25.144Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:25.566Z",
-   "to": "2026-11-09T08:41:25.566Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:25.566Z",
-   "to": "2026-11-09T08:41:25.566Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:25.945Z",
-   "to": "2026-11-09T08:41:25.945Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:41:25.945Z",
-   "to": "2026-11-09T08:41:25.945Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:45:00.841Z",
-   "to": "2026-11-09T08:45:00.841Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service between Wembley Park Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. Good service on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink. Good service on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:00.841Z",
-   "to": "2026-11-09T08:45:00.841Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:00.841Z",
-   "to": "2026-11-09T08:45:00.841Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:45:17.459Z",
-   "to": "2026-11-09T08:46:54.941Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service between Wembley Park/ Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. GOOD SERVICE on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:17.459Z",
-   "to": "2026-11-09T08:45:17.459Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:17.459Z",
-   "to": "2026-11-09T08:45:17.459Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:37.729Z",
-   "to": "2026-11-09T08:45:37.729Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:37.729Z",
-   "to": "2026-11-09T08:45:37.729Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:38.190Z",
-   "to": "2026-11-09T08:45:38.190Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:45:38.190Z",
-   "to": "2026-11-09T08:45:38.190Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:46:45.412Z",
-   "to": "2026-11-09T08:46:45.412Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:46:45.412Z",
-   "to": "2026-11-09T08:46:45.412Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:46:47.764Z",
-   "to": "2026-11-09T08:46:47.764Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:46:47.764Z",
-   "to": "2026-11-09T08:46:47.764Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:46:54.941Z",
-   "to": "2026-11-09T08:46:54.941Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:46:54.941Z",
-   "to": "2026-11-09T08:46:54.941Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Camden Town, and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:50:03.994Z",
-   "to": "2026-11-09T08:50:58.334Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service between Wembley Park/Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. GOOD SERVICE on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:03.994Z",
-   "to": "2026-11-09T08:50:03.994Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:03.994Z",
-   "to": "2026-11-09T08:50:03.994Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:20.166Z",
-   "to": "2026-11-09T08:50:20.166Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:20.166Z",
-   "to": "2026-11-09T08:50:20.166Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:28.071Z",
-   "to": "2026-11-09T08:50:28.071Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:28.071Z",
-   "to": "2026-11-09T08:50:28.071Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:56.728Z",
-   "to": "2026-11-09T08:50:56.728Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:56.728Z",
-   "to": "2026-11-09T08:50:56.728Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:57.143Z",
-   "to": "2026-11-09T08:50:57.143Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:57.143Z",
-   "to": "2026-11-09T08:50:57.143Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:57.666Z",
-   "to": "2026-11-09T08:50:57.666Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:57.666Z",
-   "to": "2026-11-09T08:50:57.666Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:58.334Z",
-   "to": "2026-11-09T08:50:58.334Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:50:58.334Z",
-   "to": "2026-11-09T08:50:58.334Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:55:00.734Z",
-   "to": "2026-11-09T08:55:00.734Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service between Wembley Park/Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:55:00.734Z",
-   "to": "2026-11-09T08:55:15.618Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Metropolitan Line: No service between Wembley Park/Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:55:00.734Z",
-   "to": "2026-11-09T08:55:00.734Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:55:00.734Z",
-   "to": "2026-11-09T08:55:00.734Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-09T08:55:15.618Z",
-   "to": "2026-11-09T08:55:15.618Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Metropolitan Line: No service between Wembley Park/Uxbridge/Watford/Chesham/Amersham while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. Tickets will be accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railways, Thameslink.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:55:15.618Z",
-   "to": "2026-11-09T08:55:15.618Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-09T08:55:15.618Z",
-   "to": "2026-11-09T08:55:15.618Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Severe delays between Edgware and Battersea Power Station via Charing Cross and MINOR DELAYS on the rest of the line following a late finish of engineering work at Camden Town. Tickets are being accepted on London Buses. "
   },
   {
    "line": "metropolitan",
@@ -1155955,7 +1155127,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-09T04:30:01.381Z",
-   "to": "2026-12-09T08:05:08.580Z",
+   "to": "2026-12-09T08:55:00.928Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -1156045,10 +1155217,19 @@
    "line": "windrush",
    "lineName": "Windrush",
    "from": "2026-12-09T08:05:08.580Z",
-   "to": "2026-12-09T08:05:08.580Z",
+   "to": "2026-12-09T08:52:47.986Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Windrush Line: Severe delays between Surrey Quays and Clapham Junction due to an earlier customer incident. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-09T08:55:00.928Z",
+   "to": "2026-12-09T08:55:00.928Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Windrush Line: Minor delays due to an earlier customer incident. "
   }
  ]
 }
