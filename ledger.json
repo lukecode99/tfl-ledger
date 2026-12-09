@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T07:20:49.106Z",
- "sinceISO": "2026-11-09T07:20:35.938Z",
+ "generatedAt": "2026-12-09T08:05:21.584Z",
+ "sinceISO": "2026-11-09T08:05:08.834Z",
  "coverage": [
   {
-   "from": "2026-11-09T07:20:48.803Z",
+   "from": "2026-11-09T08:05:52.309Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 28265
+   "polls": 28201
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,24 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T07:20:35.405Z",
-   "polls": 4460
+   "to": "2026-12-09T08:05:08.580Z",
+   "polls": 4527
   }
  ],
  "spans": [
   {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-11-09T08:05:52.309Z",
+   "to": "2026-11-09T09:06:03.090Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays due to train cancellations.  "
+  },
+  {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-09T07:20:48.803Z",
+   "from": "2026-11-09T08:05:52.309Z",
    "to": "2026-11-09T10:25:51.313Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,7 +75,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-09T07:20:48.803Z",
+   "from": "2026-11-09T08:05:52.309Z",
    "to": "2026-11-09T11:00:45.701Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,16 +84,16 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-09T07:20:48.803Z",
-   "to": "2026-11-09T07:20:50.608Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Clapham Junction while we fix a signal failure in the Shepherd's Bush area. GOOD SERVICE on the rest of the line.  "
+   "from": "2026-11-09T08:05:52.309Z",
+   "to": "2026-11-09T09:26:09.392Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction due to an earlier signal failure in the Shepherd's Bush area. GOOD SERVICE on the rest of the line.  "
   },
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-09T07:20:48.803Z",
+   "from": "2026-11-09T08:05:52.309Z",
    "to": "2026-11-09T08:20:51.023Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -93,29 +102,11 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T07:20:48.803Z",
+   "from": "2026-11-09T08:05:52.309Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-09T07:25:00.615Z",
-   "to": "2026-11-09T09:26:09.392Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction due to an earlier signal failure in the Shepherd's Bush area. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-09T08:01:23.270Z",
-   "to": "2026-11-09T09:06:03.090Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Bakerloo Line: Minor delays due to train cancellations.  "
   },
   {
    "line": "victoria",
@@ -1155964,7 +1155955,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-09T04:30:01.381Z",
-   "to": "2026-12-09T07:20:35.405Z",
+   "to": "2026-12-09T08:05:08.580Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -1156049,6 +1156040,15 @@
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Windrush Line: Severe delays between Sydenham and West Croydon due to an earlier customer incident. GOOD SERVICE on the rest of the line "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-09T08:05:08.580Z",
+   "to": "2026-12-09T08:05:08.580Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Windrush Line: Severe delays between Surrey Quays and Clapham Junction due to an earlier customer incident. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
