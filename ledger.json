@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T21:45:12.489Z",
- "sinceISO": "2026-11-09T21:45:01.133Z",
+ "generatedAt": "2026-12-09T21:50:13.883Z",
+ "sinceISO": "2026-11-09T21:50:03.310Z",
  "coverage": [
   {
-   "from": "2026-11-09T21:45:15.331Z",
+   "from": "2026-11-09T21:50:23.220Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 27056
+   "polls": 27049
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,24 +49,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T21:45:00.861Z",
-   "polls": 5839
+   "to": "2026-12-09T21:50:02.969Z",
+   "polls": 5847
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-09T21:45:15.331Z",
+   "from": "2026-11-09T21:50:23.220Z",
    "to": "2026-11-10T01:20:12.423Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
   },
   {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-09T21:50:23.220Z",
+   "to": "2026-11-09T22:01:10.083Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Maidenhead and Reading while we deal with a trespasser at Reading. GOOD SERVICE on the rest of the line.  "
+  },
+  {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-09T21:45:15.331Z",
+   "from": "2026-11-09T21:50:23.220Z",
    "to": "2026-11-09T22:30:59.027Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,20 +84,11 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-09T21:45:15.331Z",
+   "from": "2026-11-09T21:50:23.220Z",
    "to": "2026-11-10T01:25:00.614Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-09T21:50:02.722Z",
-   "to": "2026-11-09T22:01:10.083Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Maidenhead and Reading while we deal with a trespasser at Reading. GOOD SERVICE on the rest of the line.  "
   },
   {
    "line": "elizabeth",
@@ -1145101,7 +1145101,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-09T19:20:02.769Z",
-   "to": "2026-12-09T21:45:00.861Z",
+   "to": "2026-12-09T21:50:02.969Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.\r\n\r\n\r\n "
@@ -1147477,7 +1147477,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-09T21:00:01.049Z",
-   "to": "2026-12-09T21:45:00.861Z",
+   "to": "2026-12-09T21:50:02.969Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between South Kensington and Richmond/Ealing Broadway while we help a person ill on a train. GOOD SERVICE on the rest of the line. "
@@ -1147675,7 +1147675,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-09T21:20:01.650Z",
-   "to": "2026-12-09T21:45:00.861Z",
+   "to": "2026-12-09T21:46:16.260Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Minor delays between Hayes & Harlington and Reading due to an earlier trespasser on the track at Iver. GOOD SERVICE on the rest of the line. "
@@ -1147828,7 +1147828,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-09T21:25:09.395Z",
-   "to": "2026-12-09T21:45:00.861Z",
+   "to": "2026-12-09T21:50:02.969Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, the 2129 and 2159 trains from Stratford to Richmond, and 2135 train from Stratford to Clapham Junction, terminate at Camden Road, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford and the 2203 and 2234 trains from Clapham Junction to Stratford will terminate at Willesden Junction."
@@ -1148404,7 +1148404,151 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-09T21:45:00.861Z",
-   "to": "2026-12-09T21:45:00.861Z",
+   "to": "2026-12-09T21:45:19.767Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:45:19.767Z",
+   "to": "2026-12-09T21:45:19.767Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:45:19.767Z",
+   "to": "2026-12-09T21:45:24.075Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:45:24.075Z",
+   "to": "2026-12-09T21:45:24.075Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:45:24.075Z",
+   "to": "2026-12-09T21:46:06.653Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:06.653Z",
+   "to": "2026-12-09T21:46:06.653Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:06.653Z",
+   "to": "2026-12-09T21:46:08.092Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:08.092Z",
+   "to": "2026-12-09T21:46:08.092Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:08.092Z",
+   "to": "2026-12-09T21:46:08.584Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:08.584Z",
+   "to": "2026-12-09T21:46:08.584Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:08.584Z",
+   "to": "2026-12-09T21:46:11.158Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:11.158Z",
+   "to": "2026-12-09T21:46:11.158Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:11.158Z",
+   "to": "2026-12-09T21:46:16.260Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:16.260Z",
+   "to": "2026-12-09T21:46:16.260Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:46:16.260Z",
+   "to": "2026-12-09T21:50:02.969Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:50:02.969Z",
+   "to": "2026-12-09T21:50:02.969Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-09T21:50:02.969Z",
+   "to": "2026-12-09T21:50:02.969Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services. MINOR DELAYS on the rest of the line. "
