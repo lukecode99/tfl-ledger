@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T16:25:21.599Z",
- "sinceISO": "2026-11-09T16:25:07.641Z",
+ "generatedAt": "2026-12-09T16:46:42.532Z",
+ "sinceISO": "2026-11-09T16:46:30.624Z",
  "coverage": [
   {
-   "from": "2026-11-09T16:25:18.000Z",
+   "from": "2026-11-09T16:50:02.389Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 27504
+   "polls": 27470
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,64 +49,19 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-09T16:25:06.962Z",
-   "polls": 5327
+   "to": "2026-12-09T16:46:29.940Z",
+   "polls": 5365
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-09T16:25:18.000Z",
+   "from": "2026-11-09T16:50:02.389Z",
    "to": "2026-11-09T16:55:58.943Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-09T16:25:18.000Z",
-   "to": "2026-11-09T16:30:31.473Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays while we fix a faulty train at Canary Wharf. Tickets are being accepted on London Buses, DLR, Elizabeth line, C2C and Southeastern Railway. "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-09T16:25:18.000Z",
-   "to": "2026-11-10T01:25:00.614Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-09T16:26:06.288Z",
-   "to": "2026-11-09T17:40:37.304Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Minor delays between Shenfield and Whitechapel due to an earlier customer incident. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-09T16:35:00.681Z",
-   "to": "2026-11-09T16:41:09.278Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays due to an earlier faulty train at Canary Wharf. Tickets are being accepted on London Buses, DLR, Elizabeth line, C2C and Southeastern Railway. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-09T16:45:00.669Z",
-   "to": "2026-11-09T16:55:58.943Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Canary Wharf.  "
   },
   {
    "line": "district",
@@ -116,6 +71,33 @@
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-09T16:50:02.389Z",
+   "to": "2026-11-09T17:40:37.304Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Minor delays between Shenfield and Whitechapel due to an earlier customer incident. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-11-09T16:50:02.389Z",
+   "to": "2026-11-09T16:55:58.943Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Canary Wharf.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-09T16:50:02.389Z",
+   "to": "2026-11-10T01:25:00.614Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
   },
   {
    "line": "central",
@@ -1152931,10 +1152913,19 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-09T15:50:03.120Z",
-   "to": "2026-12-09T16:25:06.962Z",
+   "to": "2026-12-09T16:46:29.940Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-09T16:46:29.940Z",
+   "to": "2026-12-09T16:46:29.940Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Earl's Court and Richmond due to an earlier faulty train at Hammersmith. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
