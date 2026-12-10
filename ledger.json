@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10T17:05:17.195Z",
- "sinceISO": "2026-11-10T17:05:04.935Z",
+ "generatedAt": "2026-12-10T17:11:30.785Z",
+ "sinceISO": "2026-11-10T17:11:18.800Z",
  "coverage": [
   {
-   "from": "2026-11-10T17:05:12.724Z",
+   "from": "2026-11-10T17:11:35.648Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 25433
+   "polls": 25421
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-10T17:05:03.188Z",
-   "polls": 7695
+   "to": "2026-12-10T17:11:18.517Z",
+   "polls": 7707
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-10T17:05:12.724Z",
+   "from": "2026-11-10T17:11:35.648Z",
    "to": "2026-11-11T01:15:13.588Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,17 +66,26 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-10T17:05:12.724Z",
-   "to": "2026-11-10T17:06:14.917Z",
+   "from": "2026-11-10T17:11:35.648Z",
+   "to": "2026-11-10T17:11:35.648Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-10T17:11:35.648Z",
+   "to": "2026-11-10T17:11:35.648Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
+   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
   },
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-10T17:05:12.724Z",
-   "to": "2026-11-10T17:05:12.724Z",
+   "from": "2026-11-10T17:11:35.648Z",
+   "to": "2026-11-10T17:11:35.648Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
@@ -84,8 +93,8 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-10T17:05:12.724Z",
-   "to": "2026-11-10T17:05:12.724Z",
+   "from": "2026-11-10T17:11:35.648Z",
+   "to": "2026-11-10T17:11:35.648Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
@@ -93,7 +102,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-10T17:05:12.724Z",
+   "from": "2026-11-10T17:11:35.648Z",
    "to": "2026-11-11T01:16:25.760Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,317 +111,11 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-10T17:05:12.724Z",
+   "from": "2026-11-10T17:11:35.648Z",
    "to": "2026-11-10T17:30:48.857Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays while we fix a track fault at Brixton. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:05:14.815Z",
-   "to": "2026-11-10T17:05:14.815Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:05:14.815Z",
-   "to": "2026-11-10T17:05:14.815Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:04.080Z",
-   "to": "2026-11-10T17:06:04.080Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:04.080Z",
-   "to": "2026-11-10T17:06:04.080Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:06.377Z",
-   "to": "2026-11-10T17:06:06.377Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:06.377Z",
-   "to": "2026-11-10T17:06:06.377Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:14.125Z",
-   "to": "2026-11-10T17:06:14.125Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:14.125Z",
-   "to": "2026-11-10T17:06:14.125Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:14.506Z",
-   "to": "2026-11-10T17:06:14.506Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:14.506Z",
-   "to": "2026-11-10T17:06:14.506Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:14.917Z",
-   "to": "2026-11-10T17:06:14.917Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:06:14.917Z",
-   "to": "2026-11-10T17:06:14.917Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:01.063Z",
-   "to": "2026-11-10T17:10:01.063Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:01.063Z",
-   "to": "2026-11-10T17:10:01.063Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:19.874Z",
-   "to": "2026-11-10T17:10:19.874Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:19.874Z",
-   "to": "2026-11-10T17:10:19.874Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:19.874Z",
-   "to": "2026-11-10T17:10:19.874Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:19.874Z",
-   "to": "2026-11-10T17:10:19.874Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:43.192Z",
-   "to": "2026-11-10T17:10:43.192Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:43.192Z",
-   "to": "2026-11-10T17:10:43.192Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:43.192Z",
-   "to": "2026-11-10T17:10:43.192Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:43.192Z",
-   "to": "2026-11-10T17:10:43.192Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:43.637Z",
-   "to": "2026-11-10T17:10:43.637Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:43.637Z",
-   "to": "2026-11-10T17:10:43.637Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:43.637Z",
-   "to": "2026-11-10T17:10:43.637Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:43.637Z",
-   "to": "2026-11-10T17:10:43.637Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:44.062Z",
-   "to": "2026-11-10T17:10:44.062Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:10:44.062Z",
-   "to": "2026-11-10T17:10:44.062Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:44.062Z",
-   "to": "2026-11-10T17:10:44.062Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:10:44.062Z",
-   "to": "2026-11-10T17:10:44.062Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:11:35.648Z",
-   "to": "2026-11-10T17:11:35.648Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T17:11:35.648Z",
-   "to": "2026-11-10T17:11:35.648Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Turnham Green and Richmond due to a signal failure at Shepherd's Bush. Tickets are being accepted on London Buses, Mildmay line and South Western Railway services. MINOR DELAYS between Tower Hill and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:11:35.648Z",
-   "to": "2026-11-10T17:11:35.648Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-10T17:11:35.648Z",
-   "to": "2026-11-10T17:11:35.648Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and MINOR DELAYS between Shepherd's Bush and Clapham Junction while we fix a signal failure at Shepherd's Bush. Tickets are being accepted on London Underground and London Buses via any reasonable route. GOOD SERVICE on the rest of the line.  "
   },
   {
    "line": "district",
@@ -1160149,7 +1159852,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-10T06:46:16.221Z",
-   "to": "2026-12-10T17:05:03.188Z",
+   "to": "2026-12-10T17:11:18.517Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.\r\n\r\n\r\n\r\n\r\n\r\n "
@@ -1173298,7 +1173001,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-10T12:50:01.346Z",
-   "to": "2026-12-10T17:05:03.188Z",
+   "to": "2026-12-10T17:11:18.517Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route. "
@@ -1174774,7 +1174477,7 @@
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
    "from": "2026-12-10T17:00:04.969Z",
-   "to": "2026-12-10T17:05:03.188Z",
+   "to": "2026-12-10T17:11:18.517Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Hammersmith and City Line: Minor delays due to train cancellations. "
@@ -1174783,10 +1174486,19 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-10T17:05:03.188Z",
-   "to": "2026-12-10T17:05:03.188Z",
+   "to": "2026-12-10T17:10:12.130Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Bakerloo Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-10T17:11:18.517Z",
+   "to": "2026-12-10T17:11:18.517Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to train cancellations. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
