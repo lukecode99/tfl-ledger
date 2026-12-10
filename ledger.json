@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10T12:50:08.435Z",
- "sinceISO": "2026-11-10T12:50:01.603Z",
+ "generatedAt": "2026-12-10T12:56:39.080Z",
+ "sinceISO": "2026-11-10T12:56:32.391Z",
  "coverage": [
   {
-   "from": "2026-11-10T12:50:03.003Z",
+   "from": "2026-11-10T13:00:00.619Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 25789
+   "polls": 25776
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-10T12:50:01.346Z",
-   "polls": 7287
+   "to": "2026-12-10T12:56:32.102Z",
+   "polls": 7302
   }
  ],
  "spans": [
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-10T12:50:03.003Z",
+   "from": "2026-11-10T13:00:00.619Z",
    "to": "2026-11-10T16:46:00.138Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,29 +66,11 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-10T12:50:03.003Z",
+   "from": "2026-11-10T13:00:00.619Z",
    "to": "2026-11-10T16:51:23.676Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction while we fix a signal failure at Shepherd's Bush. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground and London Buses via any reasonable route.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-10T12:50:03.003Z",
-   "to": "2026-11-10T12:55:49.024Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Northern Line: Severe delays due an earlier customer incident. Tickets will be accepted on London buses, Thameslink and South Western Railways via any reasonable route. "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-10T12:50:03.003Z",
-   "to": "2026-11-11T01:16:25.760Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
   },
   {
    "line": "northern",
@@ -98,6 +80,15 @@
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays due to an earlier customer incident.  "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-10T13:00:00.619Z",
+   "to": "2026-11-11T01:16:25.760Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "Suffragette Line: No service between South Tottenham and Barking Riverside, until the end of service on Tuesday 10 November, due to a operational incident. A reduced service is operating on the rest of the line. Trains will operate every thirty minutes in either direction departing Gospel Oak at xx:09 and xx:39 and departing South Tottenham at xx:13 and xx:43. London Underground and London Buses are accepting tickets via any reasonable routes."
   },
   {
    "line": "metropolitan",
@@ -1160482,7 +1160473,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-10T06:46:16.221Z",
-   "to": "2026-12-10T12:50:01.346Z",
+   "to": "2026-12-10T12:56:32.102Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.\r\n\r\n\r\n\r\n\r\n\r\n "
@@ -1173631,7 +1173622,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-10T12:50:01.346Z",
-   "to": "2026-12-10T12:50:01.346Z",
+   "to": "2026-12-10T12:56:32.102Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route. "
@@ -1173640,10 +1173631,28 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-10T12:50:01.346Z",
-   "to": "2026-12-10T12:50:01.346Z",
+   "to": "2026-12-10T12:55:39.788Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Severe delays between Paddington and Heathrow Terminals / Reading due to an earlier person ill on a train. London Underground are accepting tickets via any reasonable route.  "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-10T12:56:32.102Z",
+   "to": "2026-12-10T12:56:32.102Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Severe delays between Hayes & Harlington and Reading and MINOR DELAYS between Paddington and Heathrow Terminals due to an earlier person ill on a train. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-10T12:56:32.102Z",
+   "to": "2026-12-10T12:56:32.102Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Severe delays between Hayes & Harlington and Reading and MINOR DELAYS between Paddington and Heathrow Terminals due to an earlier person ill on a train. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
