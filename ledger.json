@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10T22:15:17.343Z",
- "sinceISO": "2026-11-10T22:15:05.099Z",
+ "generatedAt": "2026-12-10T23:00:19.423Z",
+ "sinceISO": "2026-11-10T23:00:07.120Z",
  "coverage": [
   {
-   "from": "2026-11-10T22:15:12.864Z",
+   "from": "2026-11-10T23:00:10.954Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 24999
+   "polls": 24934
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-10T22:15:04.852Z",
-   "polls": 8191
+   "to": "2026-12-10T23:00:06.829Z",
+   "polls": 8263
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-10T22:15:12.864Z",
+   "from": "2026-11-10T23:00:10.954Z",
    "to": "2026-11-11T01:15:13.588Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,16 +66,16 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-10T22:15:12.864Z",
-   "to": "2026-11-10T22:25:58.522Z",
+   "from": "2026-11-10T23:00:10.954Z",
+   "to": "2026-11-11T01:15:13.588Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "District Line: Minor delays between Tower Hill and Earl's Court westbound only due to train cancellations. GOOD SERVICE on the rest of the line. "
+   "reason": "District Line: Minor delays due to train cancellations. "
   },
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-10T22:15:12.864Z",
+   "from": "2026-11-10T23:00:10.954Z",
    "to": "2026-11-11T01:16:25.760Z",
    "severity": 5,
    "description": "Part Closure",
@@ -84,25 +84,16 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-10T22:15:12.864Z",
+   "from": "2026-11-10T23:00:10.954Z",
    "to": "2026-11-11T00:00:36.700Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Victoria Line: Severe delays due to a track fault at Brixton. Tickets are being accepted on London Buses, London Overground, Great Northern Railway, Thameslink, Greater Anglia, South Western Railway and Southeastern Railway services. "
   },
   {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-10T22:31:25.780Z",
-   "to": "2026-11-11T01:15:13.588Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Minor delays due to train cancellations. "
-  },
-  {
    "line": "weaver",
    "lineName": "Weaver",
-   "from": "2026-11-10T22:46:02.113Z",
+   "from": "2026-11-10T23:00:10.954Z",
    "to": "2026-11-11T01:16:25.760Z",
    "severity": 5,
    "description": "Part Closure",
@@ -1148908,7 +1148899,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-10T06:46:16.221Z",
-   "to": "2026-12-10T22:15:04.852Z",
+   "to": "2026-12-10T23:00:06.829Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.\r\n\r\n\r\n\r\n\r\n\r\n "
@@ -1162057,7 +1162048,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-10T12:50:01.346Z",
-   "to": "2026-12-10T22:15:04.852Z",
+   "to": "2026-12-10T23:00:06.829Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route. "
@@ -1163614,7 +1163605,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-10T21:25:13.560Z",
-   "to": "2026-12-10T22:15:04.852Z",
+   "to": "2026-12-10T23:00:06.829Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, the 2129 and 2159 trains from Stratford to Richmond, and 2135 train from Stratford to Clapham Junction, terminate at Camden Road, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford and the 2203 and 2234 trains from Clapham Junction to Stratford will terminate at Willesden Junction."
@@ -1163623,10 +1163614,28 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-10T22:15:04.852Z",
-   "to": "2026-12-10T22:15:04.852Z",
+   "to": "2026-12-10T23:00:06.829Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays between Camden Town and Modern while we fix a points failure at Morden. GOOD SERVICE on the rest of the line.\r\n\r\n\r\n\r\n "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-10T23:00:06.829Z",
+   "to": "2026-12-10T23:00:06.829Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, after 2300, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218; Richmond to Stratford 2232; Willesden Junction to Stratford 2252. The 2249 train from Richmond to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run"
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-10T23:00:06.829Z",
+   "to": "2026-12-10T23:00:06.829Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
   }
  ]
 }
