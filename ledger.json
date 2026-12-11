@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-11T21:02:51.872Z",
- "sinceISO": "2026-11-11T21:02:45.063Z",
+ "generatedAt": "2026-12-11T21:15:15.682Z",
+ "sinceISO": "2026-11-11T21:15:08.991Z",
  "coverage": [
   {
-   "from": "2026-11-11T21:05:12.565Z",
+   "from": "2026-11-11T21:15:13.064Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 23081
+   "polls": 23067
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-11T21:02:44.769Z",
-   "polls": 10381
+   "to": "2026-12-11T21:15:08.748Z",
+   "polls": 10398
   }
  ],
  "spans": [
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-11T21:05:12.565Z",
+   "from": "2026-11-11T21:15:13.064Z",
    "to": "2026-11-12T01:16:12.698Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,7 +66,7 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-11T21:05:12.565Z",
+   "from": "2026-11-11T21:15:13.064Z",
    "to": "2026-11-11T21:35:54.272Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,7 +75,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-11T21:05:12.565Z",
+   "from": "2026-11-11T21:15:13.064Z",
    "to": "2026-11-11T21:51:03.011Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -84,7 +84,7 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-11T21:05:12.565Z",
+   "from": "2026-11-11T21:15:13.064Z",
    "to": "2026-11-11T21:56:16.897Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -1154794,7 +1154794,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-11T13:35:28.817Z",
-   "to": "2026-12-11T21:02:44.769Z",
+   "to": "2026-12-11T21:15:08.748Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -1154830,7 +1154830,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-11T16:25:01.267Z",
-   "to": "2026-12-11T21:02:44.769Z",
+   "to": "2026-12-11T21:15:08.748Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground are accepting tickets via any reasonable route. "
@@ -1154848,7 +1154848,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-11T20:35:07.055Z",
-   "to": "2026-12-11T21:02:44.769Z",
+   "to": "2026-12-11T21:15:08.748Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to train cancellations. "
@@ -1155766,10 +1155766,613 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-11T21:02:44.769Z",
-   "to": "2026-12-11T21:02:44.769Z",
+   "to": "2026-12-11T21:12:37.529Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Metropolitan Line: Severe delays between Baker Street and Aldgate while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:01.457Z",
+   "to": "2026-12-11T21:05:01.457Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:01.457Z",
+   "to": "2026-12-11T21:05:01.457Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:01.457Z",
+   "to": "2026-12-11T21:05:01.457Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:01.457Z",
+   "to": "2026-12-11T21:05:01.457Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:01.818Z",
+   "to": "2026-12-11T21:05:01.818Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:01.818Z",
+   "to": "2026-12-11T21:05:01.818Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:01.818Z",
+   "to": "2026-12-11T21:05:01.818Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:01.818Z",
+   "to": "2026-12-11T21:05:01.818Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:09.898Z",
+   "to": "2026-12-11T21:05:09.898Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:09.898Z",
+   "to": "2026-12-11T21:05:09.898Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:09.898Z",
+   "to": "2026-12-11T21:05:09.898Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:09.898Z",
+   "to": "2026-12-11T21:05:09.898Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:14.114Z",
+   "to": "2026-12-11T21:05:14.114Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:14.114Z",
+   "to": "2026-12-11T21:05:14.114Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:14.114Z",
+   "to": "2026-12-11T21:05:14.114Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:14.114Z",
+   "to": "2026-12-11T21:05:14.114Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:35.473Z",
+   "to": "2026-12-11T21:05:35.473Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:35.473Z",
+   "to": "2026-12-11T21:05:35.473Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:35.473Z",
+   "to": "2026-12-11T21:05:35.473Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:35.473Z",
+   "to": "2026-12-11T21:05:35.473Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:36.018Z",
+   "to": "2026-12-11T21:05:36.018Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:36.018Z",
+   "to": "2026-12-11T21:05:36.018Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:36.018Z",
+   "to": "2026-12-11T21:05:36.018Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:36.018Z",
+   "to": "2026-12-11T21:05:36.018Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:43.838Z",
+   "to": "2026-12-11T21:05:43.838Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:43.838Z",
+   "to": "2026-12-11T21:05:43.838Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:43.838Z",
+   "to": "2026-12-11T21:05:43.838Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:43.838Z",
+   "to": "2026-12-11T21:05:43.838Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:44.213Z",
+   "to": "2026-12-11T21:05:44.213Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:05:44.213Z",
+   "to": "2026-12-11T21:05:44.213Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:44.213Z",
+   "to": "2026-12-11T21:05:44.213Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:05:44.213Z",
+   "to": "2026-12-11T21:05:44.213Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:00.796Z",
+   "to": "2026-12-11T21:10:00.796Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:00.796Z",
+   "to": "2026-12-11T21:10:00.796Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:00.796Z",
+   "to": "2026-12-11T21:10:00.796Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:00.796Z",
+   "to": "2026-12-11T21:10:00.796Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:01.442Z",
+   "to": "2026-12-11T21:10:01.442Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:01.442Z",
+   "to": "2026-12-11T21:10:01.442Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:01.442Z",
+   "to": "2026-12-11T21:10:01.442Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:01.442Z",
+   "to": "2026-12-11T21:10:01.442Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:09.327Z",
+   "to": "2026-12-11T21:10:09.327Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:09.327Z",
+   "to": "2026-12-11T21:10:09.327Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:09.327Z",
+   "to": "2026-12-11T21:10:09.327Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:09.327Z",
+   "to": "2026-12-11T21:10:09.327Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:09.670Z",
+   "to": "2026-12-11T21:10:09.670Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:10:09.670Z",
+   "to": "2026-12-11T21:10:09.670Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:09.670Z",
+   "to": "2026-12-11T21:10:09.670Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:10:09.670Z",
+   "to": "2026-12-11T21:10:09.670Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:11:03.918Z",
+   "to": "2026-12-11T21:11:03.918Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:11:03.918Z",
+   "to": "2026-12-11T21:11:03.918Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:11:03.918Z",
+   "to": "2026-12-11T21:11:03.918Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:11:03.918Z",
+   "to": "2026-12-11T21:11:03.918Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:11:12.700Z",
+   "to": "2026-12-11T21:11:12.700Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:11:12.700Z",
+   "to": "2026-12-11T21:11:12.700Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:11:12.700Z",
+   "to": "2026-12-11T21:11:12.700Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:11:12.700Z",
+   "to": "2026-12-11T21:11:12.700Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:11:17.292Z",
+   "to": "2026-12-11T21:11:17.292Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:11:17.292Z",
+   "to": "2026-12-11T21:11:17.292Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:11:17.292Z",
+   "to": "2026-12-11T21:11:17.292Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:11:17.292Z",
+   "to": "2026-12-11T21:11:17.292Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:12:37.529Z",
+   "to": "2026-12-11T21:12:37.529Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:12:37.529Z",
+   "to": "2026-12-11T21:12:37.529Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:12:37.529Z",
+   "to": "2026-12-11T21:12:37.529Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:12:37.529Z",
+   "to": "2026-12-11T21:12:37.529Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith, and SEVERE DELAYS on the rest of the line while we deal with a customer incident at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T21:15:08.748Z",
+   "to": "2026-12-11T21:15:08.748Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Circle Line: Severe delays due to an earlier trespasser on the track at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-11T21:15:08.748Z",
+   "to": "2026-12-11T21:15:08.748Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: Severe delays due to an earlier trespasser on the track at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.  "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-11T21:15:08.748Z",
+   "to": "2026-12-11T21:15:08.748Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Baker Street and Aldgate due to an earlier trespasser on the track Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
