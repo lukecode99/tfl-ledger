@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-11T14:40:13.461Z",
- "sinceISO": "2026-11-11T14:40:01.121Z",
+ "generatedAt": "2026-12-11T14:40:29.697Z",
+ "sinceISO": "2026-11-11T14:40:21.055Z",
  "coverage": [
   {
-   "from": "2026-11-11T14:40:05.944Z",
+   "from": "2026-11-11T14:41:06.645Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 23620
+   "polls": 23615
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-11T14:40:00.833Z",
-   "polls": 9766
+   "to": "2026-12-11T14:40:20.794Z",
+   "polls": 9767
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-11T14:40:05.944Z",
+   "from": "2026-11-11T14:41:06.645Z",
    "to": "2026-11-11T15:51:30.386Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,7 +66,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-11T14:40:05.944Z",
+   "from": "2026-11-11T14:41:06.645Z",
    "to": "2026-11-11T17:30:36.208Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,7 +75,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-11T14:40:05.944Z",
+   "from": "2026-11-11T14:41:06.645Z",
    "to": "2026-11-11T14:50:45.915Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -84,7 +84,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-11T14:40:05.944Z",
+   "from": "2026-11-11T14:41:06.645Z",
    "to": "2026-11-11T15:40:51.181Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -1162030,7 +1162030,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-11T13:35:28.817Z",
-   "to": "2026-12-11T14:40:00.833Z",
+   "to": "2026-12-11T14:40:20.794Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -1162043,6 +1162043,15 @@
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Circle Line: Minor delays clockwise only due to train cancellations. GOOD SERVICE anticlockwise. "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-11T14:40:20.794Z",
+   "to": "2026-12-11T14:40:20.794Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Circle Line: Minor delays anticlockwise only due to train cancellations. GOOD SERVICE clockwise. "
   }
  ]
 }
