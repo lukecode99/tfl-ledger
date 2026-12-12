@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-12T05:16:06.507Z",
- "sinceISO": "2026-11-12T05:15:54.038Z",
+ "generatedAt": "2026-12-12T05:35:14.678Z",
+ "sinceISO": "2026-11-12T05:35:01.609Z",
  "coverage": [
   {
-   "from": "2026-11-12T05:16:08.165Z",
+   "from": "2026-11-12T05:35:12.706Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 22392
+   "polls": 22367
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,28 +49,28 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-12T05:15:53.778Z",
-   "polls": 11170
+   "to": "2026-12-12T05:35:01.337Z",
+   "polls": 11198
   }
  ],
  "spans": [
   {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-12T05:16:08.165Z",
-   "to": "2026-11-12T05:55:14.421Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00.\r\n "
-  },
-  {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-12T05:21:16.483Z",
+   "from": "2026-11-12T05:35:12.706Z",
    "to": "2026-11-12T08:11:25.615Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-11-12T05:35:12.706Z",
+   "to": "2026-11-12T05:55:14.421Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00.\r\n "
   },
   {
    "line": "northern",
@@ -1163380,10 +1163380,37 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-12T04:15:28.631Z",
-   "to": "2026-12-12T05:15:53.778Z",
+   "to": "2026-12-12T05:35:01.337Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-12T05:35:01.337Z",
+   "to": "2026-12-12T05:35:01.337Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Circle Line: No service between Edgware Road and Aldgate clockwise only while we fix a faulty train at Bow. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-12T05:35:01.337Z",
+   "to": "2026-12-12T05:35:01.337Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays between Upminster and Tower Hill westbound only while we fix a faulty train at Bow Road. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-12T05:35:01.337Z",
+   "to": "2026-12-12T05:35:01.337Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Hammersmith and City Line: Severe delays between Barking and Hammersmith westbound only while we fix a faulty train at Bromley-By-Bow. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
