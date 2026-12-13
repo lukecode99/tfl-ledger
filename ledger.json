@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T08:30:20.471Z",
- "sinceISO": "2026-11-13T08:30:09.418Z",
+ "generatedAt": "2026-12-13T08:45:11.545Z",
+ "sinceISO": "2026-11-13T08:45:02.970Z",
  "coverage": [
   {
-   "from": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 20113
+   "polls": 20092
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-13T08:30:09.060Z",
-   "polls": 13785
+   "to": "2026-12-13T08:45:02.721Z",
+   "polls": 13806
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
    "to": "2026-11-13T17:01:05.698Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,25 +66,25 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-13T08:30:26.316Z",
-   "to": "2026-11-13T08:30:26.316Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
+   "from": "2026-11-13T08:46:00.785Z",
+   "to": "2026-11-13T08:46:00.785Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
   },
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-13T08:30:26.316Z",
-   "to": "2026-11-13T08:30:26.316Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
+   "from": "2026-11-13T08:46:00.785Z",
+   "to": "2026-11-13T08:46:00.785Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
   },
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
    "to": "2026-11-13T09:01:31.274Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -93,8 +93,8 @@
   {
    "line": "jubilee",
    "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:26.316Z",
-   "to": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
+   "to": "2026-11-13T08:46:00.785Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
@@ -102,16 +102,25 @@
   {
    "line": "jubilee",
    "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:26.316Z",
-   "to": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
+   "to": "2026-11-13T08:46:00.785Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
   },
   {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-13T08:46:00.785Z",
+   "to": "2026-11-13T08:46:40.411Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Metropolitan Line: Minor delays between Baker Street and Harrow-on-the-Hill while we fix a points failure at Baker Street. GOOD SERVICE on the rest of the line.  "
+  },
+  {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
    "to": "2026-11-13T10:36:35.270Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -120,7 +129,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
    "to": "2026-11-13T23:00:21.409Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -129,776 +138,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-13T08:30:26.316Z",
+   "from": "2026-11-13T08:46:00.785Z",
    "to": "2026-11-13T23:05:04.599Z",
    "severity": 2,
    "description": "Suspended",
    "reason": "Windrush Line: No service while we fix a points failure at Surrey Quays. London Underground and London Buses are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:30.883Z",
-   "to": "2026-11-13T08:30:30.883Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:30.883Z",
-   "to": "2026-11-13T08:30:30.883Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:30.883Z",
-   "to": "2026-11-13T08:30:30.883Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:30.883Z",
-   "to": "2026-11-13T08:30:30.883Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:34.383Z",
-   "to": "2026-11-13T08:30:34.383Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:34.383Z",
-   "to": "2026-11-13T08:30:34.383Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:34.383Z",
-   "to": "2026-11-13T08:30:34.383Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:34.383Z",
-   "to": "2026-11-13T08:30:34.383Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:34.805Z",
-   "to": "2026-11-13T08:30:34.805Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:34.805Z",
-   "to": "2026-11-13T08:30:34.805Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:34.805Z",
-   "to": "2026-11-13T08:30:34.805Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:34.805Z",
-   "to": "2026-11-13T08:30:34.805Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:35.158Z",
-   "to": "2026-11-13T08:30:35.158Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:30:35.158Z",
-   "to": "2026-11-13T08:30:35.158Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:35.158Z",
-   "to": "2026-11-13T08:30:35.158Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:30:35.158Z",
-   "to": "2026-11-13T08:30:35.158Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:31:35.851Z",
-   "to": "2026-11-13T08:31:35.851Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:31:35.851Z",
-   "to": "2026-11-13T08:31:35.851Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:31:35.851Z",
-   "to": "2026-11-13T08:31:35.851Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:31:35.851Z",
-   "to": "2026-11-13T08:31:35.851Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:31:40.468Z",
-   "to": "2026-11-13T08:31:40.468Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:31:40.468Z",
-   "to": "2026-11-13T08:31:40.468Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Barking due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:31:40.468Z",
-   "to": "2026-11-13T08:31:40.468Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:31:40.468Z",
-   "to": "2026-11-13T08:31:40.468Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:36:22.981Z",
-   "to": "2026-11-13T08:36:22.981Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:36:22.981Z",
-   "to": "2026-11-13T08:36:22.981Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:36:22.981Z",
-   "to": "2026-11-13T08:36:22.981Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:36:22.981Z",
-   "to": "2026-11-13T08:36:22.981Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-13T08:36:22.981Z",
-   "to": "2026-11-13T08:46:40.411Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Metropolitan Line: Minor delays between Baker Street and Harrow-on-the-Hill while we fix a points failure at Baker Street. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:36:44.456Z",
-   "to": "2026-11-13T08:36:44.456Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:36:44.456Z",
-   "to": "2026-11-13T08:36:44.456Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:36:44.456Z",
-   "to": "2026-11-13T08:36:44.456Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:36:44.456Z",
-   "to": "2026-11-13T08:36:44.456Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:23.498Z",
-   "to": "2026-11-13T08:37:23.498Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:23.498Z",
-   "to": "2026-11-13T08:37:23.498Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:23.498Z",
-   "to": "2026-11-13T08:37:23.498Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:23.498Z",
-   "to": "2026-11-13T08:37:23.498Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:27.770Z",
-   "to": "2026-11-13T08:37:27.770Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:27.770Z",
-   "to": "2026-11-13T08:37:27.770Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:27.770Z",
-   "to": "2026-11-13T08:37:27.770Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:27.770Z",
-   "to": "2026-11-13T08:37:27.770Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:28.527Z",
-   "to": "2026-11-13T08:37:28.527Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:28.527Z",
-   "to": "2026-11-13T08:37:28.527Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:28.527Z",
-   "to": "2026-11-13T08:37:28.527Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:28.527Z",
-   "to": "2026-11-13T08:37:28.527Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:28.924Z",
-   "to": "2026-11-13T08:37:28.924Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:28.924Z",
-   "to": "2026-11-13T08:37:28.924Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:28.924Z",
-   "to": "2026-11-13T08:37:28.924Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:28.924Z",
-   "to": "2026-11-13T08:37:28.924Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:29.293Z",
-   "to": "2026-11-13T08:37:29.293Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:37:29.293Z",
-   "to": "2026-11-13T08:37:29.293Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:29.293Z",
-   "to": "2026-11-13T08:37:29.293Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:37:29.293Z",
-   "to": "2026-11-13T08:37:29.293Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:26.823Z",
-   "to": "2026-11-13T08:40:26.823Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:26.823Z",
-   "to": "2026-11-13T08:40:26.823Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:26.823Z",
-   "to": "2026-11-13T08:40:26.823Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:26.823Z",
-   "to": "2026-11-13T08:40:26.823Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:30.555Z",
-   "to": "2026-11-13T08:40:30.555Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:30.555Z",
-   "to": "2026-11-13T08:40:30.555Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:30.555Z",
-   "to": "2026-11-13T08:40:30.555Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:30.555Z",
-   "to": "2026-11-13T08:40:30.555Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:30.940Z",
-   "to": "2026-11-13T08:40:30.940Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:30.940Z",
-   "to": "2026-11-13T08:40:30.940Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:30.940Z",
-   "to": "2026-11-13T08:40:30.940Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:30.940Z",
-   "to": "2026-11-13T08:40:30.940Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:31.294Z",
-   "to": "2026-11-13T08:40:31.294Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:31.294Z",
-   "to": "2026-11-13T08:40:31.294Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:31.294Z",
-   "to": "2026-11-13T08:40:31.294Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:31.294Z",
-   "to": "2026-11-13T08:40:31.294Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:32.003Z",
-   "to": "2026-11-13T08:40:32.003Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:40:32.003Z",
-   "to": "2026-11-13T08:40:32.003Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:32.003Z",
-   "to": "2026-11-13T08:40:32.003Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:40:32.003Z",
-   "to": "2026-11-13T08:40:32.003Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:41:14.126Z",
-   "to": "2026-11-13T08:41:14.126Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:41:14.126Z",
-   "to": "2026-11-13T08:41:14.126Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:41:14.126Z",
-   "to": "2026-11-13T08:41:14.126Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:41:14.126Z",
-   "to": "2026-11-13T08:41:14.126Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:41:18.763Z",
-   "to": "2026-11-13T08:41:18.763Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:41:18.763Z",
-   "to": "2026-11-13T08:41:18.763Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:41:18.763Z",
-   "to": "2026-11-13T08:41:18.763Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:41:18.763Z",
-   "to": "2026-11-13T08:41:18.763Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:46:00.785Z",
-   "to": "2026-11-13T08:46:00.785Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-13T08:46:00.785Z",
-   "to": "2026-11-13T08:46:00.785Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Tower Hill and Earl's Court westbound only due to train cancellations. London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western Railway are accepting valid tickets via any reasonable route. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:46:00.785Z",
-   "to": "2026-11-13T08:46:00.785Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-13T08:46:00.785Z",
-   "to": "2026-11-13T08:46:00.785Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Severe delays between Stanmore and Willesden Green and MINOR DELAYS on the rest of the line due to an earlier points failure at Wembley Park. London Buses are accepting valid tickets via any reasonable route.  "
   },
   {
    "line": "district",
@@ -1183891,7 +1183135,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-13T04:15:02.777Z",
-   "to": "2026-12-13T08:30:09.060Z",
+   "to": "2026-12-13T08:45:02.721Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
@@ -1183945,7 +1183189,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-13T04:31:02.071Z",
-   "to": "2026-12-13T08:30:09.060Z",
+   "to": "2026-12-13T08:45:02.721Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
@@ -1183954,7 +1183198,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-13T04:32:33.147Z",
-   "to": "2026-12-13T08:30:09.060Z",
+   "to": "2026-12-13T08:45:02.721Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -1183981,7 +1183225,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-13T05:30:32.256Z",
-   "to": "2026-12-13T08:30:09.060Z",
+   "to": "2026-12-13T08:45:02.721Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
@@ -1184746,10 +1183990,748 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-13T08:30:09.060Z",
-   "to": "2026-12-13T08:30:09.060Z",
+   "to": "2026-12-13T08:45:02.721Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "MILDMAY LINE: Sunday 13 December, the 0834 train from Willesden Junction to Clapham Junction and 0916 train from Stratford to Clapham Junction will start from Shepherds Bush."
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:33.020Z",
+   "to": "2026-12-13T08:31:33.020Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:33.020Z",
+   "to": "2026-12-13T08:31:33.020Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:33.020Z",
+   "to": "2026-12-13T08:31:33.020Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:33.020Z",
+   "to": "2026-12-13T08:31:33.020Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:37.100Z",
+   "to": "2026-12-13T08:31:37.100Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:37.100Z",
+   "to": "2026-12-13T08:31:37.100Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:37.100Z",
+   "to": "2026-12-13T08:31:37.100Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:37.100Z",
+   "to": "2026-12-13T08:31:37.100Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:39.246Z",
+   "to": "2026-12-13T08:31:39.246Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:39.246Z",
+   "to": "2026-12-13T08:31:39.246Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:39.246Z",
+   "to": "2026-12-13T08:31:39.246Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:39.246Z",
+   "to": "2026-12-13T08:31:39.246Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:39.613Z",
+   "to": "2026-12-13T08:31:39.613Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:31:39.613Z",
+   "to": "2026-12-13T08:31:39.613Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:39.613Z",
+   "to": "2026-12-13T08:31:39.613Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:31:39.613Z",
+   "to": "2026-12-13T08:31:39.613Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:00.988Z",
+   "to": "2026-12-13T08:35:00.988Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:00.988Z",
+   "to": "2026-12-13T08:35:00.988Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:00.988Z",
+   "to": "2026-12-13T08:35:00.988Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:00.988Z",
+   "to": "2026-12-13T08:35:00.988Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:05.187Z",
+   "to": "2026-12-13T08:35:05.187Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:05.187Z",
+   "to": "2026-12-13T08:35:05.187Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:05.187Z",
+   "to": "2026-12-13T08:35:05.187Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:05.187Z",
+   "to": "2026-12-13T08:35:05.187Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:07.520Z",
+   "to": "2026-12-13T08:35:07.520Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:07.520Z",
+   "to": "2026-12-13T08:35:07.520Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:07.520Z",
+   "to": "2026-12-13T08:35:07.520Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:07.520Z",
+   "to": "2026-12-13T08:35:07.520Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:07.952Z",
+   "to": "2026-12-13T08:35:07.952Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:35:07.952Z",
+   "to": "2026-12-13T08:35:07.952Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:07.952Z",
+   "to": "2026-12-13T08:35:07.952Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:35:07.952Z",
+   "to": "2026-12-13T08:35:07.952Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:00.516Z",
+   "to": "2026-12-13T08:36:00.516Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:00.516Z",
+   "to": "2026-12-13T08:36:00.516Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:00.516Z",
+   "to": "2026-12-13T08:36:00.516Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:00.516Z",
+   "to": "2026-12-13T08:36:00.516Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:00.895Z",
+   "to": "2026-12-13T08:36:00.895Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:00.895Z",
+   "to": "2026-12-13T08:36:00.895Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:00.895Z",
+   "to": "2026-12-13T08:36:00.895Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:00.895Z",
+   "to": "2026-12-13T08:36:00.895Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:04.806Z",
+   "to": "2026-12-13T08:36:04.806Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:04.806Z",
+   "to": "2026-12-13T08:36:04.806Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:04.806Z",
+   "to": "2026-12-13T08:36:04.806Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:04.806Z",
+   "to": "2026-12-13T08:36:04.806Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:05.175Z",
+   "to": "2026-12-13T08:36:05.175Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:36:05.175Z",
+   "to": "2026-12-13T08:36:05.175Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:05.175Z",
+   "to": "2026-12-13T08:36:05.175Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:36:05.175Z",
+   "to": "2026-12-13T08:36:05.175Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:01.450Z",
+   "to": "2026-12-13T08:40:01.450Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:01.450Z",
+   "to": "2026-12-13T08:40:01.450Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:01.450Z",
+   "to": "2026-12-13T08:40:01.450Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:01.450Z",
+   "to": "2026-12-13T08:40:01.450Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:01.836Z",
+   "to": "2026-12-13T08:40:01.836Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:01.836Z",
+   "to": "2026-12-13T08:40:01.836Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:01.836Z",
+   "to": "2026-12-13T08:40:01.836Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:01.836Z",
+   "to": "2026-12-13T08:40:01.836Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:05.961Z",
+   "to": "2026-12-13T08:40:05.961Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:05.961Z",
+   "to": "2026-12-13T08:40:05.961Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:05.961Z",
+   "to": "2026-12-13T08:40:05.961Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:05.961Z",
+   "to": "2026-12-13T08:40:05.961Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:06.323Z",
+   "to": "2026-12-13T08:40:06.323Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:06.323Z",
+   "to": "2026-12-13T08:40:06.323Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:06.323Z",
+   "to": "2026-12-13T08:40:06.323Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:06.323Z",
+   "to": "2026-12-13T08:40:06.323Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:27.176Z",
+   "to": "2026-12-13T08:40:27.176Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:27.176Z",
+   "to": "2026-12-13T08:40:27.176Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:27.176Z",
+   "to": "2026-12-13T08:40:27.176Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:27.176Z",
+   "to": "2026-12-13T08:40:27.176Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:29.192Z",
+   "to": "2026-12-13T08:40:29.192Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:29.192Z",
+   "to": "2026-12-13T08:40:29.192Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:29.192Z",
+   "to": "2026-12-13T08:40:29.192Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:29.192Z",
+   "to": "2026-12-13T08:40:29.192Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:29.525Z",
+   "to": "2026-12-13T08:40:29.525Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:40:29.525Z",
+   "to": "2026-12-13T08:40:29.525Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:29.525Z",
+   "to": "2026-12-13T08:40:29.525Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:40:29.525Z",
+   "to": "2026-12-13T08:40:29.525Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:42:20.095Z",
+   "to": "2026-12-13T08:42:20.095Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:42:20.095Z",
+   "to": "2026-12-13T08:42:20.095Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:42:20.095Z",
+   "to": "2026-12-13T08:42:20.095Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:42:20.095Z",
+   "to": "2026-12-13T08:42:20.095Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-13T08:45:02.721Z",
+   "to": "2026-12-13T08:45:02.721Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-13T08:45:02.721Z",
+   "to": "2026-12-13T08:45:02.721Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays due to an earlier points failure at Neasden. "
   }
  ]
 }
