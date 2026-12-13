@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T05:30:25.509Z",
- "sinceISO": "2026-11-13T05:30:11.635Z",
+ "generatedAt": "2026-12-13T05:31:01.070Z",
+ "sinceISO": "2026-11-13T05:30:48.661Z",
  "coverage": [
   {
-   "from": "2026-11-13T05:30:26.497Z",
+   "from": "2026-11-13T05:31:03.596Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 20360
+   "polls": 20355
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-13T05:30:11.345Z",
-   "polls": 13496
+   "to": "2026-12-13T05:30:48.220Z",
+   "polls": 13498
   }
  ],
  "spans": [
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-13T05:30:26.497Z",
+   "from": "2026-11-13T05:31:03.596Z",
    "to": "2026-11-13T05:46:05.754Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -66,7 +66,7 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-13T05:30:26.497Z",
+   "from": "2026-11-13T05:31:03.596Z",
    "to": "2026-11-13T06:21:19.354Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -75,7 +75,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-13T05:30:26.497Z",
+   "from": "2026-11-13T05:31:03.596Z",
    "to": "2026-11-13T06:39:57.028Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -84,7 +84,7 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-13T05:30:26.497Z",
+   "from": "2026-11-13T05:31:03.596Z",
    "to": "2026-11-13T05:57:08.850Z",
    "severity": 20,
    "description": "Service Closed",
@@ -93,7 +93,7 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-13T05:30:26.497Z",
+   "from": "2026-11-13T05:31:03.596Z",
    "to": "2026-11-13T23:05:04.599Z",
    "severity": 2,
    "description": "Suspended",
@@ -1192450,7 +1192450,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-13T04:15:02.777Z",
-   "to": "2026-12-13T05:30:11.345Z",
+   "to": "2026-12-13T05:30:48.220Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
@@ -1192459,7 +1192459,7 @@
    "line": "suffragette",
    "lineName": "Suffragette",
    "from": "2026-12-13T04:20:01.310Z",
-   "to": "2026-12-13T05:30:11.345Z",
+   "to": "2026-12-13T05:30:48.220Z",
    "severity": 2,
    "description": "Suspended",
    "reason": "Suffragette Line: No service due to a signal system failure. London Underground are accepting valid tickets via any reasonable route. "
@@ -1192504,7 +1192504,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-13T04:31:02.071Z",
-   "to": "2026-12-13T05:30:11.345Z",
+   "to": "2026-12-13T05:30:48.220Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
@@ -1192513,7 +1192513,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-13T04:32:33.147Z",
-   "to": "2026-12-13T05:30:11.345Z",
+   "to": "2026-12-13T05:30:48.220Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -1192523,6 +1192523,24 @@
    "lineName": "Central",
    "from": "2026-12-13T05:30:11.345Z",
    "to": "2026-12-13T05:30:11.345Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-13T05:30:32.256Z",
+   "to": "2026-12-13T05:30:32.256Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "CENTRAL LINE: Sunday 13 December, between 0130 and 0530, no Saturday Night Tube service between Marble Arch and Ealing Broadway. Replacement bus service CL1 operates between Marble Arch and Ealing Broadway via Lancaster Gate, Queensway, Notting Hill Gate, Holland Park, Shepherds Bush, White City, East Acton, North Acton and West Acton."
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-13T05:30:32.256Z",
+   "to": "2026-12-13T05:30:48.220Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
