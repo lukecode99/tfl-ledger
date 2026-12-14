@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T00:10:17.236Z",
- "sinceISO": "2026-11-14T00:10:05.746Z",
+ "generatedAt": "2026-12-14T00:50:14.309Z",
+ "sinceISO": "2026-11-14T00:50:01.420Z",
  "coverage": [
   {
-   "from": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 18796
+   "polls": 18741
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,51 +49,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-14T00:10:05.414Z",
-   "polls": 15286
+   "to": "2026-12-14T00:50:01.123Z",
+   "polls": 15350
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-14T00:10:07.208Z",
-   "to": "2026-11-14T00:40:51.079Z",
+   "from": "2026-11-14T00:50:02.815Z",
+   "to": "2026-11-14T01:16:09.127Z",
    "severity": 2,
    "description": "Suspended",
-   "reason": "Bakerloo Line: No Service while we respond to a security alert. Tickets accepted on London Buses, London Overground, London NorthWestern railway and Thameslink Services via any reasonable route. "
-  },
-  {
-   "line": "central",
-   "lineName": "Central",
-   "from": "2026-11-14T00:10:07.208Z",
-   "to": "2026-11-14T00:46:32.453Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
+   "reason": "Bakerloo Line: No Service due to an earlier signal failure and security alert. Tickets accepted on London Buses, London Overground, London NorthWestern railway and Thameslink Services via any reasonable route. "
   },
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-14T01:16:09.127Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays due to an earlier faulty train at Richmond and train cancellations. "
   },
   {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-14T00:10:07.208Z",
-   "to": "2026-11-14T00:40:51.079Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Minor delays between Paddington and Heathrow Terminals/Reading  due to an earlier trespasser on the track at Langley. GOOD SERVICE on the rest of the line.  "
-  },
-  {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-14T01:16:09.127Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -102,7 +84,7 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-14T01:16:09.127Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -111,8 +93,8 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:07.208Z",
-   "to": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
+   "to": "2026-11-14T00:50:02.815Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
@@ -120,8 +102,8 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:07.208Z",
-   "to": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
+   "to": "2026-11-14T00:50:02.815Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
@@ -129,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-14T01:16:09.127Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -138,1028 +120,20 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-14T00:10:07.208Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-14T01:21:24.467Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Minor delays due to an earlier security alert.  "
   },
   {
-   "line": "windrush",
-   "lineName": "Windrush",
-   "from": "2026-11-14T00:10:07.208Z",
-   "to": "2026-11-14T00:26:01.039Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Windrush Line: Severe delays due to an earlier points failure at Surrey Quays. London Underground and London Buses are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:07.572Z",
-   "to": "2026-11-14T00:10:07.572Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:07.572Z",
-   "to": "2026-11-14T00:10:07.572Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:07.976Z",
-   "to": "2026-11-14T00:10:07.976Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:07.976Z",
-   "to": "2026-11-14T00:10:07.976Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:08.324Z",
-   "to": "2026-11-14T00:10:08.324Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:08.324Z",
-   "to": "2026-11-14T00:10:08.324Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:10.387Z",
-   "to": "2026-11-14T00:10:10.387Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:10.387Z",
-   "to": "2026-11-14T00:10:10.387Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:53.497Z",
-   "to": "2026-11-14T00:10:53.497Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:10:53.497Z",
-   "to": "2026-11-14T00:10:53.497Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:15:04.618Z",
-   "to": "2026-11-14T00:15:04.618Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:15:04.618Z",
-   "to": "2026-11-14T00:15:04.618Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:11.963Z",
-   "to": "2026-11-14T00:16:11.963Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:11.963Z",
-   "to": "2026-11-14T00:16:11.963Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:20.120Z",
-   "to": "2026-11-14T00:16:20.120Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:20.120Z",
-   "to": "2026-11-14T00:16:20.120Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:23.340Z",
-   "to": "2026-11-14T00:16:23.340Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:23.340Z",
-   "to": "2026-11-14T00:16:23.340Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:23.759Z",
-   "to": "2026-11-14T00:16:23.759Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:23.759Z",
-   "to": "2026-11-14T00:16:23.759Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:24.143Z",
-   "to": "2026-11-14T00:16:24.143Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:24.143Z",
-   "to": "2026-11-14T00:16:24.143Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:26.245Z",
-   "to": "2026-11-14T00:16:26.245Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:16:26.245Z",
-   "to": "2026-11-14T00:16:26.245Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:02.790Z",
-   "to": "2026-11-14T00:20:02.790Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:02.790Z",
-   "to": "2026-11-14T00:20:02.790Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:06.538Z",
-   "to": "2026-11-14T00:20:06.538Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:06.538Z",
-   "to": "2026-11-14T00:20:06.538Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:06.905Z",
-   "to": "2026-11-14T00:20:06.905Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:06.905Z",
-   "to": "2026-11-14T00:20:06.905Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:07.274Z",
-   "to": "2026-11-14T00:20:07.274Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:07.274Z",
-   "to": "2026-11-14T00:20:07.274Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:09.121Z",
-   "to": "2026-11-14T00:20:09.121Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:09.121Z",
-   "to": "2026-11-14T00:20:09.121Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:11.894Z",
-   "to": "2026-11-14T00:20:11.894Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:11.894Z",
-   "to": "2026-11-14T00:20:11.894Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:29.954Z",
-   "to": "2026-11-14T00:20:29.954Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:20:29.954Z",
-   "to": "2026-11-14T00:20:29.954Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:04.157Z",
-   "to": "2026-11-14T00:25:04.157Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:04.157Z",
-   "to": "2026-11-14T00:25:04.157Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:51.504Z",
-   "to": "2026-11-14T00:25:51.504Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:51.504Z",
-   "to": "2026-11-14T00:25:51.504Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:55.289Z",
-   "to": "2026-11-14T00:25:55.289Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:55.289Z",
-   "to": "2026-11-14T00:25:55.289Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:57.133Z",
-   "to": "2026-11-14T00:25:57.133Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:57.133Z",
-   "to": "2026-11-14T00:25:57.133Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:57.551Z",
-   "to": "2026-11-14T00:25:57.551Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:57.551Z",
-   "to": "2026-11-14T00:25:57.551Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:58.960Z",
-   "to": "2026-11-14T00:25:58.960Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:25:58.960Z",
-   "to": "2026-11-14T00:25:58.960Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:26:01.039Z",
-   "to": "2026-11-14T00:26:01.039Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:26:01.039Z",
-   "to": "2026-11-14T00:26:01.039Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:02.668Z",
-   "to": "2026-11-14T00:30:02.668Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:02.668Z",
-   "to": "2026-11-14T00:30:02.668Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:23.397Z",
-   "to": "2026-11-14T00:30:23.397Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:23.397Z",
-   "to": "2026-11-14T00:30:23.397Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:23.746Z",
-   "to": "2026-11-14T00:30:23.746Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:23.746Z",
-   "to": "2026-11-14T00:30:23.746Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:24.103Z",
-   "to": "2026-11-14T00:30:24.103Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:24.103Z",
-   "to": "2026-11-14T00:30:24.103Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:25.682Z",
-   "to": "2026-11-14T00:30:25.682Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:25.682Z",
-   "to": "2026-11-14T00:30:25.682Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:27.757Z",
-   "to": "2026-11-14T00:30:27.757Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:30:27.757Z",
-   "to": "2026-11-14T00:30:27.757Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:31:13.290Z",
-   "to": "2026-11-14T00:31:13.290Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:31:13.290Z",
-   "to": "2026-11-14T00:31:13.290Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:35:04.034Z",
-   "to": "2026-11-14T00:35:04.034Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:35:04.034Z",
-   "to": "2026-11-14T00:35:04.034Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-14T00:35:04.034Z",
+   "from": "2026-11-14T00:50:02.815Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:32.486Z",
-   "to": "2026-11-14T00:36:32.486Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:32.486Z",
-   "to": "2026-11-14T00:36:32.486Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:36.239Z",
-   "to": "2026-11-14T00:36:36.239Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:36.239Z",
-   "to": "2026-11-14T00:36:36.239Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:36.653Z",
-   "to": "2026-11-14T00:36:36.653Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:36.653Z",
-   "to": "2026-11-14T00:36:36.653Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:36.994Z",
-   "to": "2026-11-14T00:36:36.994Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:36.994Z",
-   "to": "2026-11-14T00:36:36.994Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:37.339Z",
-   "to": "2026-11-14T00:36:37.339Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:37.339Z",
-   "to": "2026-11-14T00:36:37.339Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:39.339Z",
-   "to": "2026-11-14T00:36:39.339Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:36:39.339Z",
-   "to": "2026-11-14T00:36:39.339Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:02.377Z",
-   "to": "2026-11-14T00:40:02.377Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:02.377Z",
-   "to": "2026-11-14T00:40:02.377Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:06.169Z",
-   "to": "2026-11-14T00:40:06.169Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:06.169Z",
-   "to": "2026-11-14T00:40:06.169Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:06.548Z",
-   "to": "2026-11-14T00:40:06.548Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:06.548Z",
-   "to": "2026-11-14T00:40:06.548Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:06.894Z",
-   "to": "2026-11-14T00:40:06.894Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:06.894Z",
-   "to": "2026-11-14T00:40:06.894Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:07.247Z",
-   "to": "2026-11-14T00:40:07.247Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:07.247Z",
-   "to": "2026-11-14T00:40:07.247Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:09.313Z",
-   "to": "2026-11-14T00:40:09.313Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:09.313Z",
-   "to": "2026-11-14T00:40:09.313Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:51.079Z",
-   "to": "2026-11-14T00:40:51.079Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:40:51.079Z",
-   "to": "2026-11-14T00:40:51.079Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:45:04.798Z",
-   "to": "2026-11-14T00:45:04.798Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:45:04.798Z",
-   "to": "2026-11-14T00:45:04.798Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-14T00:46:10.164Z",
-   "to": "2026-11-14T01:16:09.127Z",
-   "severity": 2,
-   "description": "Suspended",
-   "reason": "Bakerloo Line: No Service due to an earlier signal failure and security alert. Tickets accepted on London Buses, London Overground, London NorthWestern railway and Thameslink Services via any reasonable route. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:10.164Z",
-   "to": "2026-11-14T00:46:10.164Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:10.164Z",
-   "to": "2026-11-14T00:46:10.164Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:28.724Z",
-   "to": "2026-11-14T00:46:28.724Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:28.724Z",
-   "to": "2026-11-14T00:46:28.724Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:29.091Z",
-   "to": "2026-11-14T00:46:29.091Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:29.091Z",
-   "to": "2026-11-14T00:46:29.091Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:29.441Z",
-   "to": "2026-11-14T00:46:29.441Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:29.441Z",
-   "to": "2026-11-14T00:46:29.441Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:29.793Z",
-   "to": "2026-11-14T00:46:29.793Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:29.793Z",
-   "to": "2026-11-14T00:46:29.793Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:32.453Z",
-   "to": "2026-11-14T00:46:32.453Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:46:32.453Z",
-   "to": "2026-11-14T00:46:32.453Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:50:02.815Z",
-   "to": "2026-11-14T00:50:02.815Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-14T00:50:02.815Z",
-   "to": "2026-11-14T00:50:02.815Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to the unavailability of depot staff. Tickets are being accepted on London Buses.  "
   },
   {
    "line": "piccadilly",
@@ -1139143,7 +1138117,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-13T04:31:02.071Z",
-   "to": "2026-12-14T00:10:05.414Z",
+   "to": "2026-12-14T00:50:01.123Z",
    "severity": 7,
    "description": "Reduced Service",
    "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
@@ -1142716,7 +1141690,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-13T11:55:54.998Z",
-   "to": "2026-12-14T00:10:05.414Z",
+   "to": "2026-12-14T00:45:49.143Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
@@ -1145848,7 +1144822,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-13T18:11:46.349Z",
-   "to": "2026-12-14T00:10:05.414Z",
+   "to": "2026-12-14T00:45:49.143Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Bakerloo Line: Severe delays due to an earlier person ill on a train at Marylebone and due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route. "
@@ -1147558,7 +1146532,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-13T19:51:28.218Z",
-   "to": "2026-12-14T00:10:05.414Z",
+   "to": "2026-12-14T00:50:01.123Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
@@ -1147594,7 +1146568,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-13T22:15:20.447Z",
-   "to": "2026-12-14T00:10:05.414Z",
+   "to": "2026-12-14T00:50:01.123Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "MILDMAY LINE: Sunday 13 December, from 2215, no service between Camden Road and Stratford. WINDRUSH LINE services are also closed between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line), Highbury & Islington (for Caledonian Road & Barnsbury), Canonbury (St Pauls Road), Dalston Junction (for Dalston Kingsland), Hackney Central, Homerton and Hackney Wick. Some westbound journeys continue beyond Camden Road if required, serving all stations to Richmond, except Brondesbury Park, but call at Queens Park instead."
@@ -1150438,7 +1149412,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-13T23:55:00.879Z",
-   "to": "2026-12-14T00:10:05.414Z",
+   "to": "2026-12-14T00:45:49.143Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Moor Park and Chesham due to train cancellations. The next southbound train will be at 00:17. GOOD SERVICE on the rest of the line. "
@@ -1150892,6 +1149866,1329 @@
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:10:27.813Z",
+   "to": "2026-12-14T00:10:27.813Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:10:27.813Z",
+   "to": "2026-12-14T00:10:27.813Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:10:29.933Z",
+   "to": "2026-12-14T00:10:29.933Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:10:29.933Z",
+   "to": "2026-12-14T00:10:29.933Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:10:30.306Z",
+   "to": "2026-12-14T00:10:30.306Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:10:30.306Z",
+   "to": "2026-12-14T00:10:30.306Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:28.800Z",
+   "to": "2026-12-14T00:11:28.800Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:28.800Z",
+   "to": "2026-12-14T00:11:28.800Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:29.160Z",
+   "to": "2026-12-14T00:11:29.160Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:29.160Z",
+   "to": "2026-12-14T00:11:29.160Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:33.103Z",
+   "to": "2026-12-14T00:11:33.103Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:33.103Z",
+   "to": "2026-12-14T00:11:33.103Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:33.461Z",
+   "to": "2026-12-14T00:11:33.461Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:11:33.461Z",
+   "to": "2026-12-14T00:11:33.461Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:04.924Z",
+   "to": "2026-12-14T00:15:04.924Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:04.924Z",
+   "to": "2026-12-14T00:15:04.924Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:05.264Z",
+   "to": "2026-12-14T00:15:05.264Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:05.264Z",
+   "to": "2026-12-14T00:15:05.264Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:09.145Z",
+   "to": "2026-12-14T00:15:09.145Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:09.145Z",
+   "to": "2026-12-14T00:15:09.145Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:09.535Z",
+   "to": "2026-12-14T00:15:09.535Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:09.535Z",
+   "to": "2026-12-14T00:15:09.535Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:50.690Z",
+   "to": "2026-12-14T00:15:50.690Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:50.690Z",
+   "to": "2026-12-14T00:15:50.690Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:54.887Z",
+   "to": "2026-12-14T00:15:54.887Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:54.887Z",
+   "to": "2026-12-14T00:15:54.887Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:57.083Z",
+   "to": "2026-12-14T00:15:57.083Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:57.083Z",
+   "to": "2026-12-14T00:15:57.083Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:57.439Z",
+   "to": "2026-12-14T00:15:57.439Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:15:57.439Z",
+   "to": "2026-12-14T00:15:57.439Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:01.175Z",
+   "to": "2026-12-14T00:20:01.175Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:01.175Z",
+   "to": "2026-12-14T00:20:01.175Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:05.021Z",
+   "to": "2026-12-14T00:20:05.021Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:05.021Z",
+   "to": "2026-12-14T00:20:05.021Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:07.154Z",
+   "to": "2026-12-14T00:20:07.154Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:07.154Z",
+   "to": "2026-12-14T00:20:07.154Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:07.506Z",
+   "to": "2026-12-14T00:20:07.506Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:20:07.506Z",
+   "to": "2026-12-14T00:20:07.506Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:22.561Z",
+   "to": "2026-12-14T00:21:22.561Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:22.561Z",
+   "to": "2026-12-14T00:21:22.561Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:23.283Z",
+   "to": "2026-12-14T00:21:23.283Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:23.283Z",
+   "to": "2026-12-14T00:21:23.283Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:27.399Z",
+   "to": "2026-12-14T00:21:27.399Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:27.399Z",
+   "to": "2026-12-14T00:21:27.399Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:27.753Z",
+   "to": "2026-12-14T00:21:27.753Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:21:27.753Z",
+   "to": "2026-12-14T00:21:27.753Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:01.343Z",
+   "to": "2026-12-14T00:25:01.343Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:01.343Z",
+   "to": "2026-12-14T00:25:01.343Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:01.719Z",
+   "to": "2026-12-14T00:25:01.719Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:01.719Z",
+   "to": "2026-12-14T00:25:01.719Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:05.753Z",
+   "to": "2026-12-14T00:25:05.753Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:05.753Z",
+   "to": "2026-12-14T00:25:05.753Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:06.103Z",
+   "to": "2026-12-14T00:25:06.103Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:06.103Z",
+   "to": "2026-12-14T00:25:06.103Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:53.667Z",
+   "to": "2026-12-14T00:25:53.667Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:53.667Z",
+   "to": "2026-12-14T00:25:53.667Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:55.824Z",
+   "to": "2026-12-14T00:25:55.824Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:55.824Z",
+   "to": "2026-12-14T00:25:55.824Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:56.235Z",
+   "to": "2026-12-14T00:25:56.235Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:25:56.235Z",
+   "to": "2026-12-14T00:25:56.235Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:26:56.418Z",
+   "to": "2026-12-14T00:26:56.418Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:26:56.418Z",
+   "to": "2026-12-14T00:26:56.418Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:02.580Z",
+   "to": "2026-12-14T00:30:02.580Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:02.580Z",
+   "to": "2026-12-14T00:30:02.580Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:04.727Z",
+   "to": "2026-12-14T00:30:04.727Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:04.727Z",
+   "to": "2026-12-14T00:30:04.727Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:05.052Z",
+   "to": "2026-12-14T00:30:05.052Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:05.052Z",
+   "to": "2026-12-14T00:30:05.052Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:12.491Z",
+   "to": "2026-12-14T00:30:12.491Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:30:12.491Z",
+   "to": "2026-12-14T00:30:12.491Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:31:21.411Z",
+   "to": "2026-12-14T00:31:21.411Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:31:21.411Z",
+   "to": "2026-12-14T00:31:21.411Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:31:25.870Z",
+   "to": "2026-12-14T00:31:25.870Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:31:25.870Z",
+   "to": "2026-12-14T00:31:25.870Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:31:26.262Z",
+   "to": "2026-12-14T00:31:26.262Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:31:26.262Z",
+   "to": "2026-12-14T00:31:26.262Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:32:55.119Z",
+   "to": "2026-12-14T00:32:55.119Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:32:55.119Z",
+   "to": "2026-12-14T00:32:55.119Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:04.604Z",
+   "to": "2026-12-14T00:35:04.604Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:04.604Z",
+   "to": "2026-12-14T00:35:04.604Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:04.946Z",
+   "to": "2026-12-14T00:35:04.946Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:04.946Z",
+   "to": "2026-12-14T00:35:04.946Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:14.417Z",
+   "to": "2026-12-14T00:35:14.417Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:14.417Z",
+   "to": "2026-12-14T00:35:14.417Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:47.086Z",
+   "to": "2026-12-14T00:35:47.086Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:47.086Z",
+   "to": "2026-12-14T00:35:47.086Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:49.832Z",
+   "to": "2026-12-14T00:35:49.832Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:49.832Z",
+   "to": "2026-12-14T00:35:49.832Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:50.205Z",
+   "to": "2026-12-14T00:35:50.205Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:50.205Z",
+   "to": "2026-12-14T00:35:50.205Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:57.774Z",
+   "to": "2026-12-14T00:35:57.774Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:57.774Z",
+   "to": "2026-12-14T00:35:57.774Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:58.155Z",
+   "to": "2026-12-14T00:35:58.155Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:35:58.155Z",
+   "to": "2026-12-14T00:35:58.155Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:02.665Z",
+   "to": "2026-12-14T00:40:02.665Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:02.665Z",
+   "to": "2026-12-14T00:40:02.665Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:03.046Z",
+   "to": "2026-12-14T00:40:03.046Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:03.046Z",
+   "to": "2026-12-14T00:40:03.046Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:10.717Z",
+   "to": "2026-12-14T00:40:10.717Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:10.717Z",
+   "to": "2026-12-14T00:40:10.717Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:11.073Z",
+   "to": "2026-12-14T00:40:11.073Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:40:11.073Z",
+   "to": "2026-12-14T00:40:11.073Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:18.698Z",
+   "to": "2026-12-14T00:41:18.698Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:18.698Z",
+   "to": "2026-12-14T00:41:18.698Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:19.358Z",
+   "to": "2026-12-14T00:41:19.358Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:19.358Z",
+   "to": "2026-12-14T00:41:19.358Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:29.446Z",
+   "to": "2026-12-14T00:41:29.446Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:29.446Z",
+   "to": "2026-12-14T00:41:29.446Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:29.906Z",
+   "to": "2026-12-14T00:41:29.906Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:41:29.906Z",
+   "to": "2026-12-14T00:41:29.906Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:00.978Z",
+   "to": "2026-12-14T00:45:00.978Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:00.978Z",
+   "to": "2026-12-14T00:45:00.978Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:01.339Z",
+   "to": "2026-12-14T00:45:01.339Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:01.339Z",
+   "to": "2026-12-14T00:45:01.339Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:10.625Z",
+   "to": "2026-12-14T00:45:10.625Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:10.625Z",
+   "to": "2026-12-14T00:45:10.625Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:10.973Z",
+   "to": "2026-12-14T00:45:10.973Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:10.973Z",
+   "to": "2026-12-14T00:45:10.973Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:40.460Z",
+   "to": "2026-12-14T00:45:40.460Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:40.460Z",
+   "to": "2026-12-14T00:45:40.460Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:40.835Z",
+   "to": "2026-12-14T00:45:40.835Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:40.835Z",
+   "to": "2026-12-14T00:45:40.835Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:48.766Z",
+   "to": "2026-12-14T00:45:48.766Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:48.766Z",
+   "to": "2026-12-14T00:45:48.766Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:49.143Z",
+   "to": "2026-12-14T00:45:49.143Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:45:49.143Z",
+   "to": "2026-12-14T00:45:49.143Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Bakerloo Line: Service will resume later this morning. "
+  },
+  {
+   "line": "central",
+   "lineName": "Central",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Central Line: Service will resume later this morning. "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Circle Line: Service will resume later this morning. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "District Line: Service will resume later this morning. "
+  },
+  {
+   "line": "dlr",
+   "lineName": "DLR",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Docklands Light Railway: Service will resume later this morning. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Service will resume later this morning. "
+  },
+  {
+   "line": "hammersmith-city",
+   "lineName": "Hammersmith & City",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Hammersmith and City Line: Service will resume later this morning. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Jubilee Line: Service will resume later this morning. "
+  },
+  {
+   "line": "liberty",
+   "lineName": "Liberty",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Liberty Line: Service will resume later this morning. "
+  },
+  {
+   "line": "lioness",
+   "lineName": "Lioness",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Lioness Line: Service will resume later this morning. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Metropolitan Line: Service will resume later this morning. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Mildmay Line: Service will resume later this morning. "
+  },
+  {
+   "line": "northern",
+   "lineName": "Northern",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Northern Line: Service will resume later this morning. "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Piccadilly Line: Service will resume later this morning. "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Suffragette Line: Service will resume later this morning. "
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Victoria Line: Service will resume later this morning. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Sunday 13 December, from 2200, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-14T00:50:01.123Z",
+   "to": "2026-12-14T00:50:01.123Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Windrush Line: Service will resume later this morning. "
   }
  ]
 }
