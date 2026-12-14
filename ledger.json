@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T21:50:13.320Z",
- "sinceISO": "2026-11-14T21:50:01.151Z",
+ "generatedAt": "2026-12-14T22:00:28.657Z",
+ "sinceISO": "2026-11-14T22:00:15.139Z",
  "coverage": [
   {
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 16977
+   "polls": 16957
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-14T21:50:00.880Z",
-   "polls": 17364
+   "to": "2026-12-14T22:00:14.844Z",
+   "polls": 17382
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-15T01:20:32.839Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,16 +66,25 @@
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-15T00:05:56.890Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Circle Line: Severe delays due to an earlier trespasser on the track at Paddington. Tickets are being accepted on London Buses. "
   },
   {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-11-14T22:00:52.030Z",
+   "to": "2026-11-14T22:26:36.876Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Minor delays on the rest of the line due to train cancellations.  "
+  },
+  {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-14T22:21:10.928Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -84,7 +93,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-14T22:56:29.750Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -93,7 +102,7 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-15T01:30:22.663Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,7 +111,7 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-15T01:20:32.839Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -111,380 +120,11 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-14T21:50:02.790Z",
+   "from": "2026-11-14T22:00:52.030Z",
    "to": "2026-11-15T01:30:38.390Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Victoria Line: Severe delays due to an earlier animal on the track. Tickets are being accepted on London Buses, London Overground, Great Northern, Thameslink, Greater Anglia, South Western Railway, and Southeastern service. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:02.790Z",
-   "to": "2026-11-14T21:50:02.790Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:02.790Z",
-   "to": "2026-11-14T21:50:02.790Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-14T21:50:21.899Z",
-   "to": "2026-11-14T22:26:36.876Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Minor delays on the rest of the line due to train cancellations.  "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:21.899Z",
-   "to": "2026-11-14T21:50:21.899Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:21.899Z",
-   "to": "2026-11-14T21:50:21.899Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:40.556Z",
-   "to": "2026-11-14T21:50:40.556Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:40.556Z",
-   "to": "2026-11-14T21:50:40.556Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:41.578Z",
-   "to": "2026-11-14T21:50:41.578Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:41.578Z",
-   "to": "2026-11-14T21:50:41.578Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:42.567Z",
-   "to": "2026-11-14T21:50:42.567Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:42.567Z",
-   "to": "2026-11-14T21:50:42.567Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:44.740Z",
-   "to": "2026-11-14T21:50:44.740Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:50:44.740Z",
-   "to": "2026-11-14T21:50:44.740Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:51:14.772Z",
-   "to": "2026-11-14T21:51:14.772Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:51:14.772Z",
-   "to": "2026-11-14T21:51:14.772Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:04.265Z",
-   "to": "2026-11-14T21:55:04.265Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:04.265Z",
-   "to": "2026-11-14T21:55:04.265Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:29.214Z",
-   "to": "2026-11-14T21:55:29.214Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:29.214Z",
-   "to": "2026-11-14T21:55:29.214Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:33.093Z",
-   "to": "2026-11-14T21:55:33.093Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:33.093Z",
-   "to": "2026-11-14T21:55:33.093Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:33.449Z",
-   "to": "2026-11-14T21:55:33.449Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:33.449Z",
-   "to": "2026-11-14T21:55:33.449Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:34.203Z",
-   "to": "2026-11-14T21:55:34.203Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:34.203Z",
-   "to": "2026-11-14T21:55:34.203Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:34.582Z",
-   "to": "2026-11-14T21:55:34.582Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:34.582Z",
-   "to": "2026-11-14T21:55:34.582Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:36.830Z",
-   "to": "2026-11-14T21:55:36.830Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T21:55:36.830Z",
-   "to": "2026-11-14T21:55:36.830Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:02.999Z",
-   "to": "2026-11-14T22:00:02.999Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:02.999Z",
-   "to": "2026-11-14T22:00:02.999Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:08.099Z",
-   "to": "2026-11-14T22:00:08.099Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:08.099Z",
-   "to": "2026-11-14T22:00:08.099Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:08.652Z",
-   "to": "2026-11-14T22:00:08.652Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:08.652Z",
-   "to": "2026-11-14T22:00:08.652Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:09.294Z",
-   "to": "2026-11-14T22:00:09.294Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:09.294Z",
-   "to": "2026-11-14T22:00:09.294Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:09.772Z",
-   "to": "2026-11-14T22:00:09.772Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:09.772Z",
-   "to": "2026-11-14T22:00:09.772Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:12.762Z",
-   "to": "2026-11-14T22:00:12.762Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T22:00:12.762Z",
-   "to": "2026-11-14T22:00:12.762Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
   },
   {
    "line": "waterloo-city",
@@ -1087753,7 +1087393,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-14T14:31:00.132Z",
-   "to": "2026-12-14T21:50:00.880Z",
+   "to": "2026-12-14T22:00:14.844Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London buses, Lioness line, London Northwestern and Thameslink service via any reasonable route. "
@@ -1089904,7 +1089544,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-14T21:00:32.934Z",
-   "to": "2026-12-14T21:50:00.880Z",
+   "to": "2026-12-14T22:00:14.844Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
@@ -1089935,6 +1089575,339 @@
    "severity": 6,
    "description": "Severe Delays",
    "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:50:37.745Z",
+   "to": "2026-12-14T21:50:37.745Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:50:37.745Z",
+   "to": "2026-12-14T21:50:37.745Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:50:38.131Z",
+   "to": "2026-12-14T21:50:38.131Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:50:38.131Z",
+   "to": "2026-12-14T21:50:38.131Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:50:59.943Z",
+   "to": "2026-12-14T21:50:59.943Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:50:59.943Z",
+   "to": "2026-12-14T21:50:59.943Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:51:10.242Z",
+   "to": "2026-12-14T21:51:10.242Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:51:10.242Z",
+   "to": "2026-12-14T21:51:10.242Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:51:10.783Z",
+   "to": "2026-12-14T21:51:10.783Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:51:10.783Z",
+   "to": "2026-12-14T21:51:10.783Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:51:13.010Z",
+   "to": "2026-12-14T21:51:13.010Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:51:13.010Z",
+   "to": "2026-12-14T21:51:13.010Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:52:34.210Z",
+   "to": "2026-12-14T21:52:34.210Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:52:34.210Z",
+   "to": "2026-12-14T21:52:34.210Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:10.627Z",
+   "to": "2026-12-14T21:55:10.627Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:10.627Z",
+   "to": "2026-12-14T21:55:10.627Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:11.021Z",
+   "to": "2026-12-14T21:55:11.021Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:11.021Z",
+   "to": "2026-12-14T21:55:11.021Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:13.151Z",
+   "to": "2026-12-14T21:55:13.151Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:13.151Z",
+   "to": "2026-12-14T21:55:13.151Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:13.571Z",
+   "to": "2026-12-14T21:55:13.571Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:13.571Z",
+   "to": "2026-12-14T21:55:13.571Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:33.368Z",
+   "to": "2026-12-14T21:55:33.368Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:33.368Z",
+   "to": "2026-12-14T21:55:33.368Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:33.745Z",
+   "to": "2026-12-14T21:55:33.745Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:33.745Z",
+   "to": "2026-12-14T21:55:33.745Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:39.567Z",
+   "to": "2026-12-14T21:55:39.567Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:55:39.567Z",
+   "to": "2026-12-14T21:55:39.567Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:56:33.467Z",
+   "to": "2026-12-14T21:56:33.467Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T21:56:33.467Z",
+   "to": "2026-12-14T21:56:33.467Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T22:00:08.022Z",
+   "to": "2026-12-14T22:00:08.022Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T22:00:08.022Z",
+   "to": "2026-12-14T22:00:08.022Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T22:00:08.573Z",
+   "to": "2026-12-14T22:00:08.573Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T22:00:08.573Z",
+   "to": "2026-12-14T22:00:08.573Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T22:00:14.844Z",
+   "to": "2026-12-14T22:00:14.844Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-14T22:00:14.844Z",
+   "to": "2026-12-14T22:00:14.844Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only and MINOR DELAYS between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-14T22:00:14.844Z",
+   "to": "2026-12-14T22:00:14.844Z",
+   "severity": 7,
+   "description": "Reduced Service",
+   "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only."
   }
  ]
 }
