@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T01:30:17.574Z",
- "sinceISO": "2026-11-14T01:30:04.772Z",
+ "generatedAt": "2026-12-14T02:30:52.274Z",
+ "sinceISO": "2026-11-14T02:30:39.344Z",
  "coverage": [
   {
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 18684
+   "polls": 18594
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,24 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-14T01:30:04.498Z",
-   "polls": 15414
+   "to": "2026-12-14T02:30:39.049Z",
+   "polls": 15514
   }
  ],
  "spans": [
   {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-11-14T02:35:04.174Z",
+   "to": "2026-11-14T04:15:04.615Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Bakerloo Line: Service will resume later this morning. "
+  },
+  {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
@@ -66,7 +75,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
@@ -75,7 +84,7 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
@@ -84,7 +93,7 @@
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:16:49.587Z",
    "severity": 20,
    "description": "Service Closed",
@@ -93,7 +102,7 @@
   {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
@@ -102,7 +111,7 @@
   {
    "line": "liberty",
    "lineName": "Liberty",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:16:49.587Z",
    "severity": 20,
    "description": "Service Closed",
@@ -111,7 +120,7 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:16:49.587Z",
    "severity": 20,
    "description": "Service Closed",
@@ -120,7 +129,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
@@ -129,7 +138,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-14T01:30:07.056Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:20:44.920Z",
    "severity": 20,
    "description": "Service Closed",
@@ -138,26 +147,8 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-14T01:30:07.056Z",
-   "to": "2026-11-14T01:30:59.270Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-14T01:30:07.056Z",
-   "to": "2026-11-14T04:15:04.615Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:35:04.455Z",
-   "to": "2026-11-14T01:35:04.455Z",
+   "from": "2026-11-14T02:35:04.174Z",
+   "to": "2026-11-14T02:35:04.174Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
@@ -165,278 +156,8 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-14T01:35:04.455Z",
-   "to": "2026-11-14T01:35:04.455Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:16.245Z",
-   "to": "2026-11-14T01:36:16.245Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:16.245Z",
-   "to": "2026-11-14T01:36:16.245Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:20.961Z",
-   "to": "2026-11-14T01:36:20.961Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:20.961Z",
-   "to": "2026-11-14T01:36:20.961Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:21.439Z",
-   "to": "2026-11-14T01:36:21.439Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:21.439Z",
-   "to": "2026-11-14T01:36:21.439Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:22.241Z",
-   "to": "2026-11-14T01:36:22.241Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:22.241Z",
-   "to": "2026-11-14T01:36:22.241Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:22.665Z",
-   "to": "2026-11-14T01:36:22.665Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:22.665Z",
-   "to": "2026-11-14T01:36:22.665Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:25.044Z",
-   "to": "2026-11-14T01:36:25.044Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:36:25.044Z",
-   "to": "2026-11-14T01:36:25.044Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:02.541Z",
-   "to": "2026-11-14T01:40:02.541Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:02.541Z",
-   "to": "2026-11-14T01:40:02.541Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "weaver",
-   "lineName": "Weaver",
-   "from": "2026-11-14T01:40:02.541Z",
-   "to": "2026-11-14T04:20:44.920Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Weaver Line: Service will resume later this morning. "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-14T01:40:20.863Z",
-   "to": "2026-11-14T04:15:04.615Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:20.863Z",
-   "to": "2026-11-14T01:40:20.863Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:20.863Z",
-   "to": "2026-11-14T01:40:20.863Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:35.230Z",
-   "to": "2026-11-14T01:40:35.230Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:35.230Z",
-   "to": "2026-11-14T01:40:35.230Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:35.603Z",
-   "to": "2026-11-14T01:40:35.603Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:35.603Z",
-   "to": "2026-11-14T01:40:35.603Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:35.955Z",
-   "to": "2026-11-14T01:40:35.955Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:35.955Z",
-   "to": "2026-11-14T01:40:35.955Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:52.060Z",
-   "to": "2026-11-14T01:40:52.060Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:40:52.060Z",
-   "to": "2026-11-14T01:40:52.060Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:41:37.483Z",
-   "to": "2026-11-14T01:41:37.483Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:41:37.483Z",
-   "to": "2026-11-14T01:41:37.483Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:04.547Z",
-   "to": "2026-11-14T01:45:04.547Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:04.547Z",
-   "to": "2026-11-14T01:45:04.547Z",
+   "from": "2026-11-14T02:35:04.174Z",
+   "to": "2026-11-14T02:35:04.174Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
@@ -444,1271 +165,29 @@
   {
    "line": "suffragette",
    "lineName": "Suffragette",
-   "from": "2026-11-14T01:45:04.547Z",
+   "from": "2026-11-14T02:35:04.174Z",
    "to": "2026-11-14T04:15:04.615Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Suffragette Line: Service will resume later this morning. There will be no service between Barking and Barking Riverside due to a points failure at Barking. "
   },
   {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:51.180Z",
-   "to": "2026-11-14T01:45:51.180Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:51.180Z",
-   "to": "2026-11-14T01:45:51.180Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:55.953Z",
-   "to": "2026-11-14T01:45:55.953Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:55.953Z",
-   "to": "2026-11-14T01:45:55.953Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:56.315Z",
-   "to": "2026-11-14T01:45:56.315Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:56.315Z",
-   "to": "2026-11-14T01:45:56.315Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:56.684Z",
-   "to": "2026-11-14T01:45:56.684Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:56.684Z",
-   "to": "2026-11-14T01:45:56.684Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:57.542Z",
-   "to": "2026-11-14T01:45:57.542Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:57.542Z",
-   "to": "2026-11-14T01:45:57.542Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:59.683Z",
-   "to": "2026-11-14T01:45:59.683Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:45:59.683Z",
-   "to": "2026-11-14T01:45:59.683Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:02.213Z",
-   "to": "2026-11-14T01:50:02.213Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:02.213Z",
-   "to": "2026-11-14T01:50:02.213Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:06.335Z",
-   "to": "2026-11-14T01:50:06.335Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:06.335Z",
-   "to": "2026-11-14T01:50:06.335Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:07.007Z",
-   "to": "2026-11-14T01:50:07.007Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:07.007Z",
-   "to": "2026-11-14T01:50:07.007Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:07.429Z",
-   "to": "2026-11-14T01:50:07.429Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:07.429Z",
-   "to": "2026-11-14T01:50:07.429Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:07.790Z",
-   "to": "2026-11-14T01:50:07.790Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:07.790Z",
-   "to": "2026-11-14T01:50:07.790Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:09.819Z",
-   "to": "2026-11-14T01:50:09.819Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:50:09.819Z",
-   "to": "2026-11-14T01:50:09.819Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:51:12.880Z",
-   "to": "2026-11-14T01:51:12.880Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:51:12.880Z",
-   "to": "2026-11-14T01:51:12.880Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:04.391Z",
-   "to": "2026-11-14T01:55:04.391Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:04.391Z",
-   "to": "2026-11-14T01:55:04.391Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:26.206Z",
-   "to": "2026-11-14T01:55:26.206Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:26.206Z",
-   "to": "2026-11-14T01:55:26.206Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:30.000Z",
-   "to": "2026-11-14T01:55:30.000Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:30.000Z",
-   "to": "2026-11-14T01:55:30.000Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:30.364Z",
-   "to": "2026-11-14T01:55:30.364Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:30.364Z",
-   "to": "2026-11-14T01:55:30.364Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:30.714Z",
-   "to": "2026-11-14T01:55:30.714Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:30.714Z",
-   "to": "2026-11-14T01:55:30.714Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:31.479Z",
-   "to": "2026-11-14T01:55:31.479Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:31.479Z",
-   "to": "2026-11-14T01:55:31.479Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:33.574Z",
-   "to": "2026-11-14T01:55:33.574Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T01:55:33.574Z",
-   "to": "2026-11-14T01:55:33.574Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:02.809Z",
-   "to": "2026-11-14T02:00:02.809Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:02.809Z",
-   "to": "2026-11-14T02:00:02.809Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:06.556Z",
-   "to": "2026-11-14T02:00:06.556Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:06.556Z",
-   "to": "2026-11-14T02:00:06.556Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:07.293Z",
-   "to": "2026-11-14T02:00:07.293Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:07.293Z",
-   "to": "2026-11-14T02:00:07.293Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:07.695Z",
-   "to": "2026-11-14T02:00:07.695Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:07.695Z",
-   "to": "2026-11-14T02:00:07.695Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:08.096Z",
-   "to": "2026-11-14T02:00:08.096Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:08.096Z",
-   "to": "2026-11-14T02:00:08.096Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:10.377Z",
-   "to": "2026-11-14T02:00:10.377Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:10.377Z",
-   "to": "2026-11-14T02:00:10.377Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:47.613Z",
-   "to": "2026-11-14T02:00:47.613Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:00:47.613Z",
-   "to": "2026-11-14T02:00:47.613Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:05:04.325Z",
-   "to": "2026-11-14T02:05:04.325Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:05:04.325Z",
-   "to": "2026-11-14T02:05:04.325Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:05.859Z",
-   "to": "2026-11-14T02:06:05.859Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:05.859Z",
-   "to": "2026-11-14T02:06:05.859Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:09.826Z",
-   "to": "2026-11-14T02:06:09.826Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:09.826Z",
-   "to": "2026-11-14T02:06:09.826Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:10.721Z",
-   "to": "2026-11-14T02:06:10.721Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:10.721Z",
-   "to": "2026-11-14T02:06:10.721Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:11.152Z",
-   "to": "2026-11-14T02:06:11.152Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:11.152Z",
-   "to": "2026-11-14T02:06:11.152Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:11.597Z",
-   "to": "2026-11-14T02:06:11.597Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:11.597Z",
-   "to": "2026-11-14T02:06:11.597Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:13.722Z",
-   "to": "2026-11-14T02:06:13.722Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:06:13.722Z",
-   "to": "2026-11-14T02:06:13.722Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:02.515Z",
-   "to": "2026-11-14T02:10:02.515Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:02.515Z",
-   "to": "2026-11-14T02:10:02.515Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:07.944Z",
-   "to": "2026-11-14T02:10:07.944Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:07.944Z",
-   "to": "2026-11-14T02:10:07.944Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:08.317Z",
-   "to": "2026-11-14T02:10:08.317Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:08.317Z",
-   "to": "2026-11-14T02:10:08.317Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:08.686Z",
-   "to": "2026-11-14T02:10:08.686Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:08.686Z",
-   "to": "2026-11-14T02:10:08.686Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:09.080Z",
-   "to": "2026-11-14T02:10:09.080Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:09.080Z",
-   "to": "2026-11-14T02:10:09.080Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:11.159Z",
-   "to": "2026-11-14T02:10:11.159Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:11.159Z",
-   "to": "2026-11-14T02:10:11.159Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:24.261Z",
-   "to": "2026-11-14T02:10:24.261Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:10:24.261Z",
-   "to": "2026-11-14T02:10:24.261Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:04.360Z",
-   "to": "2026-11-14T02:15:04.360Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:04.360Z",
-   "to": "2026-11-14T02:15:04.360Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:42.009Z",
-   "to": "2026-11-14T02:15:42.009Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:42.009Z",
-   "to": "2026-11-14T02:15:42.009Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:46.344Z",
-   "to": "2026-11-14T02:15:46.344Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:46.344Z",
-   "to": "2026-11-14T02:15:46.344Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:46.763Z",
-   "to": "2026-11-14T02:15:46.763Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:46.763Z",
-   "to": "2026-11-14T02:15:46.763Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:47.120Z",
-   "to": "2026-11-14T02:15:47.120Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:47.120Z",
-   "to": "2026-11-14T02:15:47.120Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:47.572Z",
-   "to": "2026-11-14T02:15:47.572Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:47.572Z",
-   "to": "2026-11-14T02:15:47.572Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:49.686Z",
-   "to": "2026-11-14T02:15:49.686Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:15:49.686Z",
-   "to": "2026-11-14T02:15:49.686Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:02.335Z",
-   "to": "2026-11-14T02:20:02.335Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:02.335Z",
-   "to": "2026-11-14T02:20:02.335Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:06.306Z",
-   "to": "2026-11-14T02:20:06.306Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:06.306Z",
-   "to": "2026-11-14T02:20:06.306Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:06.838Z",
-   "to": "2026-11-14T02:20:06.838Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:06.838Z",
-   "to": "2026-11-14T02:20:06.838Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:07.211Z",
-   "to": "2026-11-14T02:20:07.211Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:07.211Z",
-   "to": "2026-11-14T02:20:07.211Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:07.575Z",
-   "to": "2026-11-14T02:20:07.575Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:07.575Z",
-   "to": "2026-11-14T02:20:07.575Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:09.564Z",
-   "to": "2026-11-14T02:20:09.564Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:20:09.564Z",
-   "to": "2026-11-14T02:20:09.564Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:21:02.731Z",
-   "to": "2026-11-14T02:21:02.731Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:21:02.731Z",
-   "to": "2026-11-14T02:21:02.731Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:25:03.996Z",
-   "to": "2026-11-14T02:25:03.996Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:25:03.996Z",
-   "to": "2026-11-14T02:25:03.996Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:21.094Z",
-   "to": "2026-11-14T02:26:21.094Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:21.094Z",
-   "to": "2026-11-14T02:26:21.094Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:25.445Z",
-   "to": "2026-11-14T02:26:25.445Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:25.445Z",
-   "to": "2026-11-14T02:26:25.445Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:26.954Z",
-   "to": "2026-11-14T02:26:26.954Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:26.954Z",
-   "to": "2026-11-14T02:26:26.954Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:27.300Z",
-   "to": "2026-11-14T02:26:27.300Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:27.300Z",
-   "to": "2026-11-14T02:26:27.300Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:27.656Z",
-   "to": "2026-11-14T02:26:27.656Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:27.656Z",
-   "to": "2026-11-14T02:26:27.656Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:29.752Z",
-   "to": "2026-11-14T02:26:29.752Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:26:29.752Z",
-   "to": "2026-11-14T02:26:29.752Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:02.377Z",
-   "to": "2026-11-14T02:30:02.377Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:02.377Z",
-   "to": "2026-11-14T02:30:02.377Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:06.875Z",
-   "to": "2026-11-14T02:30:06.875Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:06.875Z",
-   "to": "2026-11-14T02:30:06.875Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:07.930Z",
-   "to": "2026-11-14T02:30:07.930Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:07.930Z",
-   "to": "2026-11-14T02:30:07.930Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:08.286Z",
-   "to": "2026-11-14T02:30:08.286Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:08.286Z",
-   "to": "2026-11-14T02:30:08.286Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:08.640Z",
-   "to": "2026-11-14T02:30:08.640Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:08.640Z",
-   "to": "2026-11-14T02:30:08.640Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:10.696Z",
-   "to": "2026-11-14T02:30:10.696Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:10.696Z",
-   "to": "2026-11-14T02:30:10.696Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:38.594Z",
-   "to": "2026-11-14T02:30:38.594Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-14T02:30:38.594Z",
-   "to": "2026-11-14T02:30:38.594Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
    "from": "2026-11-14T02:35:04.174Z",
-   "to": "2026-11-14T02:35:04.174Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: From 0130 Saturday 14 until 0130 Sunday 15 November, no service between Euston (Bank Branch) / Charing Cross and Morden / Battersea Power Station. There will be no Friday Night Tube service between Charing Cross and Morden. Replacement bus services operate during day hours only, for Night journeys please use Night Bus services"
+   "to": "2026-11-14T04:15:04.615Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday. "
   },
   {
-   "line": "northern",
-   "lineName": "Northern",
+   "line": "weaver",
+   "lineName": "Weaver",
    "from": "2026-11-14T02:35:04.174Z",
-   "to": "2026-11-14T02:35:04.174Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Morden and Charing cross due to planned engineering works. GOOD SERVICE on the rest of the line. "
+   "to": "2026-11-14T04:20:44.920Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
   },
   {
    "line": "northern",
@@ -1150078,7 +1148557,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Bakerloo Line: Service will resume later this morning. "
@@ -1150096,7 +1148575,7 @@
    "line": "circle",
    "lineName": "Circle",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Circle Line: Service will resume later this morning. "
@@ -1150105,7 +1148584,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "District Line: Service will resume later this morning. "
@@ -1150114,7 +1148593,7 @@
    "line": "dlr",
    "lineName": "DLR",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Docklands Light Railway: Service will resume later this morning. "
@@ -1150132,7 +1148611,7 @@
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Hammersmith and City Line: Service will resume later this morning. "
@@ -1150141,7 +1148620,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Jubilee Line: Service will resume later this morning. "
@@ -1150150,7 +1148629,7 @@
    "line": "liberty",
    "lineName": "Liberty",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Liberty Line: Service will resume later this morning. "
@@ -1150159,7 +1148638,7 @@
    "line": "lioness",
    "lineName": "Lioness",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Lioness Line: Service will resume later this morning. "
@@ -1150168,7 +1148647,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Metropolitan Line: Service will resume later this morning. "
@@ -1150186,7 +1148665,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Northern Line: Service will resume later this morning. "
@@ -1150195,7 +1148674,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Piccadilly Line: Service will resume later this morning. "
@@ -1150204,7 +1148683,7 @@
    "line": "suffragette",
    "lineName": "Suffragette",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Suffragette Line: Service will resume later this morning. "
@@ -1150213,7 +1148692,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Victoria Line: Service will resume later this morning. "
@@ -1150222,7 +1148701,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00. "
@@ -1150231,7 +1148710,7 @@
    "line": "weaver",
    "lineName": "Weaver",
    "from": "2026-12-14T00:50:01.123Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Weaver Line: Service will resume later this morning. "
@@ -1155298,7 +1153777,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-14T01:26:32.888Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Central Line: Service will resume later this morning. "
@@ -1155316,7 +1153795,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-14T01:26:32.888Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Service will resume later this morning. "
@@ -1155334,7 +1153813,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-14T01:26:32.888Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Mildmay Line: Service will resume later this morning. "
@@ -1155361,7 +1153840,7 @@
    "line": "windrush",
    "lineName": "Windrush",
    "from": "2026-12-14T01:26:32.888Z",
-   "to": "2026-12-14T01:30:04.498Z",
+   "to": "2026-12-14T02:30:39.049Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Windrush Line: Service will resume later this morning. "
