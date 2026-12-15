@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-15T19:35:11.133Z",
- "sinceISO": "2026-11-15T19:35:01.941Z",
+ "generatedAt": "2026-12-15T20:10:13.852Z",
+ "sinceISO": "2026-11-15T20:10:01.417Z",
  "coverage": [
   {
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 15150
+   "polls": 15101
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-15T19:35:01.639Z",
-   "polls": 19451
+   "to": "2026-12-15T20:10:01.141Z",
+   "polls": 19507
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-15T22:05:51.599Z",
    "severity": 3,
    "description": "Part Suspended",
@@ -66,7 +66,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-16T00:45:53.398Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,7 +75,7 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-16T00:50:02.855Z",
    "severity": 5,
    "description": "Part Closure",
@@ -84,7 +84,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-16T00:47:04.740Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -93,7 +93,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-16T00:50:02.855Z",
    "severity": 5,
    "description": "Part Closure",
@@ -102,7 +102,7 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-16T00:50:02.855Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,16 +111,25 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-15T19:35:04.351Z",
-   "to": "2026-11-15T19:50:48.684Z",
+   "from": "2026-11-15T20:10:02.647Z",
+   "to": "2026-11-15T20:10:02.647Z",
    "severity": 6,
    "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
+   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-11-15T20:10:02.647Z",
+   "to": "2026-11-15T20:10:02.647Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
   },
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-16T00:47:04.740Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -129,380 +138,11 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-15T19:35:04.351Z",
+   "from": "2026-11-15T20:10:02.647Z",
    "to": "2026-11-15T20:45:04.580Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "WINDRUSH LINE: Sunday 15 November, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: New Cross Gate - Brockley - Honor Oak Park - Forest Hill - Sydenham - Crystal Palace. Tickets will be accepted on Southern Railway services between Crystal Palace and East Croydon via Norwood Junction. Alternatively, customers may use local buses or trams via any reasonable route."
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:55:04.439Z",
-   "to": "2026-11-15T19:55:04.439Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:55:04.439Z",
-   "to": "2026-11-15T19:56:07.938Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:07.938Z",
-   "to": "2026-11-15T19:56:07.938Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:12.474Z",
-   "to": "2026-11-15T19:56:12.474Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:12.474Z",
-   "to": "2026-11-15T19:56:12.474Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:13.270Z",
-   "to": "2026-11-15T19:56:13.270Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:13.270Z",
-   "to": "2026-11-15T19:56:13.636Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:13.636Z",
-   "to": "2026-11-15T19:56:14.006Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:14.006Z",
-   "to": "2026-11-15T19:56:14.006Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:16.135Z",
-   "to": "2026-11-15T19:56:16.135Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T19:56:16.135Z",
-   "to": "2026-11-15T19:56:16.135Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:02.930Z",
-   "to": "2026-11-15T20:00:02.930Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:02.930Z",
-   "to": "2026-11-15T20:00:02.930Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:06.969Z",
-   "to": "2026-11-15T20:00:06.969Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:06.969Z",
-   "to": "2026-11-15T20:00:06.969Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:07.436Z",
-   "to": "2026-11-15T20:00:07.436Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:07.436Z",
-   "to": "2026-11-15T20:00:07.436Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:07.796Z",
-   "to": "2026-11-15T20:00:07.796Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:07.796Z",
-   "to": "2026-11-15T20:00:07.796Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:08.143Z",
-   "to": "2026-11-15T20:00:08.143Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:08.143Z",
-   "to": "2026-11-15T20:00:08.143Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:10.172Z",
-   "to": "2026-11-15T20:00:10.172Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:10.172Z",
-   "to": "2026-11-15T20:00:10.172Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:27.842Z",
-   "to": "2026-11-15T20:00:27.842Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:00:27.842Z",
-   "to": "2026-11-15T20:00:27.842Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:04.246Z",
-   "to": "2026-11-15T20:05:04.246Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:04.246Z",
-   "to": "2026-11-15T20:05:04.246Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:46.507Z",
-   "to": "2026-11-15T20:05:46.507Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:46.507Z",
-   "to": "2026-11-15T20:05:46.507Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:50.307Z",
-   "to": "2026-11-15T20:05:50.307Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:50.307Z",
-   "to": "2026-11-15T20:05:50.307Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:50.679Z",
-   "to": "2026-11-15T20:05:50.679Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:50.679Z",
-   "to": "2026-11-15T20:05:50.679Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:51.047Z",
-   "to": "2026-11-15T20:05:51.047Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:51.047Z",
-   "to": "2026-11-15T20:05:51.047Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:51.539Z",
-   "to": "2026-11-15T20:05:51.539Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:51.539Z",
-   "to": "2026-11-15T20:05:51.539Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:53.665Z",
-   "to": "2026-11-15T20:05:53.665Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:05:53.665Z",
-   "to": "2026-11-15T20:05:53.665Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:10:02.647Z",
-   "to": "2026-11-15T20:10:02.647Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-15T20:10:02.647Z",
-   "to": "2026-11-15T20:10:02.647Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Victoria Line: No service between Victoria and Brixton while we fix a points failure at Brixton. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Seven Sisters. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Southeastern and South Western Railway services. "
   },
   {
    "line": "victoria",
@@ -1068979,7 +1068619,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-15T16:30:05.092Z",
-   "to": "2026-12-15T19:35:01.639Z",
+   "to": "2026-12-15T20:10:01.141Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets being accepted on London Buses, Lioness line and Thameslink.  "
@@ -1068988,7 +1068628,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-15T17:00:01.506Z",
-   "to": "2026-12-15T19:35:01.639Z",
+   "to": "2026-12-15T20:10:01.141Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations.  "
@@ -1070428,7 +1070068,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-15T18:32:26.530Z",
-   "to": "2026-12-15T19:35:01.639Z",
+   "to": "2026-12-15T20:10:01.141Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Mildmay Line: Severe delays due to an earlier faulty freight train at Stratford. "
@@ -1070455,7 +1070095,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-15T19:35:01.639Z",
-   "to": "2026-12-15T19:35:01.639Z",
+   "to": "2026-12-15T20:06:14.282Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Minor delays between Turnham Green and Richmond due to earlier points failure at Turnham Green. GOOD SERVICE on the rest of the line.  "
