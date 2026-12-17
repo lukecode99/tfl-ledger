@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T09:02:34.497Z",
- "sinceISO": "2026-11-17T09:02:19.341Z",
+ "generatedAt": "2026-12-17T09:10:17.986Z",
+ "sinceISO": "2026-11-17T09:10:05.404Z",
  "coverage": [
   {
-   "from": "2026-11-17T09:05:00.805Z",
+   "from": "2026-11-17T09:10:22.946Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 12003
+   "polls": 11995
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,24 +49,24 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-17T09:02:18.686Z",
-   "polls": 23041
+   "to": "2026-12-17T09:10:05.081Z",
+   "polls": 23050
   }
  ],
  "spans": [
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-17T09:05:00.805Z",
-   "to": "2026-11-17T09:06:12.143Z",
+   "from": "2026-11-17T09:10:22.946Z",
+   "to": "2026-11-17T10:50:08.142Z",
    "severity": 9,
    "description": "Minor Delays",
-   "reason": "Circle Line: Minor delays Anticlockwise only due to an earlier faulty train at Gloucester Road. GOOD SERVICE clockwise.  "
+   "reason": "Circle Line: Minor delays due to an earlier faulty train at Gloucester Road. "
   },
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-17T09:05:00.805Z",
+   "from": "2026-11-17T09:10:22.946Z",
    "to": "2026-11-17T11:20:26.957Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -75,7 +75,7 @@
   {
    "line": "elizabeth",
    "lineName": "Elizabeth line",
-   "from": "2026-11-17T09:05:00.805Z",
+   "from": "2026-11-17T09:10:22.946Z",
    "to": "2026-11-17T09:26:46.814Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -84,7 +84,7 @@
   {
    "line": "jubilee",
    "lineName": "Jubilee",
-   "from": "2026-11-17T09:05:00.805Z",
+   "from": "2026-11-17T09:10:22.946Z",
    "to": "2026-11-17T09:15:55.005Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -93,20 +93,11 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-17T09:05:00.805Z",
+   "from": "2026-11-17T09:10:22.946Z",
    "to": "2026-11-17T13:31:14.841Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross while we fix a points failure at Kennington. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-17T09:10:01.161Z",
-   "to": "2026-11-17T10:50:08.142Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Circle Line: Minor delays due to an earlier faulty train at Gloucester Road. "
   },
   {
    "line": "jubilee",
@@ -1059106,7 +1059097,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-17T07:11:22.982Z",
-   "to": "2026-12-17T09:02:18.686Z",
+   "to": "2026-12-17T09:10:05.081Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Northern Line: Severe delays from Camden Town to Battersea Power Station via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. Tickets will be accepted on London Buses and Southeastern services via any reasonable route. "
@@ -1059124,7 +1059115,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-17T07:30:03.697Z",
-   "to": "2026-12-17T09:02:18.686Z",
+   "to": "2026-12-17T09:10:05.081Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
@@ -1059142,10 +1059133,19 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-17T09:02:18.686Z",
-   "to": "2026-12-17T09:02:18.686Z",
+   "to": "2026-12-17T09:06:28.377Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "District Line: Severe delays between Turnham Green and Richmond due to an earlier faulty train at Turnham Green. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-17T09:10:05.081Z",
+   "to": "2026-12-17T09:10:05.081Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Turnham Green and Richmond due to an earlier signal system failure at Turnham Green. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. "
   }
  ]
 }
