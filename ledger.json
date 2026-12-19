@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T10:00:43.361Z",
- "sinceISO": "2026-11-19T10:00:31.100Z",
+ "generatedAt": "2026-12-19T10:20:15.881Z",
+ "sinceISO": "2026-11-19T10:20:01.748Z",
  "coverage": [
   {
-   "from": "2026-11-19T10:01:14.967Z",
+   "from": "2026-11-19T10:20:23.596Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 7892
+   "polls": 7869
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-19T10:00:30.837Z",
-   "polls": 27741
+   "to": "2026-12-19T10:20:01.424Z",
+   "polls": 27769
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-19T10:01:14.967Z",
+   "from": "2026-11-19T10:20:23.596Z",
    "to": "2026-11-19T17:10:09.889Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -66,70 +66,7 @@
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-19T10:01:14.967Z",
-   "to": "2026-11-19T10:05:01.066Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Circle Line: Minor delays clockwise only, while we help a person ill on a train at Edgware road. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-19T10:01:14.967Z",
-   "to": "2026-11-19T10:01:14.967Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between High Street Kensington and Edgware Road while we help a person ill on a train at Edgware Road. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "hammersmith-city",
-   "lineName": "Hammersmith & City",
-   "from": "2026-11-19T10:01:14.967Z",
-   "to": "2026-11-19T10:05:01.066Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Hammersmith and City Line: Minor delays eastbound only, while we help a person ill on a train at Edgware road. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-11-19T10:01:14.967Z",
-   "to": "2026-11-19T10:46:24.149Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Jubilee Line: Severe delays due to train cancellations. Tickets are being accepted on, London Buses, Mildmay Line, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-19T10:01:14.967Z",
-   "to": "2026-11-19T10:01:14.967Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charring Cross while we fix a points failure at Kennington. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-19T10:01:14.967Z",
-   "to": "2026-11-19T10:56:05.029Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-19T10:05:01.066Z",
-   "to": "2026-11-19T10:16:22.179Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between High Street Kensington and Edgware Road due to an earlier person ill on a train at Edgware Road. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-19T10:06:36.461Z",
+   "from": "2026-11-19T10:20:23.596Z",
    "to": "2026-11-19T10:35:40.001Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -138,11 +75,29 @@
   {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-19T10:06:36.461Z",
+   "from": "2026-11-19T10:20:23.596Z",
    "to": "2026-11-19T10:35:40.001Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Hammersmith and City Line: Minor delays eastbound only, due to an earlier person ill on a train at Edgware road. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-11-19T10:20:23.596Z",
+   "to": "2026-11-19T10:46:24.149Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Jubilee Line: Severe delays due to train cancellations. Tickets are being accepted on, London Buses, Mildmay Line, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services. "
+  },
+  {
+   "line": "victoria",
+   "lineName": "Victoria",
+   "from": "2026-11-19T10:20:23.596Z",
+   "to": "2026-11-19T10:56:05.029Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Victoria Line: Minor delays due to train cancellations. "
   },
   {
    "line": "metropolitan",
@@ -1052788,7 +1052743,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-19T04:15:57.680Z",
-   "to": "2026-12-19T10:00:30.837Z",
+   "to": "2026-12-19T10:20:01.424Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
@@ -1053094,7 +1053049,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-19T08:13:05.469Z",
-   "to": "2026-12-19T10:00:30.837Z",
+   "to": "2026-12-19T10:20:01.424Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Mildmay Line: Minor delays due to train cancellations.  "
@@ -1053103,7 +1053058,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-19T08:30:02.954Z",
-   "to": "2026-12-19T10:00:30.837Z",
+   "to": "2026-12-19T10:20:01.424Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. "
@@ -1055786,6 +1055741,528 @@
    "lineName": "District",
    "from": "2026-12-19T10:00:30.837Z",
    "to": "2026-12-19T10:00:30.837Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:00:52.029Z",
+   "to": "2026-12-19T10:00:52.029Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:00:52.029Z",
+   "to": "2026-12-19T10:00:52.029Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:00:59.176Z",
+   "to": "2026-12-19T10:00:59.176Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:00:59.176Z",
+   "to": "2026-12-19T10:00:59.176Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:02:01.621Z",
+   "to": "2026-12-19T10:02:01.621Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:02:01.621Z",
+   "to": "2026-12-19T10:02:01.621Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:03.542Z",
+   "to": "2026-12-19T10:05:03.542Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:03.542Z",
+   "to": "2026-12-19T10:05:03.542Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:05.877Z",
+   "to": "2026-12-19T10:05:05.877Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:05.877Z",
+   "to": "2026-12-19T10:05:05.877Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:10.198Z",
+   "to": "2026-12-19T10:05:10.198Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:10.198Z",
+   "to": "2026-12-19T10:05:10.198Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:14.579Z",
+   "to": "2026-12-19T10:05:14.579Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:05:14.579Z",
+   "to": "2026-12-19T10:05:14.579Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:06:01.720Z",
+   "to": "2026-12-19T10:06:01.720Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:06:01.720Z",
+   "to": "2026-12-19T10:06:01.720Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:06:06.351Z",
+   "to": "2026-12-19T10:06:06.351Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:06:06.351Z",
+   "to": "2026-12-19T10:06:06.351Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:06:14.961Z",
+   "to": "2026-12-19T10:06:14.961Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:06:14.961Z",
+   "to": "2026-12-19T10:06:14.961Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:07:09.510Z",
+   "to": "2026-12-19T10:07:09.510Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:07:09.510Z",
+   "to": "2026-12-19T10:07:09.510Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:04.804Z",
+   "to": "2026-12-19T10:10:04.804Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:04.804Z",
+   "to": "2026-12-19T10:10:04.804Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:16.191Z",
+   "to": "2026-12-19T10:10:16.191Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:16.191Z",
+   "to": "2026-12-19T10:10:16.191Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:18.871Z",
+   "to": "2026-12-19T10:10:18.871Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:18.871Z",
+   "to": "2026-12-19T10:10:18.871Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:28.428Z",
+   "to": "2026-12-19T10:10:28.428Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:28.428Z",
+   "to": "2026-12-19T10:10:28.428Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:30.981Z",
+   "to": "2026-12-19T10:10:30.981Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:30.981Z",
+   "to": "2026-12-19T10:10:30.981Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:35.429Z",
+   "to": "2026-12-19T10:10:35.429Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:35.429Z",
+   "to": "2026-12-19T10:10:35.429Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:39.647Z",
+   "to": "2026-12-19T10:10:39.647Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:39.647Z",
+   "to": "2026-12-19T10:10:39.647Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:39.985Z",
+   "to": "2026-12-19T10:10:39.985Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:10:39.985Z",
+   "to": "2026-12-19T10:10:39.985Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:03.773Z",
+   "to": "2026-12-19T10:15:03.773Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:03.773Z",
+   "to": "2026-12-19T10:15:03.773Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:08.152Z",
+   "to": "2026-12-19T10:15:08.152Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:08.152Z",
+   "to": "2026-12-19T10:15:08.152Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:12.646Z",
+   "to": "2026-12-19T10:15:12.646Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:12.646Z",
+   "to": "2026-12-19T10:15:12.646Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:13.013Z",
+   "to": "2026-12-19T10:15:13.013Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:15:13.013Z",
+   "to": "2026-12-19T10:15:13.013Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:05.585Z",
+   "to": "2026-12-19T10:16:05.585Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:05.585Z",
+   "to": "2026-12-19T10:16:05.585Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:14.262Z",
+   "to": "2026-12-19T10:16:14.262Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:14.262Z",
+   "to": "2026-12-19T10:16:14.262Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:16.642Z",
+   "to": "2026-12-19T10:16:16.642Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:16.642Z",
+   "to": "2026-12-19T10:16:16.642Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:17.010Z",
+   "to": "2026-12-19T10:16:17.010Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:16:17.010Z",
+   "to": "2026-12-19T10:16:17.010Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-19T10:20:01.424Z",
+   "to": "2026-12-19T10:20:01.424Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Bakerloo Line: No service between Queen's Park and Elephant & Castle while emergency services deal with a causality on the track at Marylebone. \r\nSEVERE DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-12-19T10:20:01.424Z",
+   "to": "2026-12-19T10:20:01.424Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Bakerloo Line: No service between Queen's Park and Elephant & Castle while emergency services deal with a causality on the track at Marylebone. \r\nSEVERE DELAYS on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:20:01.424Z",
+   "to": "2026-12-19T10:20:01.424Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "district",
+   "lineName": "District",
+   "from": "2026-12-19T10:20:01.424Z",
+   "to": "2026-12-19T10:20:01.424Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.  "
