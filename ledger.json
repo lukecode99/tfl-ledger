@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T01:25:13.130Z",
- "sinceISO": "2026-11-20T01:25:05.867Z",
+ "generatedAt": "2026-12-20T01:50:10.608Z",
+ "sinceISO": "2026-11-20T01:50:03.485Z",
  "coverage": [
   {
-   "from": "2026-11-20T01:26:17.556Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 6602
+   "polls": 6567
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,33 +49,24 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-20T01:25:03.646Z",
-   "polls": 29217
+   "to": "2026-12-20T01:50:03.211Z",
+   "polls": 29257
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-20T01:26:17.556Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:10:38.470Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Bakerloo Line: Service will resume later this morning. "
   },
   {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-20T01:26:17.556Z",
-   "to": "2026-11-20T06:05:38.023Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00. "
-  },
-  {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-20T01:26:41.465Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:10:38.470Z",
    "severity": 20,
    "description": "Service Closed",
@@ -84,7 +75,7 @@
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-20T01:26:41.465Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:10:38.470Z",
    "severity": 20,
    "description": "Service Closed",
@@ -93,7 +84,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-20T01:26:41.465Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
@@ -102,16 +93,25 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-20T01:26:41.465Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Docklands Light Railway: Service will resume later this morning. "
   },
   {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-20T01:50:07.931Z",
+   "to": "2026-11-20T04:16:56.742Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Service will resume later this morning. "
+  },
+  {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-20T01:26:41.465Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
@@ -120,52 +120,16 @@
   {
    "line": "jubilee",
    "lineName": "Jubilee",
-   "from": "2026-11-20T01:26:41.465Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Jubilee Line: Service will resume later this morning. "
   },
   {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-20T01:26:41.465Z",
-   "to": "2026-11-20T04:16:22.266Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Metropolitan Line: Service will resume later this morning. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-20T01:26:41.465Z",
-   "to": "2026-11-20T04:16:22.266Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Northern Line: Service will resume later this morning. "
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-20T01:26:41.465Z",
-   "to": "2026-11-20T04:16:22.266Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Suffragette Line: Service will resume later this morning. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-20T01:27:43.334Z",
-   "to": "2026-11-20T04:16:56.742Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Service will resume later this morning. "
-  },
-  {
    "line": "liberty",
    "lineName": "Liberty",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
@@ -174,43 +138,79 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Lioness Line: Service will resume later this morning. "
   },
   {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-20T01:50:07.931Z",
+   "to": "2026-11-20T04:16:22.266Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Metropolitan Line: Service will resume later this morning. "
+  },
+  {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Mildmay Line: Service will resume later this morning. "
   },
   {
+   "line": "northern",
+   "lineName": "Northern",
+   "from": "2026-11-20T01:50:07.931Z",
+   "to": "2026-11-20T04:16:22.266Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Northern Line: Service will resume later this morning. "
+  },
+  {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:20:20.214Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Piccadilly Line: Service will resume later this morning. "
   },
   {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-20T01:50:07.931Z",
+   "to": "2026-11-20T04:16:22.266Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Suffragette Line: Service will resume later this morning. "
+  },
+  {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:54.568Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Victoria Line: Service will resume later this morning. "
   },
   {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-11-20T01:50:07.931Z",
+   "to": "2026-11-20T06:05:38.023Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00. "
+  },
+  {
    "line": "weaver",
    "lineName": "Weaver",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
@@ -219,7 +219,7 @@
   {
    "line": "windrush",
    "lineName": "Windrush",
-   "from": "2026-11-20T01:27:43.334Z",
+   "from": "2026-11-20T01:50:07.931Z",
    "to": "2026-11-20T04:16:22.266Z",
    "severity": 20,
    "description": "Service Closed",
@@ -1099903,7 +1099903,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Bakerloo Line: Service will resume later this morning. "
@@ -1099912,7 +1099912,7 @@
    "line": "circle",
    "lineName": "Circle",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Circle Line: Service will resume later this morning. "
@@ -1099921,7 +1099921,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "District Line: Service will resume later this morning. "
@@ -1099930,7 +1099930,7 @@
    "line": "dlr",
    "lineName": "DLR",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Docklands Light Railway: Service will resume later this morning. "
@@ -1099939,7 +1099939,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Service will resume later this morning. "
@@ -1099948,7 +1099948,7 @@
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Hammersmith and City Line: Service will resume later this morning. "
@@ -1099957,7 +1099957,7 @@
    "line": "liberty",
    "lineName": "Liberty",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Liberty Line: Service will resume later this morning. "
@@ -1099966,7 +1099966,7 @@
    "line": "lioness",
    "lineName": "Lioness",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Lioness Line: Service will resume later this morning. "
@@ -1099975,7 +1099975,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Metropolitan Line: Service will resume later this morning. "
@@ -1099984,7 +1099984,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Mildmay Line: Service will resume later this morning. "
@@ -1100011,7 +1100011,7 @@
    "line": "suffragette",
    "lineName": "Suffragette",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Suffragette Line: Service will resume later this morning. "
@@ -1100020,7 +1100020,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.\r\n "
@@ -1100029,7 +1100029,7 @@
    "line": "weaver",
    "lineName": "Weaver",
    "from": "2026-12-20T01:20:09.715Z",
-   "to": "2026-12-20T01:25:03.646Z",
+   "to": "2026-12-20T01:50:03.211Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Weaver Line: Service will resume later this morning. "
@@ -1100177,6 +1100177,717 @@
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:19.687Z",
+   "to": "2026-12-20T01:25:19.687Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:19.687Z",
+   "to": "2026-12-20T01:25:19.687Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:22.224Z",
+   "to": "2026-12-20T01:25:22.224Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:22.224Z",
+   "to": "2026-12-20T01:25:22.224Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:24.503Z",
+   "to": "2026-12-20T01:25:24.503Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:24.503Z",
+   "to": "2026-12-20T01:25:24.503Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:28.894Z",
+   "to": "2026-12-20T01:25:28.894Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:25:28.894Z",
+   "to": "2026-12-20T01:25:28.894Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:26:07.262Z",
+   "to": "2026-12-20T01:26:07.262Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:26:07.262Z",
+   "to": "2026-12-20T01:26:07.262Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:26:12.185Z",
+   "to": "2026-12-20T01:26:12.185Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:26:12.185Z",
+   "to": "2026-12-20T01:26:12.185Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:26:16.167Z",
+   "to": "2026-12-20T01:26:16.167Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:26:16.167Z",
+   "to": "2026-12-20T01:26:16.167Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:05.564Z",
+   "to": "2026-12-20T01:30:05.564Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:05.564Z",
+   "to": "2026-12-20T01:30:05.564Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:10.832Z",
+   "to": "2026-12-20T01:30:10.832Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:10.832Z",
+   "to": "2026-12-20T01:30:10.832Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:13.372Z",
+   "to": "2026-12-20T01:30:13.372Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:13.372Z",
+   "to": "2026-12-20T01:30:13.372Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:30.126Z",
+   "to": "2026-12-20T01:30:30.126Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:30.126Z",
+   "to": "2026-12-20T01:30:30.126Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:30.685Z",
+   "to": "2026-12-20T01:30:30.685Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:30.685Z",
+   "to": "2026-12-20T01:30:30.685Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:33.516Z",
+   "to": "2026-12-20T01:30:33.516Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:33.516Z",
+   "to": "2026-12-20T01:30:33.516Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:33.899Z",
+   "to": "2026-12-20T01:30:33.899Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:33.899Z",
+   "to": "2026-12-20T01:30:33.899Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:38.358Z",
+   "to": "2026-12-20T01:30:38.358Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:30:38.358Z",
+   "to": "2026-12-20T01:30:38.358Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:01.214Z",
+   "to": "2026-12-20T01:35:01.214Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:01.214Z",
+   "to": "2026-12-20T01:35:01.214Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:03.629Z",
+   "to": "2026-12-20T01:35:03.629Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:03.629Z",
+   "to": "2026-12-20T01:35:03.629Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:04.015Z",
+   "to": "2026-12-20T01:35:04.015Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:04.015Z",
+   "to": "2026-12-20T01:35:04.015Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:11.856Z",
+   "to": "2026-12-20T01:35:11.856Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:35:11.856Z",
+   "to": "2026-12-20T01:35:11.856Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:06.410Z",
+   "to": "2026-12-20T01:36:06.410Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:06.410Z",
+   "to": "2026-12-20T01:36:06.410Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:11.713Z",
+   "to": "2026-12-20T01:36:11.713Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:11.713Z",
+   "to": "2026-12-20T01:36:11.713Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:14.306Z",
+   "to": "2026-12-20T01:36:14.306Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:14.306Z",
+   "to": "2026-12-20T01:36:14.306Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:18.992Z",
+   "to": "2026-12-20T01:36:18.992Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:36:18.992Z",
+   "to": "2026-12-20T01:36:18.992Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:01.102Z",
+   "to": "2026-12-20T01:40:01.102Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:01.102Z",
+   "to": "2026-12-20T01:40:01.102Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:05.561Z",
+   "to": "2026-12-20T01:40:05.561Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:05.561Z",
+   "to": "2026-12-20T01:40:05.561Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:08.067Z",
+   "to": "2026-12-20T01:40:08.067Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:08.067Z",
+   "to": "2026-12-20T01:40:08.067Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:12.814Z",
+   "to": "2026-12-20T01:40:12.814Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:12.814Z",
+   "to": "2026-12-20T01:40:12.814Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:35.827Z",
+   "to": "2026-12-20T01:40:35.827Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:35.827Z",
+   "to": "2026-12-20T01:40:35.827Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:36.340Z",
+   "to": "2026-12-20T01:40:36.340Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:36.340Z",
+   "to": "2026-12-20T01:40:36.340Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:40.720Z",
+   "to": "2026-12-20T01:40:40.720Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:40:40.720Z",
+   "to": "2026-12-20T01:40:40.720Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:42:08.759Z",
+   "to": "2026-12-20T01:42:08.759Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:42:08.759Z",
+   "to": "2026-12-20T01:42:08.759Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:01.198Z",
+   "to": "2026-12-20T01:45:01.198Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:01.198Z",
+   "to": "2026-12-20T01:45:01.198Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:01.675Z",
+   "to": "2026-12-20T01:45:01.675Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:01.675Z",
+   "to": "2026-12-20T01:45:01.675Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:06.709Z",
+   "to": "2026-12-20T01:45:06.709Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:06.709Z",
+   "to": "2026-12-20T01:45:06.709Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:15.551Z",
+   "to": "2026-12-20T01:45:15.551Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:45:15.551Z",
+   "to": "2026-12-20T01:45:15.551Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:46:15.178Z",
+   "to": "2026-12-20T01:46:15.178Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:46:15.178Z",
+   "to": "2026-12-20T01:46:15.178Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:46:17.686Z",
+   "to": "2026-12-20T01:46:17.686Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:46:17.686Z",
+   "to": "2026-12-20T01:46:17.686Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:46:23.359Z",
+   "to": "2026-12-20T01:46:23.359Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:46:23.359Z",
+   "to": "2026-12-20T01:46:23.359Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:47:18.570Z",
+   "to": "2026-12-20T01:47:18.570Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:47:18.570Z",
+   "to": "2026-12-20T01:47:18.570Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-12-20T01:50:03.211Z",
+   "to": "2026-12-20T01:50:03.211Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: Minor delays due to an earlier customer incident at Heathrow Terminal 5. "
   }
  ]
 }
