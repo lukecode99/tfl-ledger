@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T22:01:26.277Z",
- "sinceISO": "2026-11-21T22:01:12.716Z",
+ "generatedAt": "2026-12-21T22:46:44.464Z",
+ "sinceISO": "2026-11-21T22:46:27.960Z",
  "coverage": [
   {
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 2853
+   "polls": 2790
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-21T22:01:12.375Z",
-   "polls": 33497
+   "to": "2026-12-21T22:46:27.262Z",
+   "polls": 33569
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:25:26.257Z",
    "severity": 5,
    "description": "Part Closure",
@@ -66,7 +66,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-21T22:55:56.326Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -75,7 +75,7 @@
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:21:44.846Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -84,8 +84,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-21T22:05:16.943Z",
-   "to": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
+   "to": "2026-11-21T22:50:02.343Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
@@ -93,8 +93,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-21T22:05:16.943Z",
-   "to": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
+   "to": "2026-11-21T22:50:02.343Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
@@ -102,7 +102,7 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:25:12.771Z",
    "severity": 5,
    "description": "Part Closure",
@@ -111,7 +111,7 @@
   {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:20:03.414Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -120,7 +120,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:20:45.042Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -129,7 +129,7 @@
   {
    "line": "mildmay",
    "lineName": "Mildmay",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-21T23:55:13.056Z",
    "severity": 7,
    "description": "Reduced Service",
@@ -138,7 +138,7 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-21T22:55:58.723Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -147,7 +147,7 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:21:44.846Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -156,1145 +156,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-21T22:05:16.943Z",
+   "from": "2026-11-21T22:50:02.343Z",
    "to": "2026-11-22T01:16:00.273Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:05:17.394Z",
-   "to": "2026-11-21T22:05:17.394Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:05:17.394Z",
-   "to": "2026-11-21T22:05:17.394Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:23.302Z",
-   "to": "2026-11-21T22:06:23.302Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:23.302Z",
-   "to": "2026-11-21T22:06:23.302Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:23.714Z",
-   "to": "2026-11-21T22:06:23.714Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:23.714Z",
-   "to": "2026-11-21T22:06:23.714Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:24.345Z",
-   "to": "2026-11-21T22:06:24.345Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:24.345Z",
-   "to": "2026-11-21T22:06:24.345Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:24.694Z",
-   "to": "2026-11-21T22:06:24.694Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:24.694Z",
-   "to": "2026-11-21T22:06:24.694Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:26.947Z",
-   "to": "2026-11-21T22:06:26.947Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:06:26.947Z",
-   "to": "2026-11-21T22:06:26.947Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:04.718Z",
-   "to": "2026-11-21T22:10:04.718Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:04.718Z",
-   "to": "2026-11-21T22:10:04.718Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:05.115Z",
-   "to": "2026-11-21T22:10:05.115Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:05.115Z",
-   "to": "2026-11-21T22:10:05.115Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:05.542Z",
-   "to": "2026-11-21T22:10:05.542Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:05.542Z",
-   "to": "2026-11-21T22:10:05.542Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:05.910Z",
-   "to": "2026-11-21T22:10:05.910Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:05.910Z",
-   "to": "2026-11-21T22:10:05.910Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:08.248Z",
-   "to": "2026-11-21T22:10:08.248Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:08.248Z",
-   "to": "2026-11-21T22:10:08.248Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:53.554Z",
-   "to": "2026-11-21T22:10:53.554Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:53.554Z",
-   "to": "2026-11-21T22:10:53.554Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:53.949Z",
-   "to": "2026-11-21T22:10:53.949Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:10:53.949Z",
-   "to": "2026-11-21T22:10:53.949Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:15:18.296Z",
-   "to": "2026-11-21T22:15:18.296Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:15:18.296Z",
-   "to": "2026-11-21T22:15:18.296Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:15:19.000Z",
-   "to": "2026-11-21T22:15:19.000Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:15:19.000Z",
-   "to": "2026-11-21T22:15:19.000Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:05.979Z",
-   "to": "2026-11-21T22:16:05.979Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:05.979Z",
-   "to": "2026-11-21T22:16:05.979Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:06.651Z",
-   "to": "2026-11-21T22:16:06.651Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:06.651Z",
-   "to": "2026-11-21T22:16:06.651Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:07.036Z",
-   "to": "2026-11-21T22:16:07.036Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:07.036Z",
-   "to": "2026-11-21T22:16:07.036Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:07.707Z",
-   "to": "2026-11-21T22:16:07.707Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:07.707Z",
-   "to": "2026-11-21T22:16:07.707Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:10.062Z",
-   "to": "2026-11-21T22:16:10.062Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:16:10.062Z",
-   "to": "2026-11-21T22:16:10.062Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:05.023Z",
-   "to": "2026-11-21T22:20:05.023Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:05.023Z",
-   "to": "2026-11-21T22:20:05.023Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:05.488Z",
-   "to": "2026-11-21T22:20:05.488Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:05.488Z",
-   "to": "2026-11-21T22:20:05.488Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:05.852Z",
-   "to": "2026-11-21T22:20:05.852Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:05.852Z",
-   "to": "2026-11-21T22:20:05.852Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:06.264Z",
-   "to": "2026-11-21T22:20:06.264Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:06.264Z",
-   "to": "2026-11-21T22:20:06.264Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:09.632Z",
-   "to": "2026-11-21T22:20:09.632Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:09.632Z",
-   "to": "2026-11-21T22:20:09.632Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:35.804Z",
-   "to": "2026-11-21T22:20:35.804Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:35.804Z",
-   "to": "2026-11-21T22:20:35.804Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:36.183Z",
-   "to": "2026-11-21T22:20:36.183Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:20:36.183Z",
-   "to": "2026-11-21T22:20:36.183Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:16.247Z",
-   "to": "2026-11-21T22:25:16.247Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:16.247Z",
-   "to": "2026-11-21T22:25:16.247Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:16.894Z",
-   "to": "2026-11-21T22:25:16.894Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:16.894Z",
-   "to": "2026-11-21T22:25:16.894Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:46.213Z",
-   "to": "2026-11-21T22:25:46.213Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:46.213Z",
-   "to": "2026-11-21T22:25:46.213Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:46.901Z",
-   "to": "2026-11-21T22:25:46.901Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:46.901Z",
-   "to": "2026-11-21T22:25:46.901Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:47.277Z",
-   "to": "2026-11-21T22:25:47.277Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:47.277Z",
-   "to": "2026-11-21T22:25:47.277Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:47.770Z",
-   "to": "2026-11-21T22:25:47.770Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:47.770Z",
-   "to": "2026-11-21T22:25:47.770Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:50.177Z",
-   "to": "2026-11-21T22:25:50.177Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:25:50.177Z",
-   "to": "2026-11-21T22:25:50.177Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:05.350Z",
-   "to": "2026-11-21T22:30:05.350Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:05.350Z",
-   "to": "2026-11-21T22:30:05.350Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:05.722Z",
-   "to": "2026-11-21T22:30:05.722Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:05.722Z",
-   "to": "2026-11-21T22:30:05.722Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:06.136Z",
-   "to": "2026-11-21T22:30:06.136Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:06.136Z",
-   "to": "2026-11-21T22:30:06.136Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:06.488Z",
-   "to": "2026-11-21T22:30:06.488Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:06.488Z",
-   "to": "2026-11-21T22:30:06.488Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:08.821Z",
-   "to": "2026-11-21T22:30:08.821Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:30:08.821Z",
-   "to": "2026-11-21T22:30:08.821Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:31:22.907Z",
-   "to": "2026-11-21T22:31:22.907Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:31:22.907Z",
-   "to": "2026-11-21T22:31:22.907Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:31:23.683Z",
-   "to": "2026-11-21T22:31:23.683Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:31:23.683Z",
-   "to": "2026-11-21T22:31:23.683Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:16.174Z",
-   "to": "2026-11-21T22:35:16.174Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:16.174Z",
-   "to": "2026-11-21T22:35:16.174Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:16.546Z",
-   "to": "2026-11-21T22:35:16.546Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:16.546Z",
-   "to": "2026-11-21T22:35:16.546Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:30.454Z",
-   "to": "2026-11-21T22:35:30.454Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:30.454Z",
-   "to": "2026-11-21T22:35:30.454Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:30.880Z",
-   "to": "2026-11-21T22:35:30.880Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:30.880Z",
-   "to": "2026-11-21T22:35:30.880Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:31.261Z",
-   "to": "2026-11-21T22:35:31.261Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:31.261Z",
-   "to": "2026-11-21T22:35:31.261Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:31.657Z",
-   "to": "2026-11-21T22:35:31.657Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:31.657Z",
-   "to": "2026-11-21T22:35:31.657Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:34.613Z",
-   "to": "2026-11-21T22:35:34.613Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:35:34.613Z",
-   "to": "2026-11-21T22:35:34.613Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:05.461Z",
-   "to": "2026-11-21T22:40:05.461Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:05.461Z",
-   "to": "2026-11-21T22:40:05.461Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:05.827Z",
-   "to": "2026-11-21T22:40:05.827Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:05.827Z",
-   "to": "2026-11-21T22:40:05.827Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:06.203Z",
-   "to": "2026-11-21T22:40:06.203Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:06.203Z",
-   "to": "2026-11-21T22:40:06.203Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:06.745Z",
-   "to": "2026-11-21T22:40:06.745Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:06.745Z",
-   "to": "2026-11-21T22:40:06.745Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:09.031Z",
-   "to": "2026-11-21T22:40:09.031Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:40:09.031Z",
-   "to": "2026-11-21T22:40:09.031Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:41:05.250Z",
-   "to": "2026-11-21T22:41:05.250Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:41:05.250Z",
-   "to": "2026-11-21T22:41:05.250Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:41:06.476Z",
-   "to": "2026-11-21T22:41:06.476Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:41:06.476Z",
-   "to": "2026-11-21T22:41:06.476Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:45:16.841Z",
-   "to": "2026-11-21T22:45:16.841Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:45:16.841Z",
-   "to": "2026-11-21T22:45:16.841Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:45:34.887Z",
-   "to": "2026-11-21T22:45:34.887Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:45:34.887Z",
-   "to": "2026-11-21T22:45:34.887Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:17.559Z",
-   "to": "2026-11-21T22:46:17.559Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:17.559Z",
-   "to": "2026-11-21T22:46:17.559Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:18.233Z",
-   "to": "2026-11-21T22:46:18.233Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:18.233Z",
-   "to": "2026-11-21T22:46:18.233Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:19.134Z",
-   "to": "2026-11-21T22:46:19.134Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:19.134Z",
-   "to": "2026-11-21T22:46:19.134Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:19.515Z",
-   "to": "2026-11-21T22:46:19.515Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:19.515Z",
-   "to": "2026-11-21T22:46:19.515Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:22.255Z",
-   "to": "2026-11-21T22:46:22.255Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:46:22.255Z",
-   "to": "2026-11-21T22:46:22.255Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:50:02.343Z",
-   "to": "2026-11-21T22:50:02.343Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T22:50:02.343Z",
-   "to": "2026-11-21T22:50:02.343Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
   },
   {
    "line": "district",
@@ -991147,7 +990013,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-21T16:15:07.540Z",
-   "to": "2026-12-21T22:01:12.375Z",
+   "to": "2026-12-21T22:46:27.262Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
@@ -991160,6 +990026,15 @@
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Circle Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-21T22:46:27.262Z",
+   "to": "2026-12-21T22:46:27.262Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
   }
  ]
 }
