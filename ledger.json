@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T16:40:10.995Z",
- "sinceISO": "2026-11-21T16:40:02.316Z",
+ "generatedAt": "2026-12-21T16:51:46.673Z",
+ "sinceISO": "2026-11-21T16:51:32.092Z",
  "coverage": [
   {
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 3306
+   "polls": 3286
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,15 +49,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-21T16:40:01.857Z",
-   "polls": 32980
+   "to": "2026-12-21T16:51:31.519Z",
+   "polls": 33001
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-22T01:25:26.257Z",
    "severity": 5,
    "description": "Part Closure",
@@ -66,7 +66,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-21T17:45:55.578Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -75,8 +75,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-21T16:40:05.110Z",
-   "to": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
@@ -84,8 +84,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-21T16:40:05.110Z",
-   "to": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
@@ -93,8 +93,8 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-21T16:40:05.110Z",
-   "to": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
@@ -102,16 +102,34 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-22T01:25:12.771Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
   },
   {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
+   "severity": 3,
+   "description": "Part Suspended",
+   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
+  },
+  {
    "line": "lioness",
    "lineName": "Lioness",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-22T01:20:03.414Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -120,7 +138,7 @@
   {
    "line": "metropolitan",
    "lineName": "Metropolitan",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-22T01:20:45.042Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -129,7 +147,7 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-21T20:30:48.852Z",
    "severity": 4,
    "description": "Planned Closure",
@@ -138,8 +156,8 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-21T16:40:05.110Z",
-   "to": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
@@ -147,8 +165,8 @@
   {
    "line": "victoria",
    "lineName": "Victoria",
-   "from": "2026-11-21T16:40:05.110Z",
-   "to": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
+   "to": "2026-11-21T16:55:00.932Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
@@ -156,1073 +174,11 @@
   {
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
-   "from": "2026-11-21T16:40:05.110Z",
+   "from": "2026-11-21T16:55:00.932Z",
    "to": "2026-11-22T01:16:00.273Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:05.468Z",
-   "to": "2026-11-21T16:40:05.468Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:05.468Z",
-   "to": "2026-11-21T16:40:05.468Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:05.468Z",
-   "to": "2026-11-21T16:40:05.468Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:05.468Z",
-   "to": "2026-11-21T16:40:05.468Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:05.468Z",
-   "to": "2026-11-21T16:40:05.468Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:05.861Z",
-   "to": "2026-11-21T16:40:05.861Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:05.861Z",
-   "to": "2026-11-21T16:40:05.861Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:05.861Z",
-   "to": "2026-11-21T16:40:05.861Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:05.861Z",
-   "to": "2026-11-21T16:40:05.861Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:05.861Z",
-   "to": "2026-11-21T16:40:05.861Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:06.362Z",
-   "to": "2026-11-21T16:40:06.362Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:06.362Z",
-   "to": "2026-11-21T16:40:06.362Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:06.362Z",
-   "to": "2026-11-21T16:40:06.362Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:06.362Z",
-   "to": "2026-11-21T16:40:06.362Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:06.362Z",
-   "to": "2026-11-21T16:40:06.362Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:08.564Z",
-   "to": "2026-11-21T16:40:08.564Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:08.564Z",
-   "to": "2026-11-21T16:40:08.564Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:08.564Z",
-   "to": "2026-11-21T16:40:08.564Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:08.564Z",
-   "to": "2026-11-21T16:40:08.564Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:08.564Z",
-   "to": "2026-11-21T16:40:08.564Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:59.100Z",
-   "to": "2026-11-21T16:40:59.100Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:59.100Z",
-   "to": "2026-11-21T16:40:59.100Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:40:59.100Z",
-   "to": "2026-11-21T16:40:59.100Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:59.100Z",
-   "to": "2026-11-21T16:40:59.100Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:40:59.100Z",
-   "to": "2026-11-21T16:40:59.100Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington westbound only, and SEVERE DELAYS on the rest of the line while we help a person ill on a train at Whitechapel. London Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington westbound only, and SEVERE DELAYS on the rest of the line while we help a person ill on a train at Whitechapel. London Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:45:01.241Z",
-   "to": "2026-11-21T16:45:01.241Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:22.918Z",
-   "to": "2026-11-21T16:46:22.918Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:22.918Z",
-   "to": "2026-11-21T16:46:22.918Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:22.918Z",
-   "to": "2026-11-21T16:46:22.918Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:22.918Z",
-   "to": "2026-11-21T16:46:22.918Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:22.918Z",
-   "to": "2026-11-21T16:46:22.918Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:46.145Z",
-   "to": "2026-11-21T16:46:46.145Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:46.145Z",
-   "to": "2026-11-21T16:46:46.145Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:46.145Z",
-   "to": "2026-11-21T16:46:46.145Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:46.145Z",
-   "to": "2026-11-21T16:46:46.145Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:46.145Z",
-   "to": "2026-11-21T16:46:46.145Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:46.875Z",
-   "to": "2026-11-21T16:46:46.875Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:46.875Z",
-   "to": "2026-11-21T16:46:46.875Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:46.875Z",
-   "to": "2026-11-21T16:46:46.875Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:46.875Z",
-   "to": "2026-11-21T16:46:46.875Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:46.875Z",
-   "to": "2026-11-21T16:46:46.875Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:47.270Z",
-   "to": "2026-11-21T16:46:47.270Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:47.270Z",
-   "to": "2026-11-21T16:46:47.270Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:47.270Z",
-   "to": "2026-11-21T16:46:47.270Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:47.270Z",
-   "to": "2026-11-21T16:46:47.270Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:47.270Z",
-   "to": "2026-11-21T16:46:47.270Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:47.656Z",
-   "to": "2026-11-21T16:46:47.656Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:47.656Z",
-   "to": "2026-11-21T16:46:47.656Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:47.656Z",
-   "to": "2026-11-21T16:46:47.656Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:47.656Z",
-   "to": "2026-11-21T16:46:47.656Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:47.656Z",
-   "to": "2026-11-21T16:46:47.656Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:49.897Z",
-   "to": "2026-11-21T16:46:49.897Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:49.897Z",
-   "to": "2026-11-21T16:46:49.897Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:46:49.897Z",
-   "to": "2026-11-21T16:46:49.897Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:49.897Z",
-   "to": "2026-11-21T16:46:49.897Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:46:49.897Z",
-   "to": "2026-11-21T16:46:49.897Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:00.732Z",
-   "to": "2026-11-21T16:50:00.732Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:20.753Z",
-   "to": "2026-11-21T16:50:20.753Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:21.193Z",
-   "to": "2026-11-21T16:50:21.193Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:21.590Z",
-   "to": "2026-11-21T16:50:21.590Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:22.027Z",
-   "to": "2026-11-21T16:50:22.027Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:24.265Z",
-   "to": "2026-11-21T16:50:24.265Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:50:41.400Z",
-   "to": "2026-11-21T16:50:41.400Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "TUBE STRIKE: Piccadilly line service control staff are taking strike action from Friday 20 until Saturday evening, 21 November. Due to shared infrastructure around the Ealing Common District line depot, there will be no DISTRICT LINE service between Turnham Green and Ealing Broadway from midday on Friday until Saturday evening, with a reduced service on the rest of the line. No Piccadilly line service is expected during the strike. Replacement bus services operate during Friday Night Tube and Saturday daytime hours only. Please use MILDMAY LINE services between Gunnersbury, Kew Gardens and Richmond, where available."
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. NO SERVICE between Turnham Green and Ealing Broadway due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services. SEVERE DELAYS on the rest of the line.  "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "No service between Abbey Wood and Paddington and NO SERVICE between Whitechapel and Stratford while we help a person ill on a train at Whitechapel. SEVERE DELAYS on the rest of the line.\r\nLondon Underground are accepting valid tickets via any reasonable route. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-21T16:55:00.932Z",
-   "to": "2026-11-21T16:55:00.932Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Severe delays between Victoria and Brixton due to an earlier faulty  train at Victoria. MINOR DELAYS on the rest of the line. "
   },
   {
    "line": "district",
@@ -1009750,10 +1008706,19 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-21T16:15:07.540Z",
-   "to": "2026-12-21T16:40:01.857Z",
+   "to": "2026-12-21T16:51:31.519Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Central Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "circle",
+   "lineName": "Circle",
+   "from": "2026-12-21T16:51:31.519Z",
+   "to": "2026-12-21T16:51:31.519Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Circle Line: Minor delays due to train cancellations. "
   }
  ]
 }
