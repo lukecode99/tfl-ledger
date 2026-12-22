@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T01:20:19.214Z",
- "sinceISO": "2026-11-22T01:20:04.079Z",
+ "generatedAt": "2026-12-22T01:30:23.319Z",
+ "sinceISO": "2026-11-22T01:30:08.453Z",
  "coverage": [
   {
-   "from": "2026-11-22T01:20:16.873Z",
+   "from": "2026-11-22T01:31:13.268Z",
    "to": "2026-11-23T08:04:10.333Z",
-   "polls": 2579
+   "polls": 2561
   },
   {
    "from": "2026-11-23T08:24:22.921Z",
@@ -49,447 +49,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-22T01:20:03.701Z",
-   "polls": 33812
+   "to": "2026-12-22T01:30:08.046Z",
+   "polls": 33828
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:25:26.257Z",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T01:31:13.268Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
   },
   {
-   "line": "circle",
-   "lineName": "Circle",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:21:44.846Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Circle Line: Minor delays due to train cancellations.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:16.873Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:16.873Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:25:12.771Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "elizabeth",
-   "lineName": "Elizabeth line",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T04:16:01.541Z",
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T01:31:13.268Z",
    "severity": 20,
    "description": "Service Closed",
-   "reason": "Service will resume later this morning. There will be no service between Paddington and Ealing Broadway until 07:45 due to planned engineering work. "
-  },
-  {
-   "line": "liberty",
-   "lineName": "Liberty",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T04:16:01.541Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Liberty Line: Service will resume later this morning. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Metropolitan Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T04:16:01.541Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Mildmay Line: Service will resume later this morning. There will be no service between Willesden Junction and Richmond due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:16.873Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:16.873Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:20:16.873Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T03:00:31.538Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge and MINOR DELAYS on the rest of the line due to strike action. "
-  },
-  {
-   "line": "victoria",
-   "lineName": "Victoria",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T01:21:44.846Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Victoria Line: Minor delays due to an earlier points failure at Walthamstow Central.  "
-  },
-  {
-   "line": "waterloo-city",
-   "lineName": "Waterloo & City",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T04:15:59.287Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.\r\n "
-  },
-  {
-   "line": "weaver",
-   "lineName": "Weaver",
-   "from": "2026-11-22T01:20:16.873Z",
-   "to": "2026-11-22T04:16:01.541Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Weaver Line: Service will resume later this morning. There will be no service until 10:15 due to planned engineering work. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:29.800Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:29.800Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:20:29.800Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:29.800Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:29.800Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:29.800Z",
-   "to": "2026-11-22T01:20:29.800Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:42.734Z",
-   "to": "2026-11-22T01:20:42.734Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:20:45.042Z",
-   "to": "2026-11-22T01:20:45.042Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T01:21:32.201Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T01:21:32.201Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T01:21:32.201Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T01:21:32.201Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "metropolitan",
-   "lineName": "Metropolitan",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T04:15:59.287Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Metropolitan Line: Service will resume later this morning. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T01:25:12.771Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "suffragette",
-   "lineName": "Suffragette",
-   "from": "2026-11-22T01:21:32.201Z",
-   "to": "2026-11-22T04:15:59.287Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Suffragette Line: Service will resume later this morning. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:21:44.846Z",
-   "to": "2026-11-22T01:21:44.846Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-11-22T01:21:44.846Z",
-   "to": "2026-11-22T01:21:44.846Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "District Line: No service between Kensington (Olympia) and Earl's Court due to train cancellations. SEVERE DELAYS on the rest of the line due to strike action. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C and South Western services.  "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:21:44.846Z",
-   "to": "2026-11-22T01:21:44.846Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:21:44.846Z",
-   "to": "2026-11-22T01:21:44.846Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
+   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
   },
   {
    "line": "circle",
    "lineName": "Circle",
-   "from": "2026-11-22T01:25:12.771Z",
+   "from": "2026-11-22T01:31:13.268Z",
    "to": "2026-11-22T04:15:59.287Z",
    "severity": 20,
    "description": "Service Closed",
@@ -498,7 +84,7 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-22T01:25:12.771Z",
+   "from": "2026-11-22T01:31:13.268Z",
    "to": "2026-11-22T04:15:59.287Z",
    "severity": 20,
    "description": "Service Closed",
@@ -507,974 +93,47 @@
   {
    "line": "dlr",
    "lineName": "DLR",
-   "from": "2026-11-22T01:25:12.771Z",
-   "to": "2026-11-22T01:25:12.771Z",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T01:31:13.268Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
+  },
+  {
+   "line": "dlr",
+   "lineName": "DLR",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T01:31:13.268Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
   },
   {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:16:01.541Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Service will resume later this morning. There will be no service between Paddington and Ealing Broadway until 07:45 due to planned engineering work. "
+  },
+  {
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
-   "from": "2026-11-22T01:25:12.771Z",
+   "from": "2026-11-22T01:31:13.268Z",
    "to": "2026-11-22T04:15:59.287Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Hammersmith and City Line: Service will resume later this morning. "
   },
   {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:25:12.771Z",
-   "to": "2026-11-22T01:25:12.771Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:25:12.771Z",
-   "to": "2026-11-22T01:25:12.771Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:25:12.771Z",
-   "to": "2026-11-22T01:25:12.771Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:25:12.771Z",
-   "to": "2026-11-22T01:25:12.771Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:25:26.257Z",
-   "to": "2026-11-22T01:25:26.257Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:45.212Z",
-   "to": "2026-11-22T01:26:45.212Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:46.029Z",
-   "to": "2026-11-22T01:26:46.029Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:46.890Z",
-   "to": "2026-11-22T01:26:46.890Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:47.260Z",
-   "to": "2026-11-22T01:26:47.260Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:26:50.221Z",
-   "to": "2026-11-22T01:26:50.221Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:03.360Z",
-   "to": "2026-11-22T01:30:03.360Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:03.723Z",
-   "to": "2026-11-22T01:30:03.723Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:04.153Z",
-   "to": "2026-11-22T01:30:04.153Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:04.593Z",
-   "to": "2026-11-22T01:30:04.593Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 4,
-   "description": "Planned Closure",
-   "reason": "LIONESS LINE: Saturday 21 and Sunday 22 November, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 720 operates (please note service 718 will NOT operate). LONDON NORTH WESTERN RAILWAY trains continue to serve Euston, Harrow & Wealdstone, Bushey and Watford Junction. SOUTHERN trains serve Wembley Central, Harrow & Wealdstone and Watford Junction until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "lioness",
-   "lineName": "Lioness",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "NORTHERN LINE: On the early mornings of Saturday 21 and Sunday 22 November, no Night Tube service between Kennington and Stockwell. Please use Night Bus Route N155 between Kennington, Oval and Stockwell. For travel between Central London and stations between Stockwell and Morden, use Victoria line connections via Stockwell."
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-11-22T01:30:06.880Z",
-   "to": "2026-11-22T01:30:06.880Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
+   "line": "liberty",
+   "lineName": "Liberty",
    "from": "2026-11-22T01:31:13.268Z",
-   "to": "2026-11-22T01:31:13.268Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "BAKERLOO LINE: Saturday 21 and Sunday 22 November, no service between Queens Park and Harrow & Wealdstone. Please note that special bus service 718 will NOT operate. There will also be no LIONESS LINE service between Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone until 1900 Saturday only, not on Sunday."
-  },
-  {
-   "line": "bakerloo",
-   "lineName": "Bakerloo",
-   "from": "2026-11-22T01:31:13.268Z",
-   "to": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:16:01.541Z",
    "severity": 20,
    "description": "Service Closed",
-   "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work. "
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:31:13.268Z",
-   "to": "2026-11-22T01:31:13.268Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "DOCKLANDS LIGHT RAILWAY: Saturday 21 and Sunday 22 November, no service between Canning Town and Stratford International. Please use JUBILEE LINE and local London Buses services."
-  },
-  {
-   "line": "dlr",
-   "lineName": "DLR",
-   "from": "2026-11-22T01:31:13.268Z",
-   "to": "2026-11-22T01:31:13.268Z",
-   "severity": 20,
-   "description": "Service Closed",
-   "reason": "Docklands Light Railway: Service will resume later this morning. There will be no service between Stratford International and Canning Town due to planned engineering work. "
+   "reason": "Liberty Line: Service will resume later this morning. "
   },
   {
    "line": "lioness",
@@ -1493,6 +152,24 @@
    "severity": 20,
    "description": "Service Closed",
    "reason": "Lioness Line: No service on the entire line due to planned engineering work. "
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:15:59.287Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Metropolitan Line: Service will resume later this morning. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:16:01.541Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Mildmay Line: Service will resume later this morning. There will be no service between Willesden Junction and Richmond due to planned engineering work. "
   },
   {
    "line": "northern",
@@ -1520,6 +197,42 @@
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Northern Line: No service between Kennington and Stockwell due to a points failure at Kennington. Tickets being accepted on London Buses. MINOR DELAYS between Camden Town and High Barnet northbound only. GOOD SERVICE on the rest of the line.  "
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T03:00:31.538Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge and MINOR DELAYS on the rest of the line due to strike action. "
+  },
+  {
+   "line": "suffragette",
+   "lineName": "Suffragette",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:15:59.287Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Suffragette Line: Service will resume later this morning. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:15:59.287Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.\r\n "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-11-22T01:31:13.268Z",
+   "to": "2026-11-22T04:16:01.541Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. There will be no service until 10:15 due to planned engineering work. "
   },
   {
    "line": "bakerloo",
@@ -985999,7 +984712,7 @@
    "line": "waterloo-city",
    "lineName": "Waterloo & City",
    "from": "2026-12-22T00:30:01.478Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Waterloo and City Line: Service will resume later this morning. "
@@ -986008,7 +984721,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Bakerloo Line: Service will resume later this morning. "
@@ -986017,7 +984730,7 @@
    "line": "central",
    "lineName": "Central",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Central Line: Service will resume later this morning. "
@@ -986026,7 +984739,7 @@
    "line": "circle",
    "lineName": "Circle",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Circle Line: Service will resume later this morning. "
@@ -986035,7 +984748,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "District Line: Service will resume later this morning. "
@@ -986044,7 +984757,7 @@
    "line": "dlr",
    "lineName": "DLR",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Docklands Light Railway: Service will resume later this morning. "
@@ -986053,7 +984766,7 @@
    "line": "elizabeth",
    "lineName": "Elizabeth line",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Service will resume later this morning. "
@@ -986062,7 +984775,7 @@
    "line": "hammersmith-city",
    "lineName": "Hammersmith & City",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Hammersmith and City Line: Service will resume later this morning. "
@@ -986071,7 +984784,7 @@
    "line": "jubilee",
    "lineName": "Jubilee",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Jubilee Line: Service will resume later this morning. "
@@ -986080,7 +984793,7 @@
    "line": "liberty",
    "lineName": "Liberty",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Liberty Line: Service will resume later this morning. "
@@ -986089,7 +984802,7 @@
    "line": "lioness",
    "lineName": "Lioness",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Lioness Line: Service will resume later this morning. "
@@ -986098,7 +984811,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Metropolitan Line: Service will resume later this morning. "
@@ -986107,7 +984820,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Mildmay Line: Service will resume later this morning. "
@@ -986116,7 +984829,7 @@
    "line": "northern",
    "lineName": "Northern",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Northern Line: Service will resume later this morning. "
@@ -986125,7 +984838,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Piccadilly Line: Service will resume later this morning. "
@@ -986134,7 +984847,7 @@
    "line": "suffragette",
    "lineName": "Suffragette",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Suffragette Line: Service will resume later this morning. "
@@ -986143,7 +984856,7 @@
    "line": "victoria",
    "lineName": "Victoria",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Victoria Line: Service will resume later this morning. "
@@ -986161,10 +984874,280 @@
    "line": "windrush",
    "lineName": "Windrush",
    "from": "2026-12-22T01:20:03.701Z",
-   "to": "2026-12-22T01:20:03.701Z",
+   "to": "2026-12-22T01:30:08.046Z",
    "severity": 20,
    "description": "Service Closed",
    "reason": "Windrush Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:20:34.467Z",
+   "to": "2026-12-22T01:20:34.467Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:20:34.467Z",
+   "to": "2026-12-22T01:20:34.467Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:20:34.943Z",
+   "to": "2026-12-22T01:20:34.943Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:20:34.943Z",
+   "to": "2026-12-22T01:20:34.943Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:14.642Z",
+   "to": "2026-12-22T01:21:14.642Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:14.642Z",
+   "to": "2026-12-22T01:21:14.642Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:15.288Z",
+   "to": "2026-12-22T01:21:15.288Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:15.288Z",
+   "to": "2026-12-22T01:21:15.288Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:19.909Z",
+   "to": "2026-12-22T01:21:19.909Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:19.909Z",
+   "to": "2026-12-22T01:21:19.909Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:20.349Z",
+   "to": "2026-12-22T01:21:20.349Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:20.349Z",
+   "to": "2026-12-22T01:21:20.349Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:24.898Z",
+   "to": "2026-12-22T01:21:24.898Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:21:24.898Z",
+   "to": "2026-12-22T01:21:24.898Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:01.372Z",
+   "to": "2026-12-22T01:25:01.372Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:01.372Z",
+   "to": "2026-12-22T01:25:01.372Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:01.884Z",
+   "to": "2026-12-22T01:25:01.884Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:01.884Z",
+   "to": "2026-12-22T01:25:01.884Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:06.437Z",
+   "to": "2026-12-22T01:25:06.437Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:06.437Z",
+   "to": "2026-12-22T01:25:06.437Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:06.849Z",
+   "to": "2026-12-22T01:25:06.849Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:06.849Z",
+   "to": "2026-12-22T01:25:06.849Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:11.620Z",
+   "to": "2026-12-22T01:25:11.620Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:11.620Z",
+   "to": "2026-12-22T01:25:11.620Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:42.635Z",
+   "to": "2026-12-22T01:25:42.635Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:42.635Z",
+   "to": "2026-12-22T01:25:42.635Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:49.814Z",
+   "to": "2026-12-22T01:25:49.814Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:49.814Z",
+   "to": "2026-12-22T01:25:49.814Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:50.248Z",
+   "to": "2026-12-22T01:25:50.248Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+  },
+  {
+   "line": "weaver",
+   "lineName": "Weaver",
+   "from": "2026-12-22T01:25:50.248Z",
+   "to": "2026-12-22T01:30:08.046Z",
+   "severity": 20,
+   "description": "Service Closed",
+   "reason": "Weaver Line: Service will resume later this morning. "
   }
  ]
 }
