@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-24T06:05:18.885Z",
- "sinceISO": "2026-11-24T06:05:02.016Z",
+ "generatedAt": "2026-12-24T06:10:53.103Z",
+ "sinceISO": "2026-11-24T06:10:35.362Z",
  "coverage": [
   {
-   "from": "2026-11-24T06:05:02.990Z",
+   "from": "2026-11-24T06:10:50.383Z",
    "to": "2026-12-03T08:07:43.914Z",
-   "polls": 18647
+   "polls": 18637
   },
   {
    "from": "2026-12-03T08:54:29.878Z",
@@ -29,15 +29,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2026-12-24T06:05:01.432Z",
-   "polls": 38875
+   "to": "2026-12-24T06:10:34.874Z",
+   "polls": 38887
   }
  ],
  "spans": [
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-11-24T06:05:02.990Z",
+   "from": "2026-11-24T06:10:50.383Z",
    "to": "2026-11-24T06:26:06.718Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -46,7 +46,7 @@
   {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-11-24T06:05:02.990Z",
+   "from": "2026-11-24T06:10:50.383Z",
    "to": "2026-11-24T07:21:23.496Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -928730,7 +928730,7 @@
    "line": "district",
    "lineName": "District",
    "from": "2026-12-24T04:30:08.703Z",
-   "to": "2026-12-24T06:05:01.432Z",
+   "to": "2026-12-24T06:10:34.874Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington Olympia."
@@ -928739,7 +928739,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-24T04:30:08.703Z",
-   "to": "2026-12-24T06:05:01.432Z",
+   "to": "2026-12-24T06:10:34.874Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead."
@@ -928757,10 +928757,19 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2026-12-24T05:35:54.778Z",
-   "to": "2026-12-24T06:05:01.432Z",
+   "to": "2026-12-24T06:10:34.874Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line:  Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2026-12-24T06:10:34.874Z",
+   "to": "2026-12-24T06:10:34.874Z",
+   "severity": 2,
+   "description": "Suspended",
+   "reason": "Waterloo and City Line: No service due while we fix a signal system failure. "
   }
  ]
 }
