@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T16:05:18.503Z",
- "sinceISO": "2026-12-02T16:05:03.199Z",
+ "generatedAt": "2027-01-01T16:10:16.599Z",
+ "sinceISO": "2026-12-02T16:10:02.109Z",
  "coverage": [
   {
-   "from": "2026-12-02T16:05:03.302Z",
+   "from": "2026-12-02T16:10:22.058Z",
    "to": "2026-12-03T08:07:43.914Z",
-   "polls": 1533
+   "polls": 1524
   },
   {
    "from": "2026-12-03T08:54:29.878Z",
@@ -29,24 +29,33 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2027-01-01T16:05:02.938Z",
-   "polls": 58254
+   "to": "2027-01-01T16:10:01.840Z",
+   "polls": 58262
   }
  ],
  "spans": [
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-12-02T16:05:03.302Z",
+   "from": "2026-12-02T16:10:22.058Z",
    "to": "2026-12-02T17:56:49.168Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Chiltern Railways, Greater Anglia and Great Western Railway services via any reasonable route. "
   },
   {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-02T16:10:22.058Z",
+   "to": "2026-12-02T16:20:53.670Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Minor delays between Gospel Oak and Richmond/Clapham Junction while we help a person ill on a train at Brondesbury Park. GOOD SERVICE on the rest of the line. "
+  },
+  {
    "line": "northern",
    "lineName": "Northern",
-   "from": "2026-12-02T16:05:03.302Z",
+   "from": "2026-12-02T16:10:22.058Z",
    "to": "2026-12-03T01:10:27.669Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -55,20 +64,11 @@
   {
    "line": "piccadilly",
    "lineName": "Piccadilly",
-   "from": "2026-12-02T16:05:03.302Z",
+   "from": "2026-12-02T16:10:22.058Z",
    "to": "2026-12-02T20:10:10.832Z",
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-12-02T16:10:00.985Z",
-   "to": "2026-12-02T16:20:53.670Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Mildmay Line: Minor delays between Gospel Oak and Richmond/Clapham Junction while we help a person ill on a train at Brondesbury Park. GOOD SERVICE on the rest of the line. "
   },
   {
    "line": "metropolitan",
@@ -1557380,7 +1557380,7 @@
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2027-01-01T04:20:01.234Z",
-   "to": "2027-01-01T16:05:02.938Z",
+   "to": "2027-01-01T16:10:01.840Z",
    "severity": 5,
    "description": "Part Closure",
    "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
@@ -1606862,7 +1606862,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2027-01-01T16:05:02.938Z",
-   "to": "2027-01-01T16:05:02.938Z",
+   "to": "2027-01-01T16:06:57.941Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Metropolitan Line: Severe delays between Moor Park and Watford due to train cancellations. The next southbound train from Watford will be at 16:38. GOOD SERVICE on the rest of the line. "
@@ -1606899,6 +1606899,456 @@
    "lineName": "Waterloo & City",
    "from": "2027-01-01T16:05:02.938Z",
    "to": "2027-01-01T16:05:02.938Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:27.602Z",
+   "to": "2027-01-01T16:05:27.602Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:27.602Z",
+   "to": "2027-01-01T16:05:27.602Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:27.602Z",
+   "to": "2027-01-01T16:05:27.602Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:27.602Z",
+   "to": "2027-01-01T16:05:27.602Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:27.602Z",
+   "to": "2027-01-01T16:05:27.602Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:27.602Z",
+   "to": "2027-01-01T16:05:27.602Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:31.825Z",
+   "to": "2027-01-01T16:05:31.825Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:31.825Z",
+   "to": "2027-01-01T16:05:31.825Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:31.825Z",
+   "to": "2027-01-01T16:05:31.825Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:31.825Z",
+   "to": "2027-01-01T16:05:31.825Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:31.825Z",
+   "to": "2027-01-01T16:05:31.825Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:31.825Z",
+   "to": "2027-01-01T16:05:31.825Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:34.221Z",
+   "to": "2027-01-01T16:05:34.221Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:34.221Z",
+   "to": "2027-01-01T16:05:34.221Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:34.221Z",
+   "to": "2027-01-01T16:05:34.221Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:34.221Z",
+   "to": "2027-01-01T16:05:34.221Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:34.221Z",
+   "to": "2027-01-01T16:05:34.221Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:34.221Z",
+   "to": "2027-01-01T16:05:34.221Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:34.601Z",
+   "to": "2027-01-01T16:05:34.601Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:34.601Z",
+   "to": "2027-01-01T16:05:34.601Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:34.601Z",
+   "to": "2027-01-01T16:05:34.601Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:34.601Z",
+   "to": "2027-01-01T16:05:34.601Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:34.601Z",
+   "to": "2027-01-01T16:05:34.601Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:34.601Z",
+   "to": "2027-01-01T16:05:34.601Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:48.695Z",
+   "to": "2027-01-01T16:05:48.695Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:05:48.695Z",
+   "to": "2027-01-01T16:05:48.695Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:48.695Z",
+   "to": "2027-01-01T16:05:48.695Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:05:48.695Z",
+   "to": "2027-01-01T16:05:48.695Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:48.695Z",
+   "to": "2027-01-01T16:05:48.695Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:05:48.695Z",
+   "to": "2027-01-01T16:05:48.695Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:06:01.045Z",
+   "to": "2027-01-01T16:06:01.045Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:06:01.045Z",
+   "to": "2027-01-01T16:06:01.045Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:06:01.045Z",
+   "to": "2027-01-01T16:06:01.045Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:06:01.045Z",
+   "to": "2027-01-01T16:06:01.045Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:06:01.045Z",
+   "to": "2027-01-01T16:06:01.045Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:06:01.045Z",
+   "to": "2027-01-01T16:06:01.045Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:06:57.941Z",
+   "to": "2027-01-01T16:06:57.941Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:06:57.941Z",
+   "to": "2027-01-01T16:06:57.941Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:06:57.941Z",
+   "to": "2027-01-01T16:06:57.941Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:06:57.941Z",
+   "to": "2027-01-01T16:06:57.941Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:06:57.941Z",
+   "to": "2027-01-01T16:06:57.941Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:06:57.941Z",
+   "to": "2027-01-01T16:06:57.941Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "bakerloo",
+   "lineName": "Bakerloo",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Bakerloo Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "metropolitan",
+   "lineName": "Metropolitan",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Metropolitan Line: Severe delays between Moor Park and Watford due to train cancellations. The next southbound train from Watford will be at 16:38. London buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T16:10:01.840Z",
+   "to": "2027-01-01T16:10:01.840Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
