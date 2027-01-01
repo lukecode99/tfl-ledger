@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T22:25:20.370Z",
- "sinceISO": "2026-12-02T22:25:02.196Z",
+ "generatedAt": "2027-01-01T22:40:26.978Z",
+ "sinceISO": "2026-12-02T22:40:09.435Z",
  "coverage": [
   {
-   "from": "2026-12-02T22:25:02.574Z",
+   "from": "2026-12-02T22:40:11.407Z",
    "to": "2026-12-03T08:07:43.914Z",
-   "polls": 924
+   "polls": 902
   },
   {
    "from": "2026-12-03T08:54:29.878Z",
@@ -29,15 +29,15 @@
   },
   {
    "from": "2026-12-07T08:33:42.003Z",
-   "to": "2027-01-01T22:25:01.315Z",
-   "polls": 58862
+   "to": "2027-01-01T22:40:09.052Z",
+   "polls": 58886
   }
  ],
  "spans": [
   {
    "line": "bakerloo",
    "lineName": "Bakerloo",
-   "from": "2026-12-02T22:25:02.574Z",
+   "from": "2026-12-02T22:40:11.407Z",
    "to": "2026-12-02T23:17:22.758Z",
    "severity": 6,
    "description": "Severe Delays",
@@ -46,7 +46,7 @@
   {
    "line": "central",
    "lineName": "Central",
-   "from": "2026-12-02T22:25:02.574Z",
+   "from": "2026-12-02T22:40:11.407Z",
    "to": "2026-12-03T01:05:50.323Z",
    "severity": 9,
    "description": "Minor Delays",
@@ -55,839 +55,11 @@
   {
    "line": "district",
    "lineName": "District",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-02T22:25:02.574Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-02T22:25:02.574Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "jubilee",
-   "lineName": "Jubilee",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-03T01:10:27.669Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Jubilee Line: Minor delays due to train cancellations. "
-  },
-  {
-   "line": "mildmay",
-   "lineName": "Mildmay",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-02T23:17:22.758Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Willesden Junction. London Underground are accepting tickets via any reasonable route. "
-  },
-  {
-   "line": "northern",
-   "lineName": "Northern",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-03T01:10:27.669Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-02T22:25:02.574Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-02T22:25:02.574Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "windrush",
-   "lineName": "Windrush",
-   "from": "2026-12-02T22:25:02.574Z",
-   "to": "2026-12-03T01:12:41.490Z",
-   "severity": 5,
-   "description": "Part Closure",
-   "reason": "WINDRUSH LINE: Monday 30 November, Tuesday 1, Wednesday 2 and Thursday 3 December, after 2215 each evening, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction), and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147; West Croydon to Highbury & Islington 2246"
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:25:15.289Z",
-   "to": "2026-12-02T22:25:15.289Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:25:15.289Z",
-   "to": "2026-12-02T22:25:15.289Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:25:15.289Z",
-   "to": "2026-12-02T22:25:15.289Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:25:15.289Z",
-   "to": "2026-12-02T22:25:15.289Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:06.010Z",
-   "to": "2026-12-02T22:26:06.010Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:06.010Z",
-   "to": "2026-12-02T22:26:06.010Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:06.010Z",
-   "to": "2026-12-02T22:26:06.010Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:06.010Z",
-   "to": "2026-12-02T22:26:06.010Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:06.414Z",
-   "to": "2026-12-02T22:26:06.414Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:06.414Z",
-   "to": "2026-12-02T22:26:06.414Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:06.414Z",
-   "to": "2026-12-02T22:26:06.414Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:06.414Z",
-   "to": "2026-12-02T22:26:06.414Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:17.027Z",
-   "to": "2026-12-02T22:26:17.027Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:17.027Z",
-   "to": "2026-12-02T22:26:17.027Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:17.027Z",
-   "to": "2026-12-02T22:26:17.027Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:17.027Z",
-   "to": "2026-12-02T22:26:17.027Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:17.864Z",
-   "to": "2026-12-02T22:26:17.864Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:26:17.864Z",
-   "to": "2026-12-02T22:26:17.864Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:17.864Z",
-   "to": "2026-12-02T22:26:17.864Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:26:17.864Z",
-   "to": "2026-12-02T22:26:17.864Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:01.298Z",
-   "to": "2026-12-02T22:30:01.298Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:01.298Z",
-   "to": "2026-12-02T22:30:01.298Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:01.298Z",
-   "to": "2026-12-02T22:30:01.298Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:01.298Z",
-   "to": "2026-12-02T22:30:01.298Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:01.671Z",
-   "to": "2026-12-02T22:30:01.671Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:01.671Z",
-   "to": "2026-12-02T22:30:01.671Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:01.671Z",
-   "to": "2026-12-02T22:30:01.671Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:01.671Z",
-   "to": "2026-12-02T22:30:01.671Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:12.778Z",
-   "to": "2026-12-02T22:30:12.778Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:12.778Z",
-   "to": "2026-12-02T22:30:12.778Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:12.778Z",
-   "to": "2026-12-02T22:30:12.778Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:12.778Z",
-   "to": "2026-12-02T22:30:12.778Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:13.228Z",
-   "to": "2026-12-02T22:30:13.228Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:13.228Z",
-   "to": "2026-12-02T22:30:13.228Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:13.228Z",
-   "to": "2026-12-02T22:30:13.228Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:13.228Z",
-   "to": "2026-12-02T22:30:13.228Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:26.223Z",
-   "to": "2026-12-02T22:30:26.223Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:26.223Z",
-   "to": "2026-12-02T22:30:26.223Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:26.223Z",
-   "to": "2026-12-02T22:30:26.223Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:26.223Z",
-   "to": "2026-12-02T22:30:26.223Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:26.592Z",
-   "to": "2026-12-02T22:30:26.592Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:26.592Z",
-   "to": "2026-12-02T22:30:26.592Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:26.592Z",
-   "to": "2026-12-02T22:30:26.592Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:26.592Z",
-   "to": "2026-12-02T22:30:26.592Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:39.325Z",
-   "to": "2026-12-02T22:30:39.325Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:30:39.325Z",
-   "to": "2026-12-02T22:30:39.325Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:39.325Z",
-   "to": "2026-12-02T22:30:39.325Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:30:39.325Z",
-   "to": "2026-12-02T22:30:39.325Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:32:00.151Z",
-   "to": "2026-12-02T22:32:00.151Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:32:00.151Z",
-   "to": "2026-12-02T22:32:00.151Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:32:00.151Z",
-   "to": "2026-12-02T22:32:00.151Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:32:00.151Z",
-   "to": "2026-12-02T22:32:00.151Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:01.012Z",
-   "to": "2026-12-02T22:35:01.012Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:01.012Z",
-   "to": "2026-12-02T22:35:01.012Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Barking and Earl's Court westbound only due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:01.012Z",
-   "to": "2026-12-02T22:35:01.012Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:01.012Z",
-   "to": "2026-12-02T22:35:01.012Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:15.030Z",
-   "to": "2026-12-02T22:35:15.030Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:15.030Z",
-   "to": "2026-12-02T22:35:15.030Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:15.030Z",
-   "to": "2026-12-02T22:35:35.871Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:15.030Z",
-   "to": "2026-12-02T22:35:15.030Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:15.030Z",
-   "to": "2026-12-02T22:35:15.030Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:35.871Z",
-   "to": "2026-12-02T22:35:35.871Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:35.871Z",
-   "to": "2026-12-02T22:35:56.641Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:35.871Z",
-   "to": "2026-12-02T22:35:35.871Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:35.871Z",
-   "to": "2026-12-02T22:35:35.871Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:56.641Z",
-   "to": "2026-12-02T22:35:56.641Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:35:56.641Z",
-   "to": "2026-12-02T22:36:07.828Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:56.641Z",
-   "to": "2026-12-02T22:35:56.641Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:35:56.641Z",
-   "to": "2026-12-02T22:35:56.641Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:36:07.828Z",
-   "to": "2026-12-02T22:36:07.828Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:36:07.828Z",
-   "to": "2026-12-02T22:36:08.194Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:36:07.828Z",
-   "to": "2026-12-02T22:36:07.828Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:36:07.828Z",
-   "to": "2026-12-02T22:36:07.828Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:36:08.194Z",
-   "to": "2026-12-02T22:36:08.194Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:36:08.194Z",
-   "to": "2026-12-02T22:36:10.727Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:36:08.194Z",
-   "to": "2026-12-02T22:36:08.194Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:36:08.194Z",
-   "to": "2026-12-02T22:36:08.194Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:36:10.727Z",
-   "to": "2026-12-02T22:36:10.727Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:36:10.727Z",
-   "to": "2026-12-02T22:37:03.630Z",
-   "severity": 9,
-   "description": "Minor Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:36:10.727Z",
-   "to": "2026-12-02T22:36:10.727Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:36:10.727Z",
-   "to": "2026-12-02T22:36:10.727Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:37:03.630Z",
-   "to": "2026-12-02T22:37:03.630Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "district",
-   "lineName": "District",
-   "from": "2026-12-02T22:37:03.630Z",
+   "from": "2026-12-02T22:40:11.407Z",
    "to": "2026-12-02T22:40:11.407Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:37:03.630Z",
-   "to": "2026-12-02T22:37:03.630Z",
-   "severity": 6,
-   "description": "Severe Delays",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
-  },
-  {
-   "line": "piccadilly",
-   "lineName": "Piccadilly",
-   "from": "2026-12-02T22:37:03.630Z",
-   "to": "2026-12-02T22:37:03.630Z",
-   "severity": 3,
-   "description": "Part Suspended",
-   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
   },
   {
    "line": "district",
@@ -908,6 +80,33 @@
    "reason": "District Line: Severe delays between Earl's Court and Wimbledon eastbound and MINOR DELAYS between Earl's Court and Wimbledon westbound due to train cancellations. MINOR DELAYS between Tower Hill and Ealing Broadway / Richmond due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.  "
   },
   {
+   "line": "jubilee",
+   "lineName": "Jubilee",
+   "from": "2026-12-02T22:40:11.407Z",
+   "to": "2026-12-03T01:10:27.669Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Jubilee Line: Minor delays due to train cancellations. "
+  },
+  {
+   "line": "mildmay",
+   "lineName": "Mildmay",
+   "from": "2026-12-02T22:40:11.407Z",
+   "to": "2026-12-02T23:17:22.758Z",
+   "severity": 6,
+   "description": "Severe Delays",
+   "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Willesden Junction. London Underground are accepting tickets via any reasonable route. "
+  },
+  {
+   "line": "northern",
+   "lineName": "Northern",
+   "from": "2026-12-02T22:40:11.407Z",
+   "to": "2026-12-03T01:10:27.669Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. "
+  },
+  {
    "line": "piccadilly",
    "lineName": "Piccadilly",
    "from": "2026-12-02T22:40:11.407Z",
@@ -924,6 +123,15 @@
    "severity": 3,
    "description": "Part Suspended",
    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall.  Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier fire alert at Piccadilly Circus. Tickets are being accepted on London Buses, London Overground and Great Northern services. "
+  },
+  {
+   "line": "windrush",
+   "lineName": "Windrush",
+   "from": "2026-12-02T22:40:11.407Z",
+   "to": "2026-12-03T01:12:41.490Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "WINDRUSH LINE: Monday 30 November, Tuesday 1, Wednesday 2 and Thursday 3 December, after 2215 each evening, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction), and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147; West Croydon to Highbury & Islington 2246"
   },
   {
    "line": "district",
@@ -1602398,7 +1601606,7 @@
    "line": "mildmay",
    "lineName": "Mildmay",
    "from": "2027-01-01T19:22:27.031Z",
-   "to": "2027-01-01T22:25:01.315Z",
+   "to": "2027-01-01T22:40:09.052Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Mildmay Line: Minor delays due to train cancellations. "
@@ -1610921,7 +1610129,7 @@
    "line": "bakerloo",
    "lineName": "Bakerloo",
    "from": "2027-01-01T21:05:05.764Z",
-   "to": "2027-01-01T22:25:01.315Z",
+   "to": "2027-01-01T22:40:09.052Z",
    "severity": 6,
    "description": "Severe Delays",
    "reason": "Bakerloo Line: Severe delays due to train cancellations. London Buses, Lioness line, London Northwestern Railway and Thameslink are accepting valid tickets via any reasonable route. "
@@ -1613468,7 +1612676,7 @@
    "line": "metropolitan",
    "lineName": "Metropolitan",
    "from": "2027-01-01T21:30:03.920Z",
-   "to": "2027-01-01T22:25:01.315Z",
+   "to": "2027-01-01T22:36:41.999Z",
    "severity": 9,
    "description": "Minor Delays",
    "reason": "Metropolitan Line: Minor delays between Moor Park and Chesham due to train cancellations. The next southbound train from Chesham will be at 22:28. GOOD SERVICE on the rest of the line. "
@@ -1619049,6 +1618257,1302 @@
    "lineName": "Waterloo & City",
    "from": "2027-01-01T22:25:01.315Z",
    "to": "2027-01-01T22:25:01.315Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:25:29.460Z",
+   "to": "2027-01-01T22:25:29.460Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:25:29.460Z",
+   "to": "2027-01-01T22:25:29.460Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:25:29.460Z",
+   "to": "2027-01-01T22:25:29.460Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:25:29.460Z",
+   "to": "2027-01-01T22:25:29.460Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:25:29.460Z",
+   "to": "2027-01-01T22:25:29.460Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:25:29.460Z",
+   "to": "2027-01-01T22:25:29.460Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:25:34.016Z",
+   "to": "2027-01-01T22:25:34.016Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:25:34.016Z",
+   "to": "2027-01-01T22:25:34.016Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:25:34.016Z",
+   "to": "2027-01-01T22:25:34.016Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:25:34.016Z",
+   "to": "2027-01-01T22:25:34.016Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:25:34.016Z",
+   "to": "2027-01-01T22:25:34.016Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:25:34.016Z",
+   "to": "2027-01-01T22:25:34.016Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:25:36.465Z",
+   "to": "2027-01-01T22:25:36.465Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:25:36.465Z",
+   "to": "2027-01-01T22:25:36.465Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:25:36.465Z",
+   "to": "2027-01-01T22:25:36.465Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:25:36.465Z",
+   "to": "2027-01-01T22:25:36.465Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:25:36.465Z",
+   "to": "2027-01-01T22:25:36.465Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:25:36.465Z",
+   "to": "2027-01-01T22:25:36.465Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:06.640Z",
+   "to": "2027-01-01T22:26:06.640Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:06.640Z",
+   "to": "2027-01-01T22:26:06.640Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:06.640Z",
+   "to": "2027-01-01T22:26:06.640Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:06.640Z",
+   "to": "2027-01-01T22:26:06.640Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:06.640Z",
+   "to": "2027-01-01T22:26:06.640Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:06.640Z",
+   "to": "2027-01-01T22:26:06.640Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:15.544Z",
+   "to": "2027-01-01T22:26:15.544Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:15.544Z",
+   "to": "2027-01-01T22:26:15.544Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:15.544Z",
+   "to": "2027-01-01T22:26:15.544Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:15.544Z",
+   "to": "2027-01-01T22:26:15.544Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:15.544Z",
+   "to": "2027-01-01T22:26:15.544Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:15.544Z",
+   "to": "2027-01-01T22:26:15.544Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:23.055Z",
+   "to": "2027-01-01T22:26:23.055Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:23.055Z",
+   "to": "2027-01-01T22:26:23.055Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:23.055Z",
+   "to": "2027-01-01T22:26:23.055Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:23.055Z",
+   "to": "2027-01-01T22:26:23.055Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:23.055Z",
+   "to": "2027-01-01T22:26:23.055Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:23.055Z",
+   "to": "2027-01-01T22:26:23.055Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:23.568Z",
+   "to": "2027-01-01T22:26:23.568Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:26:23.568Z",
+   "to": "2027-01-01T22:26:23.568Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:23.568Z",
+   "to": "2027-01-01T22:26:23.568Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:26:23.568Z",
+   "to": "2027-01-01T22:26:23.568Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:23.568Z",
+   "to": "2027-01-01T22:26:23.568Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:26:23.568Z",
+   "to": "2027-01-01T22:26:23.568Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:03.775Z",
+   "to": "2027-01-01T22:30:03.775Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:03.775Z",
+   "to": "2027-01-01T22:30:03.775Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:03.775Z",
+   "to": "2027-01-01T22:30:03.775Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:03.775Z",
+   "to": "2027-01-01T22:30:03.775Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:03.775Z",
+   "to": "2027-01-01T22:30:03.775Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:03.775Z",
+   "to": "2027-01-01T22:30:03.775Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:12.206Z",
+   "to": "2027-01-01T22:30:12.206Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:12.206Z",
+   "to": "2027-01-01T22:30:12.206Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:12.206Z",
+   "to": "2027-01-01T22:30:12.206Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:12.206Z",
+   "to": "2027-01-01T22:30:12.206Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:12.206Z",
+   "to": "2027-01-01T22:30:12.206Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:12.206Z",
+   "to": "2027-01-01T22:30:12.206Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:12.612Z",
+   "to": "2027-01-01T22:30:12.612Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:12.612Z",
+   "to": "2027-01-01T22:30:12.612Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:12.612Z",
+   "to": "2027-01-01T22:30:12.612Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:12.612Z",
+   "to": "2027-01-01T22:30:12.612Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:12.612Z",
+   "to": "2027-01-01T22:30:12.612Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:12.612Z",
+   "to": "2027-01-01T22:30:12.612Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:13.079Z",
+   "to": "2027-01-01T22:30:13.079Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:13.079Z",
+   "to": "2027-01-01T22:30:13.079Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:13.079Z",
+   "to": "2027-01-01T22:30:13.079Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:13.079Z",
+   "to": "2027-01-01T22:30:13.079Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:13.079Z",
+   "to": "2027-01-01T22:30:13.079Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:13.079Z",
+   "to": "2027-01-01T22:30:13.079Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:46.523Z",
+   "to": "2027-01-01T22:30:46.523Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:46.523Z",
+   "to": "2027-01-01T22:30:46.523Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:46.523Z",
+   "to": "2027-01-01T22:30:46.523Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:46.523Z",
+   "to": "2027-01-01T22:30:46.523Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:46.523Z",
+   "to": "2027-01-01T22:30:46.523Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:46.523Z",
+   "to": "2027-01-01T22:30:46.523Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:51.721Z",
+   "to": "2027-01-01T22:30:51.721Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:51.721Z",
+   "to": "2027-01-01T22:30:51.721Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:51.721Z",
+   "to": "2027-01-01T22:30:51.721Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:51.721Z",
+   "to": "2027-01-01T22:30:51.721Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:51.721Z",
+   "to": "2027-01-01T22:30:51.721Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:51.721Z",
+   "to": "2027-01-01T22:30:51.721Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:54.033Z",
+   "to": "2027-01-01T22:30:54.033Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:30:54.033Z",
+   "to": "2027-01-01T22:30:54.033Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:54.033Z",
+   "to": "2027-01-01T22:30:54.033Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:30:54.033Z",
+   "to": "2027-01-01T22:30:54.033Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:54.033Z",
+   "to": "2027-01-01T22:30:54.033Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:30:54.033Z",
+   "to": "2027-01-01T22:30:54.033Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:32:18.560Z",
+   "to": "2027-01-01T22:32:18.560Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:32:18.560Z",
+   "to": "2027-01-01T22:32:18.560Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:32:18.560Z",
+   "to": "2027-01-01T22:32:18.560Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:32:18.560Z",
+   "to": "2027-01-01T22:32:18.560Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:32:18.560Z",
+   "to": "2027-01-01T22:32:18.560Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:32:18.560Z",
+   "to": "2027-01-01T22:32:18.560Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:35:05.541Z",
+   "to": "2027-01-01T22:35:05.541Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:35:05.541Z",
+   "to": "2027-01-01T22:35:05.541Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:35:05.541Z",
+   "to": "2027-01-01T22:35:05.541Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:35:05.541Z",
+   "to": "2027-01-01T22:35:05.541Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:35:05.541Z",
+   "to": "2027-01-01T22:35:05.541Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:35:05.541Z",
+   "to": "2027-01-01T22:35:05.541Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:35:07.917Z",
+   "to": "2027-01-01T22:35:07.917Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:35:07.917Z",
+   "to": "2027-01-01T22:35:07.917Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:35:07.917Z",
+   "to": "2027-01-01T22:35:07.917Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:35:07.917Z",
+   "to": "2027-01-01T22:35:07.917Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:35:07.917Z",
+   "to": "2027-01-01T22:35:07.917Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:35:07.917Z",
+   "to": "2027-01-01T22:35:07.917Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:35:18.243Z",
+   "to": "2027-01-01T22:35:18.243Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:35:18.243Z",
+   "to": "2027-01-01T22:35:18.243Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:35:18.243Z",
+   "to": "2027-01-01T22:35:18.243Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:35:18.243Z",
+   "to": "2027-01-01T22:35:18.243Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:35:18.243Z",
+   "to": "2027-01-01T22:35:18.243Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:35:18.243Z",
+   "to": "2027-01-01T22:35:18.243Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:28.767Z",
+   "to": "2027-01-01T22:36:28.767Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:28.767Z",
+   "to": "2027-01-01T22:36:28.767Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:28.767Z",
+   "to": "2027-01-01T22:36:28.767Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:28.767Z",
+   "to": "2027-01-01T22:36:28.767Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:28.767Z",
+   "to": "2027-01-01T22:36:28.767Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:28.767Z",
+   "to": "2027-01-01T22:36:28.767Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:38.411Z",
+   "to": "2027-01-01T22:36:38.411Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:38.411Z",
+   "to": "2027-01-01T22:36:38.411Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:38.411Z",
+   "to": "2027-01-01T22:36:38.411Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:38.411Z",
+   "to": "2027-01-01T22:36:38.411Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:38.411Z",
+   "to": "2027-01-01T22:36:38.411Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:38.411Z",
+   "to": "2027-01-01T22:36:38.411Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:38.905Z",
+   "to": "2027-01-01T22:36:38.905Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:38.905Z",
+   "to": "2027-01-01T22:36:38.905Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:38.905Z",
+   "to": "2027-01-01T22:36:38.905Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:38.905Z",
+   "to": "2027-01-01T22:36:38.905Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:38.905Z",
+   "to": "2027-01-01T22:36:38.905Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:38.905Z",
+   "to": "2027-01-01T22:36:38.905Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:39.329Z",
+   "to": "2027-01-01T22:36:39.329Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:39.329Z",
+   "to": "2027-01-01T22:36:39.329Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:39.329Z",
+   "to": "2027-01-01T22:36:39.329Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:39.329Z",
+   "to": "2027-01-01T22:36:39.329Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:39.329Z",
+   "to": "2027-01-01T22:36:39.329Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:39.329Z",
+   "to": "2027-01-01T22:36:39.329Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:41.999Z",
+   "to": "2027-01-01T22:36:41.999Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:36:41.999Z",
+   "to": "2027-01-01T22:36:41.999Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:41.999Z",
+   "to": "2027-01-01T22:36:41.999Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:36:41.999Z",
+   "to": "2027-01-01T22:36:41.999Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:41.999Z",
+   "to": "2027-01-01T22:36:41.999Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:36:41.999Z",
+   "to": "2027-01-01T22:36:41.999Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:40:09.052Z",
+   "to": "2027-01-01T22:40:09.052Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
+  },
+  {
+   "line": "elizabeth",
+   "lineName": "Elizabeth line",
+   "from": "2027-01-01T22:40:09.052Z",
+   "to": "2027-01-01T22:40:09.052Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:40:09.052Z",
+   "to": "2027-01-01T22:40:09.052Z",
+   "severity": 5,
+   "description": "Part Closure",
+   "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+  },
+  {
+   "line": "piccadilly",
+   "lineName": "Piccadilly",
+   "from": "2027-01-01T22:40:09.052Z",
+   "to": "2027-01-01T22:40:09.052Z",
+   "severity": 9,
+   "description": "Minor Delays",
+   "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on the rest of the line. "
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:40:09.052Z",
+   "to": "2027-01-01T22:40:09.052Z",
+   "severity": 4,
+   "description": "Planned Closure",
+   "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+  },
+  {
+   "line": "waterloo-city",
+   "lineName": "Waterloo & City",
+   "from": "2027-01-01T22:40:09.052Z",
+   "to": "2027-01-01T22:40:09.052Z",
    "severity": 4,
    "description": "Planned Closure",
    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
